@@ -154,13 +154,13 @@ No. | g.wort | g.produkt | g.vor | g.loesung | g.zaehlung | Solution | F1 | F2 |
 
 ```
 No. | g.text | g.vor | g.loesung | g.zaehlung | Solution | F1 | F2 | F3 | F4 | F5 | F6 | F7
-1 | Pyrite (FeS₂) is heated strongly in air. It reacts with oxygen to form iron oxide (Fe₂O₃) and sulfur dioxide (SO₂). | oxygen | 4 FeS₂ + 11 O₂ → 2 Fe₂O₃ + 8 SO₂ | Fe: 4 = 4, S: 8 = 8, O: 22 = 22 | 11 | 2 | 22 | 1 | 12 | 10 | 13 | 14
-2 | Zinc sulfide (ZnS) is heated strongly in air. It reacts with oxygen to form zinc oxide (ZnO) and sulfur dioxide (SO₂). | oxygen | 2 ZnS + 3 O₂ → 2 ZnO + 2 SO₂ | Zn: 2 = 2, S: 2 = 2, O: 6 = 6 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6
-3 | Ethyne (C₂H₂) burns. Carbon dioxide and water are formed. | oxygen | 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O | C: 4 = 4, H: 4 = 4, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8
-4 | Pentane (C₅H₁₂) burns. Carbon dioxide and water are formed. | water | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C: 5 = 5, H: 12 = 12, O: 16 = 16 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9
-5 | Ethyne (C₂H₂) burns. Carbon dioxide and water are formed. | carbon dioxide | 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O | C: 4 = 4, H: 4 = 4, O: 10 = 10 | 4 | 2 | 8 | 1 | 5 | 3 | 6 | 7
-6 | Propanol (C₃H₈O) burns. Carbon dioxide and water are formed. | water | 2 C₃H₈O + 9 O₂ → 6 CO₂ + 8 H₂O | C: 6 = 6, H: 16 = 16, O: 20 = 20 | 8 | 2 | 16 | 1 | 9 | 7 | 10 | 11
-7 | Propanol (C₃H₈O) burns. Carbon dioxide and water are formed. | oxygen | 2 C₃H₈O + 9 O₂ → 6 CO₂ + 8 H₂O | C: 6 = 6, H: 16 = 16, O: 20 = 20 | 9 | 2 | 18 | 1 | 10 | 8 | 11 | 12
-8 | Pentane (C₅H₁₂) burns. Carbon dioxide and water are formed. | oxygen | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C: 5 = 5, H: 12 = 12, O: 16 = 16 | 8 | 2 | 16 | 1 | 9 | 7 | 10 | 11
-9 | Propanol (C₃H₈O) burns. Carbon dioxide and water are formed. | carbon dioxide | 2 C₃H₈O + 9 O₂ → 6 CO₂ + 8 H₂O | C: 6 = 6, H: 16 = 16, O: 20 = 20 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9
+1 | Hydrogen sulfide (H₂S) burns. Sulfur dioxide (SO₂) and water are formed. | sulfur dioxide | 2 H₂S + 3 O₂ → 2 SO₂ + 2 H₂O | H: 4 = 4, S: 2 = 2, O: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5
+2 | Iron sulfide (FeS) is heated strongly in air. It reacts with oxygen to form iron oxide (Fe₂O₃) and sulfur dioxide (SO₂). | sulfur dioxide | 4 FeS + 7 O₂ → 2 Fe₂O₃ + 4 SO₂ | Fe: 4 = 4, S: 4 = 4, O: 14 = 14 | 4 | 2 | 8 | 1 | 5 | 3 | 6 | 7
+3 | Butanol (C₄H₁₀O) burns. Carbon dioxide and water are formed. | oxygen | C₄H₁₀O + 6 O₂ → 4 CO₂ + 5 H₂O | C: 4 = 4, H: 10 = 10, O: 13 = 13 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9
+4 | Propanol (C₃H₈O) burns. Carbon dioxide and water are formed. | water | 2 C₃H₈O + 9 O₂ → 6 CO₂ + 8 H₂O | C: 6 = 6, H: 16 = 16, O: 20 = 20 | 8 | 2 | 16 | 1 | 9 | 7 | 10 | 11
+5 | Carbon disulfide (CS₂) burns. Carbon dioxide and sulfur dioxide (SO₂) are formed. | oxygen | CS₂ + 3 O₂ → CO₂ + 2 SO₂ | C: 1 = 1, S: 2 = 2, O: 6 = 6 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6
+6 | Pyrite (FeS₂) is heated strongly in air. It reacts with oxygen to form iron oxide (Fe₂O₃) and sulfur dioxide (SO₂). | oxygen | 4 FeS₂ + 11 O₂ → 2 Fe₂O₃ + 8 SO₂ | Fe: 4 = 4, S: 8 = 8, O: 22 = 22 | 11 | 2 | 22 | 1 | 12 | 10 | 13 | 14
+7 | Zinc sulfide (ZnS) is heated strongly in air. It reacts with oxygen to form zinc oxide (ZnO) and sulfur dioxide (SO₂). | oxygen | 2 ZnS + 3 O₂ → 2 ZnO + 2 SO₂ | Zn: 2 = 2, S: 2 = 2, O: 6 = 6 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6
+8 | Heptane (C₇H₁₆) burns. Carbon dioxide and water are formed. | carbon dioxide | C₇H₁₆ + 11 O₂ → 7 CO₂ + 8 H₂O | C: 7 = 7, H: 16 = 16, O: 22 = 22 | 7 | 2 | 14 | 1 | 8 | 6 | 9 | 10
+9 | Octane (C₈H₁₈) burns. Carbon dioxide and water are formed. | oxygen | 2 C₈H₁₈ + 25 O₂ → 16 CO₂ + 18 H₂O | C: 16 = 16, H: 36 = 36, O: 50 = 50 | 25 | 2 | 50 | 1 | 26 | 24 | 27 | 28
 ```

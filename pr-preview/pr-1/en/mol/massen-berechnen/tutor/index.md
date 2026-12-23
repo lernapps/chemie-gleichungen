@@ -94,6 +94,8 @@ Not 3.2 g of iron, although the ratio is 1 : 1: an iron atom is heavier.
 Practise step 1 first, then step 2, then the whole way. The molar masses are given. Round the final mass to one
 decimal place.
 
+Symbols: Al aluminium, C carbon, Ca calcium, Cl chlorine, Cu copper, Fe iron, H hydrogen, Mg magnesium, N nitrogen, Na sodium, O oxygen, Pb lead, S sulfur.
+
 - Exercise `schritt-stoffmenge` (below)
 
 - Exercise `schritt-verhaeltnis` (below)
@@ -280,11 +282,11 @@ No. | g.gleichung | g.m1 | g.geg | g.mGeg | g.ges | g.mGes | g.n1 | g.b | g.a | 
 
 ```
 No. | g.text | g.m1 | g.geg | g.ges | g.atome | g.gleichung | g.fGeg | g.mGeg | g.fGes | g.mGes | g.n1 | g.b | g.a | g.n2 | Solution | F1 | F2 | F3 | F4 | F5 | F6 | F7
-1 | Pentane (C₅H₁₂) burns. Carbon dioxide and water are formed. | 14.4 | pentane | water | C 12.0 u, H 1.0 u, O 16.0 u | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C₅H₁₂ | 72.0 | H₂O | 18.0 | 0.2 | 6 | 1 | 1.2 | 21.6 g | 86.4 | -1 | -1 | 14.4 | 0.6 | 1.2 | 3.6
-2 | Pentane (C₅H₁₂) burns. Carbon dioxide and water are formed. | 14.4 | pentane | carbon dioxide | C 12.0 u, H 1.0 u, O 16.0 u | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C₅H₁₂ | 72.0 | CO₂ | 44.0 | 0.2 | 5 | 1 | 1 | 44 g | 72 | -1 | -1 | 14.4 | 1.8 | 1 | 8.8
-3 | Chromium reacts with bromine to form chromium bromide (CrBr₃). | 10.4 | chromium | bromine | Cr 52.0 u, Br 79.9 u | 2 Cr + 3 Br₂ → 2 CrBr₃ | Cr | 52.0 | Br₂ | 159.8 | 0.2 | 3 | 2 | 0.3 | 47.9 g | 15.6 | 47.94 | -1 | 10.4 | 21.3 | 0.3 | 32
-4 | Pentane (C₅H₁₂) burns. Carbon dioxide and water are formed. | 36 | pentane | oxygen | C 12.0 u, H 1.0 u, O 16.0 u | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C₅H₁₂ | 72.0 | O₂ | 32.0 | 0.5 | 8 | 1 | 4 | 128 g | 288 | -1 | -1 | 36 | 2 | 4 | 16
-5 | Zinc sulfide (ZnS) is heated strongly in air. It reacts with oxygen to form zinc oxide (ZnO) and sulfur dioxide (SO₂). | 19.5 | zinc sulfide | oxygen | Zn 65.4 u, S 32.1 u, O 16.0 u | 2 ZnS + 3 O₂ → 2 ZnO + 2 SO₂ | ZnS | 97.5 | O₂ | 32.0 | 0.2 | 3 | 2 | 0.3 | 9.6 g | 29.3 | -1 | -1 | 19.5 | 4.3 | 0.3 | 6.4
-6 | Lithium reacts with nitrogen to form lithium nitride (Li₃N). | 41.4 | lithium | lithium nitride | Li 6.9 u, N 14.0 u | 6 Li + N₂ → 2 Li₃N | Li | 6.9 | Li₃N | 34.7 | 6 | 2 | 6 | 2 | 69.4 g | 13.8 | -1 | -1 | 41.4 | 624.6 | 2 | 208.2
-7 | Propanol (C₃H₈O) burns. Carbon dioxide and water are formed. | 12 | propanol | carbon dioxide | C 12.0 u, H 1.0 u, O 16.0 u | 2 C₃H₈O + 9 O₂ → 6 CO₂ + 8 H₂O | C₃H₈O | 60.0 | CO₂ | 44.0 | 0.2 | 6 | 2 | 0.6 | 26.4 g | 36 | -1 | -1 | 12 | 2.9 | 0.6 | 8.8
+1 | Nonane (C₉H₂₀) burns. Carbon dioxide and water are formed. | 12.8 | nonane | water | C 12.0 u, H 1.0 u, O 16.0 u | C₉H₂₀ + 14 O₂ → 9 CO₂ + 10 H₂O | C₉H₂₀ | 128.0 | H₂O | 18.0 | 0.1 | 10 | 1 | 1 | 18 g | 128 | -1 | -1 | 12.8 | 0.2 | 1 | 1.8
+2 | Hexane (C₆H₁₄) burns. Carbon dioxide and water are formed. | 17.2 | hexane | carbon dioxide | C 12.0 u, H 1.0 u, O 16.0 u | 2 C₆H₁₄ + 19 O₂ → 12 CO₂ + 14 H₂O | C₆H₁₄ | 86.0 | CO₂ | 44.0 | 0.2 | 12 | 2 | 1.2 | 52.8 g | 103.2 | -1 | -1 | 17.2 | 1.5 | 1.2 | 8.8
+3 | Aluminium reacts with sulfur to form aluminium sulfide (Al₂S₃). | 5.4 | aluminium | sulfur | Al 27.0 u, S 32.1 u | 2 Al + 3 S → Al₂S₃ | Al | 27.0 | S | 32.1 | 0.2 | 3 | 2 | 0.3 | 9.6 g | 8.1 | 9.63 | -1 | 5.4 | 4.3 | 0.3 | 6.4
+4 | Lead sulfide (PbS) is heated strongly in air. It reacts with oxygen to form lead oxide (PbO) and sulfur dioxide (SO₂). | 239.3 | lead sulfide | oxygen | Pb 207.2 u, S 32.1 u, O 16.0 u | 2 PbS + 3 O₂ → 2 PbO + 2 SO₂ | PbS | 239.3 | O₂ | 32.0 | 1 | 3 | 2 | 1.5 | 48 g | 359 | -1 | -1 | 239.3 | 21.3 | 1.5 | 32
+5 | Copper sulfide (Cu₂S) is heated strongly in air. It reacts with oxygen to form copper oxide (Cu₂O) and sulfur dioxide (SO₂). | 318.2 | copper sulfide | oxygen | Cu 63.5 u, S 32.1 u, O 16.0 u | 2 Cu₂S + 3 O₂ → 2 Cu₂O + 2 SO₂ | Cu₂S | 159.1 | O₂ | 32.0 | 2 | 3 | 2 | 3 | 96 g | 477.3 | -1 | -1 | 318.2 | 42.7 | 3 | 64
+6 | Calcium reacts with nitrogen to form calcium nitride (Ca₃N₂). | 120.3 | calcium | calcium nitride | Ca 40.1 u, N 14.0 u | 3 Ca + N₂ → Ca₃N₂ | Ca | 40.1 | Ca₃N₂ | 148.3 | 3 | 1 | 3 | 1 | 148.3 g | 40.1 | -1 | -1 | 120.3 | 1,334.7 | 1 | 444.9
+7 | Pentanol (C₅H₁₂O) burns. Carbon dioxide and water are formed. | 17.6 | pentanol | carbon dioxide | C 12.0 u, H 1.0 u, O 16.0 u | 2 C₅H₁₂O + 15 O₂ → 10 CO₂ + 12 H₂O | C₅H₁₂O | 88.0 | CO₂ | 44.0 | 0.2 | 10 | 2 | 1 | 44 g | 88 | -1 | -1 | 17.6 | 1.8 | 1 | 8.8
 ```

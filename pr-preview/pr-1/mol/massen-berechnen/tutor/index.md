@@ -95,6 +95,8 @@ Nicht 3,2 g Eisen, obwohl 1 : 1 dasteht: Ein Eisen-Atom ist schwerer.
 Übe erst Schritt 1, dann Schritt 2, dann den ganzen Weg. Die molaren Massen stehen dabei. Runde am Ende die Masse
 auf eine Nachkommastelle.
 
+Zeichen: Al Aluminium, C Kohlenstoff, Ca Calcium, Cl Chlor, Cu Kupfer, Fe Eisen, H Wasserstoff, Mg Magnesium, N Stickstoff, Na Natrium, O Sauerstoff, Pb Blei, S Schwefel.
+
 - Aufgabe `schritt-stoffmenge` (unten)
 
 - Aufgabe `schritt-verhaeltnis` (unten)
@@ -281,11 +283,11 @@ Nr. | g.gleichung | g.m1 | g.geg | g.mGeg | g.ges | g.mGes | g.n1 | g.b | g.a | 
 
 ```
 Nr. | g.text | g.m1 | g.geg | g.ges | g.atome | g.gleichung | g.fGeg | g.mGeg | g.fGes | g.mGes | g.n1 | g.b | g.a | g.n2 | Lösung | F1 | F2 | F3 | F4 | F5 | F6 | F7
-1 | Pentan (C₅H₁₂) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | 14,4 | Pentan | Wasser | C 12,0 u, H 1,0 u, O 16,0 u | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C₅H₁₂ | 72,0 | H₂O | 18,0 | 0,2 | 6 | 1 | 1,2 | 21,6 g | 86,4 | −1 | −1 | 14,4 | 0,6 | 1,2 | 3,6
-2 | Pentan (C₅H₁₂) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | 14,4 | Pentan | Kohlenstoffdioxid | C 12,0 u, H 1,0 u, O 16,0 u | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C₅H₁₂ | 72,0 | CO₂ | 44,0 | 0,2 | 5 | 1 | 1 | 44 g | 72 | −1 | −1 | 14,4 | 1,8 | 1 | 8,8
-3 | Chrom reagiert mit Brom zu Chrombromid (CrBr₃). | 10,4 | Chrom | Brom | Cr 52,0 u, Br 79,9 u | 2 Cr + 3 Br₂ → 2 CrBr₃ | Cr | 52,0 | Br₂ | 159,8 | 0,2 | 3 | 2 | 0,3 | 47,9 g | 15,6 | 47,94 | −1 | 10,4 | 21,3 | 0,3 | 32
-4 | Pentan (C₅H₁₂) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | 36 | Pentan | Sauerstoff | C 12,0 u, H 1,0 u, O 16,0 u | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C₅H₁₂ | 72,0 | O₂ | 32,0 | 0,5 | 8 | 1 | 4 | 128 g | 288 | −1 | −1 | 36 | 2 | 4 | 16
-5 | Zinksulfid (ZnS) wird an der Luft stark erhitzt. Es reagiert mit Sauerstoff zu Zinkoxid (ZnO) und Schwefeldioxid (SO₂). | 19,5 | Zinksulfid | Sauerstoff | Zn 65,4 u, S 32,1 u, O 16,0 u | 2 ZnS + 3 O₂ → 2 ZnO + 2 SO₂ | ZnS | 97,5 | O₂ | 32,0 | 0,2 | 3 | 2 | 0,3 | 9,6 g | 29,3 | −1 | −1 | 19,5 | 4,3 | 0,3 | 6,4
-6 | Lithium reagiert mit Stickstoff zu Lithiumnitrid (Li₃N). | 41,4 | Lithium | Lithiumnitrid | Li 6,9 u, N 14,0 u | 6 Li + N₂ → 2 Li₃N | Li | 6,9 | Li₃N | 34,7 | 6 | 2 | 6 | 2 | 69,4 g | 13,8 | −1 | −1 | 41,4 | 624,6 | 2 | 208,2
-7 | Propanol (C₃H₈O) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | 12 | Propanol | Kohlenstoffdioxid | C 12,0 u, H 1,0 u, O 16,0 u | 2 C₃H₈O + 9 O₂ → 6 CO₂ + 8 H₂O | C₃H₈O | 60,0 | CO₂ | 44,0 | 0,2 | 6 | 2 | 0,6 | 26,4 g | 36 | −1 | −1 | 12 | 2,9 | 0,6 | 8,8
+1 | Nonan (C₉H₂₀) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | 12,8 | Nonan | Wasser | C 12,0 u, H 1,0 u, O 16,0 u | C₉H₂₀ + 14 O₂ → 9 CO₂ + 10 H₂O | C₉H₂₀ | 128,0 | H₂O | 18,0 | 0,1 | 10 | 1 | 1 | 18 g | 128 | −1 | −1 | 12,8 | 0,2 | 1 | 1,8
+2 | Hexan (C₆H₁₄) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | 17,2 | Hexan | Kohlenstoffdioxid | C 12,0 u, H 1,0 u, O 16,0 u | 2 C₆H₁₄ + 19 O₂ → 12 CO₂ + 14 H₂O | C₆H₁₄ | 86,0 | CO₂ | 44,0 | 0,2 | 12 | 2 | 1,2 | 52,8 g | 103,2 | −1 | −1 | 17,2 | 1,5 | 1,2 | 8,8
+3 | Aluminium reagiert mit Schwefel zu Aluminiumsulfid (Al₂S₃). | 5,4 | Aluminium | Schwefel | Al 27,0 u, S 32,1 u | 2 Al + 3 S → Al₂S₃ | Al | 27,0 | S | 32,1 | 0,2 | 3 | 2 | 0,3 | 9,6 g | 8,1 | 9,63 | −1 | 5,4 | 4,3 | 0,3 | 6,4
+4 | Bleisulfid (PbS) wird an der Luft stark erhitzt. Es reagiert mit Sauerstoff zu Bleioxid (PbO) und Schwefeldioxid (SO₂). | 239,3 | Bleisulfid | Sauerstoff | Pb 207,2 u, S 32,1 u, O 16,0 u | 2 PbS + 3 O₂ → 2 PbO + 2 SO₂ | PbS | 239,3 | O₂ | 32,0 | 1 | 3 | 2 | 1,5 | 48 g | 359 | −1 | −1 | 239,3 | 21,3 | 1,5 | 32
+5 | Kupfersulfid (Cu₂S) wird an der Luft stark erhitzt. Es reagiert mit Sauerstoff zu Kupferoxid (Cu₂O) und Schwefeldioxid (SO₂). | 318,2 | Kupfersulfid | Sauerstoff | Cu 63,5 u, S 32,1 u, O 16,0 u | 2 Cu₂S + 3 O₂ → 2 Cu₂O + 2 SO₂ | Cu₂S | 159,1 | O₂ | 32,0 | 2 | 3 | 2 | 3 | 96 g | 477,3 | −1 | −1 | 318,2 | 42,7 | 3 | 64
+6 | Calcium reagiert mit Stickstoff zu Calciumnitrid (Ca₃N₂). | 120,3 | Calcium | Calciumnitrid | Ca 40,1 u, N 14,0 u | 3 Ca + N₂ → Ca₃N₂ | Ca | 40,1 | Ca₃N₂ | 148,3 | 3 | 1 | 3 | 1 | 148,3 g | 40,1 | −1 | −1 | 120,3 | 1334,7 | 1 | 444,9
+7 | Pentanol (C₅H₁₂O) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | 17,6 | Pentanol | Kohlenstoffdioxid | C 12,0 u, H 1,0 u, O 16,0 u | 2 C₅H₁₂O + 15 O₂ → 10 CO₂ + 12 H₂O | C₅H₁₂O | 88,0 | CO₂ | 44,0 | 0,2 | 10 | 2 | 1 | 44 g | 88 | −1 | −1 | 17,6 | 1,8 | 1 | 8,8
 ```
