@@ -3,7 +3,9 @@
 Vorgaben: Branch `origin/vorgaben`, `git show origin/vorgaben:konzepte/epic/regeln.md` (gilt vor allem anderen),
 `konzepte/C-0x-*.md`, `konzepte/daten/`, `konzepte/mockups/`, `konzepte/epic/issues/421.md`.
 Arbeitsbranch `work`, nie `main`. Prozessplan des Werkzeugs: `.vibe/plans/01-chemie-gleichungen.md` (`AGENTS.md`).
-Dessen Checkpoints vor dem Code sind mit dem Wortlaut des Issues beantwortet; kein Mensch hat den Plan einzeln bestätigt.
+Die Haltepunkte Recherche und Plan samt Inhaltsmethode sind **offen: wartet auf Orchestrator** (regeln.md, Nachtrag 1).
+Bis zur Antwort keine Seiten bauen. Recherche, Seitenliste und Inhaltsmethode stehen im Prozessplan, die Regeln für den
+Inhalt in `.agents/skills/app-content/SKILL.md`.
 
 ## Fertig
 - Gerüst (`lernapps init`, `create --archetype explainer`, `update`), LICENSE, Deutsch und Englisch.
@@ -17,8 +19,15 @@ Dessen Checkpoints vor dem Code sind mit dem Wortlaut des Issues beantwortet; ke
 - Kapitel 2 „Mit dem Mol rechnen“: `stoffmenge-und-molare-masse`, `stoechiometrische-berechnung`. Dazu eine Päckchen-Sicht
   der Atom-Bilanz (noch nicht gebaut) und die Waage aus C-02 (#418/#419, nicht nachbauen).
 - C-01 (#418/#420), C-02 (#418), C-03 (#420): fremd. Stelle offen lassen, hier notieren.
-- Inhaltsleitfaden `.agents/skills/app-content/SKILL.md` ausfüllen (vor dem ersten Inhalt), Recherche und Quellen.
 - Musterseite, Prüfungen durch frische Agenten, PR `work` → `main`. Kein Katalogeintrag (regeln.md §6).
+
+## Seitenliste (Details und Bausteine: Prozessplan, „Seiten“)
+- Kapitel `reaktionen`: `das-brauchst-du`, `reaktionsgleichungen` (Musterseite), `ausgleichen`, `aufstellen`.
+- Kapitel `mol`: `das-brauchst-du`, `stoffmenge`, `molare-masse`, `massen-berechnen`.
+
+## Offene Stellen für fremde Komponenten
+C-02 Versuch: `reaktionsgleichungen`, `aufstellen`, `stoffmenge`, Waage in `massen-berechnen`; C-03: `molare-masse`.
+Bis dahin steht die Beobachtung als Text.
 
 ## C-04 verwenden (auch in anderen Repos)
 Die drei Dateien nach `src/components/` kopieren, Herkunft und Commit im Dateikopf nennen. Importiert nur `vue`.

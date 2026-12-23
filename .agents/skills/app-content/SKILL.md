@@ -5,59 +5,76 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Vorgaben in Kurzform (regeln.md §2–5 des Epics; voll: `git show origin/vorgaben:konzepte/epic/regeln.md`, gilt vor allem).
+Seitenliste, Lernziele, Quellenstand: `.vibe/plans/01-chemie-gleichungen.md`, Stand: `PLAN.md`.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Lernlandkarte Chemie, Strang `chemie/chemische-reaktion`; Orientierung: KMK-Bildungsstandards Chemie (MSA, 2004), F 3.4.
+Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+- `reaktionsgleichung-aufstellen`: „Ich kann eine einfache Reaktionsgleichung aufstellen, bei der auf beiden Seiten gleich
+  viele Atome stehen.“ Seiten `reaktionen/{reaktionsgleichungen,ausgleichen,aufstellen}`.
+- `stoffmenge-und-molare-masse`: „Ich kann die Stoffmenge und die molare Masse eines Stoffes nutzen, um Teilchenzahl und
+  Masse ineinander umzurechnen.“ Seiten `mol/{stoffmenge,molare-masse}`.
+- `stoechiometrische-berechnung`: „Ich kann mit einer Reaktionsgleichung berechnen, wie viel Masse eines Stoffes mit einer
+  bestimmten Masse eines anderen reagiert.“ Seite `mol/massen-berechnen`.
+- Nur wiederholt (`recap`, Seite `das-brauchst-du` je Kapitel): `wortgleichung`, `formeln-von-verbindungen`, `massenerhaltung`.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- Abschnitte je Seite (IDs): `beobachtung` (Versuch als Text, später C-02), `modell`, `regel`, `uebung`. Titel sagen, was
+  der Abschnitt hier tut.
+- Beobachten vor Erklären: jedes Kapitel beginnt mit einem Versuch. Erst handeln, dann die Erklärung.
+- Jedes Bild trägt die Marke Stoff, Teilchen oder Formel; die Ebene wechselt nie stillschweigend („Kupfer ist rot“ gilt
+  nicht für das Atom).
+- Jede Komponente bekommt beim ersten Einsatz eine kleine Geschichte, dann: Das siehst du, das bedienst du. Nichts
+  Ungenutztes. Fremde Komponenten (C-01, C-02, C-03) nicht nachbauen: Stelle offen lassen, in `PLAN.md` notieren.
+- `recap`-Seite: kurz, `self-test`, höchstens zwei Aufgaben, nennt jeden Baustein beim Namen.
+- Kein `scope`, keine `open-task`.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- de und en vollständig; „du“/„you“. Kurze Sätze, starke Verben, ein Gedanke je Absatz; weil, deshalb, trotzdem.
+- Fachwort beim ersten Vorkommen auf jeder Seite kurz erklären, einmal als `definition` (Glossar).
+- Ausgangsstoffe, Produkte („Edukte“ nur als Glossarwort); „Zahl vor der Formel“ (Koeffizient) und „kleine Zahl“ (Index);
+  Teilchen, Molekül (H₂, O₂, N₂, Cl₂, H₂O); bei Metallen und Salzen kein „Molekül“.
+- „Wasser“ der Stoff, „Wasser-Molekül“ das Teilchen. Iod, Oxid, Cobalt, Calcium. Schmelz-/Siedetemperatur.
+  Kochsalz (Natriumchlorid) beim ersten Mal, dann ein Name. Atommasse in u, molare Masse M in g/mol, n in mol.
+- „alkalisch“ für Lösungen, „Base“ für Teilchen; Oxonium-Ion H₃O⁺.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Keine trivialen Aufgaben: ohne die Seite lösbar heißt umbauen. Jeder Generator exportiert `naiv(task)`; Test über 67
+  Seeds: naiv in mind. 70 % falsch, keine feste Antwort in mehr als 30 % richtig.
+- Fehlvorstellungen sind die Ablenker (Index geändert, Index mit Zahl davor verwechselt, Stoff verschwindet beim
+  Verbrennen, Teilchen wachsen, Luft zwischen Teilchen).
+- Richtige Option an wechselnden Stellen; `ordering` ohne Zahlen. Rückmeldung nennt Fehler und Weg, nie das Ergebnis.
+- Zahlenfelder lesen Komma, „+6“, „−2“ (U+2212) und Einheit dahinter. Rechnen mit `masse` aus `elemente.yaml`, Rundung
+  nennen.
+- Ausgleichen: `GleichungAusgleichen` (geplant), an anderen Gleichungen als in der Anzeige. Alte IDs behalten, wo die
+  Aufgabe bleibt (`koeffizient-ammoniak`); triviale alte Aufgaben entfallen.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- `AtomBilanzAnzeige` (C-04, `src/components/`): Teilchen und Zählleiste; Aufruf und Texte: bis zur Musterseite
+  `src/demo/atom-bilanz.yaml`. Farben aus `elementfarben.yaml`; nie nur Farbe.
+- Sonst selbst gezeichnete SVG oder frei lizenziert mit Nachweis; lesbar bei 360 px und im Dunkeln; `alt` und `caption`.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Stand und Ungeprüftes im Prozessplan unter „Recherche“. Fakten aus geöffneten Quellen, eigene Sätze. Stoffwerte aus
+`daten/stoffe.yaml` vor Nutzung an der Quelle prüfen, Gefahren aus GESTIS. Versuche für zu Hause nur harmlos;
+gefährliche (Knallgas, Magnesium) ohne Mengen und ohne Anleitung.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+Ordner `src/<kapitel>/` mit `chapter.yaml`, Seiten eintragen, Kapitel in `chapters` von `src/app.yaml`; dort
+`strand: chemie/chemische-reaktion`, jede Seite nennt `competencies` oder `recap`. `npx vp check --fix && npx vp build`,
+`npx --no -- lernapps check`, 360 px ansehen, committen.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Haltepunkte nicht mit dem Issue-Wortlaut abhaken: Recherche und Plan genehmigt der Orchestrator.

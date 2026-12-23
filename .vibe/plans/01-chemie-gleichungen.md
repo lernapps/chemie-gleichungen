@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { plan-file: 2 }
 ---
 
 # Plan: chemie-gleichungen, first version
@@ -27,18 +27,52 @@ Lernende stellen Reaktionsgleichungen auf, gleichen sie aus und berechnen damit 
 - Archetyp `explainer`: Erklärseiten mit Übungen und eine eigene Anzeige (Issue lernapps/apps#421).
 - Deutsch und Englisch (du/you), keine Klassenstufe in Texten (konzepte/epic/regeln.md §2).
 - Zuerst die gemeinsame Komponente C-04 `AtomBilanzAnzeige` (regeln.md §1); Seiten folgen später.
-- Kein Mensch hat diesen Plan einzeln bestätigt (guess): Die Checkpoints sind mit dem Wortlaut des Issues beantwortet.
+- Die Haltepunkte Recherche und Plan samt Inhaltsmethode genehmigt der Orchestrator (regeln.md, Nachtrag 1, 2026-12-23).
+  Beide warten auf seine Antwort (offene Haltepunkte unten: wartet auf Orchestrator). Die Zeilen „Creator:“ dort
+  waren keine Bestätigung; der Hook verbietet, den Wortlaut der Aufgaben zu ändern.
+- Kein `scope`: keine `open-task`, kein Material eines Auftraggebers.
 
 ## Notes
 
 - Strang `chemie/chemische-reaktion`, Format 2. Vorgaben: Branch `origin/vorgaben`, Ordner `konzepte/`.
 - Kapitel 1: `reaktionsgleichung-aufstellen`. Kapitel 2: `stoffmenge-und-molare-masse`, `stoechiometrische-berechnung`.
 - Üben: `generated` mit einer gesuchten Zahl, an anderen Gleichungen als in der Anzeige.
-- Offen: Recherche und Quellen je Kapitel. Stand in `PLAN.md`.
-- Wege: `reaktionsgleichung-aufstellen`: Atome zählen, dann Zahlen ändern; Fehler: Formel geändert. `stoffmenge-und-molare-masse`: Atome zu Päckchen bündeln; Fehler: mal statt geteilt durch M. `stoechiometrische-berechnung`: Gleichung, Stoffmengen, Massen; Fehler: Zahlen vor den Formeln vergessen.
-- Umfang: nur die zwei Kapitel; nicht: Redox (#425), Konzentration (#426). Sprachen de, en.
-- Seiten (Vorschlag): Kapitel 1 = Seiten zu `reaktionsgleichung-aufstellen` (Atome zählen; Zahlen ausgleichen), davor eine `recap`-Seite (`wortgleichung`, `formeln-von-verbindungen`). Kapitel 2 = `stoffmenge-und-molare-masse`, `stoechiometrische-berechnung`, je eine Seite.
-- Die Skip-Gründe unter Plan stehen um eine Aufgabe verschoben: Die Code-Aufgaben sind angelegt, die Skizze ist das Mockup C-04.
+- Vorwissen der App (Karte, `requires`): `wortgleichung`, `formeln-von-verbindungen` (Kap. 1); dazu `massenerhaltung`
+  (Kap. 2). `reaktionsgleichung-aufstellen` baut auf den ersten beiden auf, `stoffmenge-und-molare-masse` auf
+  `formeln-von-verbindungen`, `stoechiometrische-berechnung` auf beiden anderen Bausteinen dieser App.
+- Umfang: die zwei Kapitel; nicht: Redox (#425), Konzentration (#426), Stoffebene der Reaktion (#419), Ausbeute,
+  Gasvolumen und molares Volumen (kein Baustein). Zahlen: Stoffe mit bis zu 4 Teilnehmern, kleinste ganze Zahlen bis 9.
+  Molare Massen der 118 Elemente aus `konzepte/daten/elemente.yaml`. Sprachen de, en.
+
+### Recherche (2026-12-23)
+
+Selbst geöffnet:
+- Lernlandkarte: `map/chemie.yaml` (lernapps/apps) und die Seiten der fünf Bausteine auf lernapps.net. Richtstufen 7-8
+  (Kap. 1), 9-10 (Kap. 2). Laut Karte übt noch keine App `stoffmenge-und-molare-masse`, `stoechiometrische-berechnung`
+  und `wortgleichung`.
+- KMK, Bildungsstandards Chemie Mittlerer Schulabschluss (2004), F 3.4: Reaktionsgleichungen aus Atomerhaltung und
+  konstanten Zahlenverhältnissen. https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2004/2004_12_16-Bildungsstandards-Chemie.pdf
+- Wikipedia (nur Einleitung): Reaktionsgleichung, Stoffmenge, Mol (N_A = 6,02214076·10²³ 1/mol), Stöchiometrie,
+  Knallgas, Massenerhaltungssatz. Adressen: `https://de.wikipedia.org/wiki/<Titel>`.
+- Alte Seite `reaktionen/reaktionsgleichungen` (lernapps/chemie-reaktionen, nur gelesen): Rohstoff.
+- `.vibe/research-chemie.md` (lernapps/apps): lesbar; begründet nur die `requires`, keine Inhalte zu diesen Seiten.
+- Serlo Chemie (https://de.serlo.org/chemie): Übersicht erreichbar, keine Artikel gelesen.
+
+Nicht geprüft: Wikipedia „Molare Masse“ und „Magnesiumoxid“ (HTTP 429), Lehrpläne der Länder (nur die Vermerke der
+Karte), GESTIS (vor jedem Sicherheitshinweis zu öffnen), Stoffwerte aus `daten/stoffe.yaml` (vor Nutzung zu prüfen).
+
+### Seiten
+
+| Kapitel / Seite | Lernziel „Ich kann …“ | Bausteine | Vorwissen von außen | Fremdes |
+|---|---|---|---|---|
+| `reaktionen/das-brauchst-du` | (Wiederholung) | recap `wortgleichung`, `formeln-von-verbindungen` | | |
+| `reaktionen/reaktionsgleichungen` (ID aus #419) | eine Gleichung ausgleichen, indem ich nur die Zahlen vor den Formeln ändere | `reaktionsgleichung-aufstellen` | beide recap | Versuch (C-02) |
+| `reaktionen/ausgleichen` | auch Gleichungen mit ungeraden Zahlen planvoll ausgleichen, mit den kleinsten Zahlen | `reaktionsgleichung-aufstellen` | beide recap | |
+| `reaktionen/aufstellen` | vom Versuch über die Wortgleichung zur Reaktionsgleichung kommen | `reaktionsgleichung-aufstellen` | beide recap | Versuch (C-02) |
+| `mol/das-brauchst-du` | (Wiederholung) | recap `massenerhaltung`, `formeln-von-verbindungen` | | |
+| `mol/stoffmenge` | Stoffmenge und Teilchenzahl ineinander umrechnen | `stoffmenge-und-molare-masse` | recap | Versuch, Waage (C-02) |
+| `mol/molare-masse` | Masse, Stoffmenge und molare Masse ineinander umrechnen | `stoffmenge-und-molare-masse` | recap | Periodensystem (C-03) |
+| `mol/massen-berechnen` | aus der Masse eines Stoffes die Masse eines anderen in der Reaktion berechnen | `stoechiometrische-berechnung` | recap | Waage (C-02) |
 
 ## Explore
 
@@ -66,7 +100,7 @@ Lernende stellen Reaktionsgleichungen auf, gleichen sie aus und berechnen damit 
 - [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [x] (skipped: Offen: Recherche je Kapitel folgt vor den Seiten (PLAN.md); jetzt nur Gerüst und C-04) Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
 - [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
@@ -74,7 +108,7 @@ Lernende stellen Reaktionsgleichungen auf, gleichen sie aus und berechnen damit 
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
       Creator: Issue lernapps/apps#421: „Er ist fertig entworfen und kann ohne Rückfrage umgesetzt werden.“
@@ -126,16 +160,46 @@ Lernende stellen Reaktionsgleichungen auf, gleichen sie aus und berechnen damit 
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] (skipped: Kein Gespräch: Der Stand geht mit dem Abschlussbericht an den Auftraggeber) Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
       Creator: Issue lernapps/apps#421: „Er ist fertig entworfen und kann ohne Rückfrage umgesetzt werden.“
 
 ### Content method
 
-- Kapitel und Seiten: siehe Notes. Rechenaufgaben mit `generated` und Datei in `src/data/` (Gleichungen, Atommassen).
-- Muster: eine gesuchte Zahl vor einer Formel (`generated`, andere Gleichungen als in der Anzeige), Fehler: Index statt Zahl davor. Stoffmenge und Masse: `generated` mit Einheit, Fehler: mal statt geteilt.
-- Komponente `AtomBilanzAnzeige` (C-04): nur zeigen und ausprobieren, prüft nichts; kein Block kann Zahlen ändern und mitzählen. Vorgabe: konzepte/C-04-atom-bilanz.md.
-- Ein neues Kapitel: Ordner in `src/`, `chapter.yaml`, Eintrag in `chapters` von `src/app.yaml`.
+Je Baustein (wie Lernende dorthin kommen; Fehler, den die Rückmeldung fängt):
+- `reaktionsgleichung-aufstellen`: Beobachtung, Wortgleichung, Formeln, Atome in C-04 selbst zählen und Zahlen ändern,
+  daraus die Regel, dann ohne Anzeige an neuen Gleichungen. Fehler: Formel oder Index geändert; Zahl gilt nur für das
+  erste Atom; Metall als Paar; Sauerstoff als einzelnes Atom; Zahlen noch kürzbar.
+- `stoffmenge-und-molare-masse`: Atome sind zu klein zum Zählen, also Päckchen (Dutzend, dann Mol); M aus dem
+  Periodensystem addieren; m = n · M am Beispiel herleiten. Fehler: mal statt geteilt; Index vergessen; u mit g
+  verwechselt; gleiche Masse heiße gleich viele Teilchen.
+- `stoechiometrische-berechnung`: feste Schritte Gleichung, Stoffmengen, Massen. Fehler: Massen im Verhältnis der Zahlen
+  vor den Formeln gerechnet; diese Zahlen vergessen; Stoff verschwinde beim Verbrennen.
+
+Muster (nach regeln.md §4):
+- Zahlen ausgleichen: Übungskomponente `GleichungAusgleichen` (Zahlenfelder, ohne Zählleiste; Gleichungen nicht aus der
+  Anzeige). Grund für eine Komponente: mehrere gesuchte Zahlen, jede gekürzte Lösung prüfen, `naiv(task)` testen.
+- Rechnen: Übungskomponente oder `generated` mit Datei in `src/data/`, je mit `naiv(task)`-Test über 67 Seeds (mind.
+  70 % falsch, keine feste Antwort über 30 %).
+- Konzeptfragen: `single-choice` und `matching` mit den Fehlvorstellungen als Ablenkern; kein `ordering` mit Zahlen.
+- Anzeige `AtomBilanzAnzeige` (C-04): nur ausprobieren, prüft nichts.
+
+Je Seite (Einstieg; Wechsel; Ergebnis; Geschichte):
+- `reaktionen/das-brauchst-du`: Selbsttest; lesen, ankreuzen; bereit zum Zählen; keine.
+- `reaktionen/reaktionsgleichungen`: Knallgasprobe als Beobachtung, Zahlen in C-04 ändern; ansehen, bedienen, lesen,
+  üben; erste eigene ausgeglichene Gleichung; in der Chemiestunde beschlägt das Glas, woraus ist das Wasser?
+- `reaktionen/ausgleichen`: eine Gleichung, die durch Probieren hakt (Aluminium und Sauerstoff); Strategie, üben;
+  schafft auch schwere Fälle; ein Kontrollzettel mit Fehlern.
+- `reaktionen/aufstellen`: Magnesium verbrennt (Text, später C-02); Wort, Formel, Zahlen; vom Versuch zur Gleichung;
+  Rückblick auf das Kapitel.
+- `mol/das-brauchst-du`: Selbsttest; lesen, ankreuzen; bereit; keine.
+- `mol/stoffmenge`: Wie zählt man, was man nicht sieht? (Reis, Schrauben wiegen); schätzen, lesen, rechnen; rechnet mit
+  Päckchen; Vorratsraum des Labors.
+- `mol/molare-masse`: gleiche Masse Eisen und Schwefel, wo sind mehr Atome?; nachschlagen, rechnen; kann abwiegen, was
+  reagieren soll.
+- `mol/massen-berechnen`: Wie viel Eisen für allen Schwefel?; Schema, üben; Rechenweg in drei Schritten, Rückblick.
+
+Neues Kapitel: Ordner in `src/`, `chapter.yaml`, Eintrag in `chapters` von `src/app.yaml`.
 
 ## Code
 
@@ -148,9 +212,9 @@ Lernende stellen Reaktionsgleichungen auf, gleichen sie aus und berechnen damit 
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-explainer`.
 - [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
