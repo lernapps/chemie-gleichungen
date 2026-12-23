@@ -74,7 +74,7 @@ Ethan ist ein Gas mit der Formel C₂H₆.
 
 ### Von leicht bis schwer
 
-Zeichen: Al Aluminium, C Kohlenstoff, Cl Chlor, Fe Eisen, H Wasserstoff, N Stickstoff, O Sauerstoff, P Phosphor, Si Silicium. Zuerst prüfst du einen Zettel, dann gleichst du immer schwerere Gleichungen aus.
+Zeichen: Al Aluminium, C Kohlenstoff, Cl Chlor, Cr Chrom, Fe Eisen, H Wasserstoff, N Stickstoff, O Sauerstoff, P Phosphor, Si Silicium. Zuerst prüfst du einen Zettel, dann gleichst du immer schwerere Gleichungen aus.
 
 - Aufgabe `zettel-kuerzen` (unten)
 
@@ -125,7 +125,7 @@ Nr. | g.gleichung | g.vor | g.loesung | g.zaehlung | Lösung | F1 | F2 | F3 | F4
 4 | Al + C → Al₄C₃ | C | 4 Al + 3 C → Al₄C₃ | Al: 4 = 4, C: 3 = 3 | 3 | 0 | 6 | 1 | 4 | 2 | 5 | 6 | 7
 5 | Fe + O₂ → Fe₂O₃ | Fe₂O₃ | 4 Fe + 3 O₂ → 2 Fe₂O₃ | Fe: 4 = 4, O: 6 = 6 | 2 | 3 | 4 | 1 | 3 | 1 | 4 | 5 | 6
 6 | P + Cl₂ → PCl₅ | Cl₂ | 2 P + 5 Cl₂ → 2 PCl₅ | P: 2 = 2, Cl: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
-7 | P + O₂ → P₂O₃ | P | 4 P + 3 O₂ → 2 P₂O₃ | P: 4 = 4, O: 6 = 6 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+7 | Cr + O₂ → Cr₂O₃ | Cr | 4 Cr + 3 O₂ → 2 Cr₂O₃ | Cr: 4 = 4, O: 6 = 6 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
 8 | Fe + O₂ → Fe₂O₃ | Fe | 4 Fe + 3 O₂ → 2 Fe₂O₃ | Fe: 4 = 4, O: 6 = 6 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
 9 | Fe + Cl₂ → FeCl₃ | Fe | 2 Fe + 3 Cl₂ → 2 FeCl₃ | Fe: 2 = 2, Cl: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
 10 | Si + N₂ → Si₃N₄ | Si | 3 Si + 2 N₂ → Si₃N₄ | Si: 3 = 3, N: 4 = 4 | 3 | 0 | 6 | 1 | 4 | 2 | 5 | 6 | 7

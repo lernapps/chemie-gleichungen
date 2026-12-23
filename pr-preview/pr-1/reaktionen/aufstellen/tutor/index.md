@@ -66,13 +66,15 @@ nicht. Erst danach setzt du Zahlen davor.
 
 ### Vom Versuch zur Gleichung
 
-Zeichen: Al Aluminium, B Bor, Br Brom, Cl Chlor, Fe Eisen, K Kalium, Li Lithium, Mg Magnesium, N Stickstoff, O Sauerstoff, P Phosphor.
+Zeichen: Al Aluminium, B Bor, Br Brom, Cl Chlor, Fe Eisen, K Kalium, Li Lithium, Mg Magnesium, N Stickstoff, O Sauerstoff, P Phosphor, C Kohlenstoff, H Wasserstoff, S Schwefel, Zn Zink.
 
 - Aufgabe `formel-zum-stoff` (unten)
 
 - Aufgabe `gleichung-waehlen` (unten)
 
 - Aufgabe `gleichung-aufstellen` (unten)
+
+- Aufgabe `gleichung-aus-text` (unten)
 
 Damit kannst du den Weg gehen: beobachten, in Worten aufschreiben, Formeln setzen, ausgleichen.
 
@@ -129,4 +131,36 @@ Nr. | g.wort | g.produkt | g.vor | g.loesung | g.zaehlung | Lösung | F1 | F2 | 
 9 | Aluminium + Brom → Aluminiumbromid | AlBr₃ | Aluminium | 2 Al + 3 Br₂ → 2 AlBr₃ | Al: 2 = 2, Br: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5
 10 | Lithium + Sauerstoff → Lithiumoxid | Li₂O | Lithium | 4 Li + O₂ → 2 Li₂O | Li: 4 = 4, O: 2 = 2 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7
 11 | Bor + Sauerstoff → Boroxid | B₂O₃ | Bor | 4 B + 3 O₂ → 2 B₂O₃ | B: 4 = 4, O: 6 = 6 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7
+```
+
+### Aufgabe gleichung-aus-text
+
+- Aufgabe: „Zum Schluss alles selbst, mit neuen Stoffen. {g.text} Schreibe alle Formeln auf und stelle die Reaktionsgleichung mit den kleinsten ganzen Zahlen auf, am besten auf Papier. Welche Zahl steht vor der Formel von {g.vor}?“
+- Antwortformat: eine Zahl eintippen
+- Tipp der App: „Schreibe zuerst alle Formeln auf. Fang dann mit der Formel mit den meisten Atomen an. Was allein steht (O₂, H₂, Metalle), kommt zuletzt.“
+- Lösungsweg:
+  - Ausgeglichen: {g.loesung}
+  - Atome links = rechts: {g.zaehlung}
+- Typische Fehler und was die App sagt:
+  - F1: „Das ist die kleine Zahl in einer Formel. Gesucht ist die Zahl davor. Prüfe, ob jede Atomart links und rechts gleich oft steht.“
+  - F2: „Prüfe, ob du die kleinsten ganzen Zahlen genommen hast.“
+  - F3: „Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?“
+  - F4: „Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?“
+  - F5: „Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?“
+  - F6: „Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?“
+  - F7: „Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?“
+- Link zu Nummer n: `../?gleichung-aus-text=n&via=tutor#gleichung-aus-text`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+
+```
+Nr. | g.text | g.vor | g.loesung | g.zaehlung | Lösung | F1 | F2 | F3 | F4 | F5 | F6 | F7
+1 | Pyrit (FeS₂) wird an der Luft stark erhitzt. Es reagiert mit Sauerstoff zu Eisenoxid (Fe₂O₃) und Schwefeldioxid (SO₂). | Sauerstoff | 4 FeS₂ + 11 O₂ → 2 Fe₂O₃ + 8 SO₂ | Fe: 4 = 4, S: 8 = 8, O: 22 = 22 | 11 | 2 | 22 | 1 | 12 | 10 | 13 | 14
+2 | Zinksulfid (ZnS) wird an der Luft stark erhitzt. Es reagiert mit Sauerstoff zu Zinkoxid (ZnO) und Schwefeldioxid (SO₂). | Sauerstoff | 2 ZnS + 3 O₂ → 2 ZnO + 2 SO₂ | Zn: 2 = 2, S: 2 = 2, O: 6 = 6 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6
+3 | Ethin (C₂H₂) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | Sauerstoff | 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O | C: 4 = 4, H: 4 = 4, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8
+4 | Pentan (C₅H₁₂) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | Wasser | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C: 5 = 5, H: 12 = 12, O: 16 = 16 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9
+5 | Ethin (C₂H₂) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | Kohlenstoffdioxid | 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O | C: 4 = 4, H: 4 = 4, O: 10 = 10 | 4 | 2 | 8 | 1 | 5 | 3 | 6 | 7
+6 | Propanol (C₃H₈O) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | Wasser | 2 C₃H₈O + 9 O₂ → 6 CO₂ + 8 H₂O | C: 6 = 6, H: 16 = 16, O: 20 = 20 | 8 | 2 | 16 | 1 | 9 | 7 | 10 | 11
+7 | Propanol (C₃H₈O) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | Sauerstoff | 2 C₃H₈O + 9 O₂ → 6 CO₂ + 8 H₂O | C: 6 = 6, H: 16 = 16, O: 20 = 20 | 9 | 2 | 18 | 1 | 10 | 8 | 11 | 12
+8 | Pentan (C₅H₁₂) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | Sauerstoff | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C: 5 = 5, H: 12 = 12, O: 16 = 16 | 8 | 2 | 16 | 1 | 9 | 7 | 10 | 11
+9 | Propanol (C₃H₈O) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | Kohlenstoffdioxid | 2 C₃H₈O + 9 O₂ → 6 CO₂ + 8 H₂O | C: 6 = 6, H: 16 = 16, O: 20 = 20 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9
 ```

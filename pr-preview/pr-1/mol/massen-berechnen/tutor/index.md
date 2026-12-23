@@ -51,7 +51,7 @@ Schritt“.
 
 **Diesen Versuch macht die Lehrkraft**, mit Schutzbrille. Was am Ende übrig bleibt, reizt die Augen stark.
 
-Interaktiv: Bild: 8,4 g Natron auf der Waage. Nach dem Erhitzen liegt dort ein weißes Pulver mit 5,3 g.
+Interaktiv: Bild: 8,4 g Natron auf der Waage. Nach dem Erhitzen liegt dort ein weißes Pulver, und die Waage zeigt weniger.
 
 Beim Erhitzen zerfällt Natron. Es entstehen Soda (Natriumcarbonat, Na₂CO₃), Wasser und Kohlenstoffdioxid. Wasser
 und Gas entweichen, deshalb zeigt die Waage weniger. Die Masse ist nicht verschwunden. Aber kannst du **vorher**
@@ -103,6 +103,8 @@ auf eine Nachkommastelle.
 
 - Aufgabe `natron-soda` (unten)
 
+- Aufgabe `text-masse` (unten)
+
 Jetzt kannst du den Weg gehen: Gleichung aufstellen, Masse in Mol umrechnen, Verhältnis nutzen, wieder in Gramm.
 
 ### Aufgabe schritt-stoffmenge
@@ -121,33 +123,33 @@ Jetzt kannst du den Weg gehen: Gleichung aufstellen, Masse in Mol umrechnen, Ver
 
 ```
 Nr. | g.gleichung | g.m1 | g.geg | g.mGeg | Lösung | F1 | F2 | F3
-1 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 48 | CH₄ | 16,0 | 3 mol | 768 | 48 | 0,333
-2 | N₂ + 3 H₂ → 2 NH₃ | 12 | H₂ | 2,0 | 6 mol | 24 | 12 | 0,167
+1 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 48 | CH₄ | 16,0 | 3 mol | 768 | 48 | 0,33
+2 | N₂ + 3 H₂ → 2 NH₃ | 12 | H₂ | 2,0 | 6 mol | 24 | 12 | 0,17
 3 | 2 H₂ + O₂ → 2 H₂O | 4 | H₂ | 2,0 | 2 mol | 8 | 4 | 0,5
-4 | 4 Al + 3 O₂ → 2 Al₂O₃ | 81 | Al | 27,0 | 3 mol | 2187 | 81 | 0,333
-5 | 2 Na + Cl₂ → 2 NaCl | 106,5 | Cl₂ | 71,0 | 1,5 mol | 7561,5 | 106,5 | 0,667
+4 | 4 Al + 3 O₂ → 2 Al₂O₃ | 81 | Al | 27,0 | 3 mol | 2187 | 81 | 0,33
+5 | 2 Na + Cl₂ → 2 NaCl | 106,5 | Cl₂ | 71,0 | 1,5 mol | 7561,5 | 106,5 | 0,67
 6 | 2 H₂ + O₂ → 2 H₂O | 10 | H₂ | 2,0 | 5 mol | 20 | 10 | 0,2
 7 | 2 H₂ + O₂ → 2 H₂O | 16 | O₂ | 32,0 | 0,5 mol | 512 | 16 | 2
 8 | 4 Al + 3 O₂ → 2 Al₂O₃ | 54 | Al | 27,0 | 2 mol | 1458 | 54 | 0,5
-9 | 2 Mg + O₂ → 2 MgO | 72,9 | Mg | 24,3 | 3 mol | 1771,5 | 72,9 | 0,333
-10 | 4 Al + 3 O₂ → 2 Al₂O₃ | 192 | O₂ | 32,0 | 6 mol | 6144 | 192 | 0,167
-11 | 4 Al + 3 O₂ → 2 Al₂O₃ | 48 | O₂ | 32,0 | 1,5 mol | 1536 | 48 | 0,667
+9 | 2 Mg + O₂ → 2 MgO | 72,9 | Mg | 24,3 | 3 mol | 1771,5 | 72,9 | 0,33
+10 | 4 Al + 3 O₂ → 2 Al₂O₃ | 192 | O₂ | 32,0 | 6 mol | 6144 | 192 | 0,17
+11 | 4 Al + 3 O₂ → 2 Al₂O₃ | 48 | O₂ | 32,0 | 1,5 mol | 1536 | 48 | 0,67
 12 | 4 Al + 3 O₂ → 2 Al₂O₃ | 108 | Al | 27,0 | 4 mol | 2916 | 108 | 0,25
-13 | 2 H₂ + O₂ → 2 H₂O | 6 | H₂ | 2,0 | 3 mol | 12 | 6 | 0,333
-14 | 2 H₂ + O₂ → 2 H₂O | 48 | O₂ | 32,0 | 1,5 mol | 1536 | 48 | 0,667
-15 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 24 | CH₄ | 16,0 | 1,5 mol | 384 | 24 | 0,667
+13 | 2 H₂ + O₂ → 2 H₂O | 6 | H₂ | 2,0 | 3 mol | 12 | 6 | 0,33
+14 | 2 H₂ + O₂ → 2 H₂O | 48 | O₂ | 32,0 | 1,5 mol | 1536 | 48 | 0,67
+15 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 24 | CH₄ | 16,0 | 1,5 mol | 384 | 24 | 0,67
 16 | N₂ + 3 H₂ → 2 NH₃ | 56 | N₂ | 28,0 | 2 mol | 1568 | 56 | 0,5
 17 | Fe + S → FeS | 16,05 | S | 32,1 | 0,5 mol | 515,2 | 16,05 | 2
 18 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 8 | CH₄ | 16,0 | 0,5 mol | 128 | 8 | 2
 19 | 2 Mg + O₂ → 2 MgO | 80 | O₂ | 32,0 | 2,5 mol | 2560 | 80 | 0,4
 20 | 2 Na + Cl₂ → 2 NaCl | 11,5 | Na | 23,0 | 0,5 mol | 264,5 | 11,5 | 2
-21 | N₂ + 3 H₂ → 2 NH₃ | 42 | N₂ | 28,0 | 1,5 mol | 1176 | 42 | 0,667
-22 | 2 H₂ + O₂ → 2 H₂O | 96 | O₂ | 32,0 | 3 mol | 3072 | 96 | 0,333
+21 | N₂ + 3 H₂ → 2 NH₃ | 42 | N₂ | 28,0 | 1,5 mol | 1176 | 42 | 0,67
+22 | 2 H₂ + O₂ → 2 H₂O | 96 | O₂ | 32,0 | 3 mol | 3072 | 96 | 0,33
 23 | Fe + S → FeS | 11,16 | Fe | 55,8 | 0,2 mol | 622,7 | 11,16 | 5
 24 | 2 Mg + O₂ → 2 MgO | 97,2 | Mg | 24,3 | 4 mol | 2362 | 97,2 | 0,25
-25 | N₂ + 3 H₂ → 2 NH₃ | 84 | N₂ | 28,0 | 3 mol | 2352 | 84 | 0,333
+25 | N₂ + 3 H₂ → 2 NH₃ | 84 | N₂ | 28,0 | 3 mol | 2352 | 84 | 0,33
 26 | N₂ + 3 H₂ → 2 NH₃ | 14 | N₂ | 28,0 | 0,5 mol | 392 | 14 | 2
-27 | N₂ + 3 H₂ → 2 NH₃ | 3 | H₂ | 2,0 | 1,5 mol | 6 | 3 | 0,667
+27 | N₂ + 3 H₂ → 2 NH₃ | 3 | H₂ | 2,0 | 1,5 mol | 6 | 3 | 0,67
 ```
 
 ### Aufgabe schritt-verhaeltnis
@@ -168,13 +170,13 @@ Nr. | g.gleichung | g.m1 | g.geg | g.mGeg | Lösung | F1 | F2 | F3
 Nr. | g.gleichung | g.geg | g.n1 | g.ges | g.b | g.a | Lösung | F1 | F2 | F3
 1 | 2 Na + Cl₂ → 2 NaCl | Cl₂ | 1,5 | NaCl | 2 | 1 | 3 mol | 1,5 | 0,75 | 3,5
 2 | 4 Al + 3 O₂ → 2 Al₂O₃ | O₂ | 1,5 | Al₂O₃ | 2 | 3 | 1 mol | 1,5 | 2,25 | 3,5
-3 | 4 Al + 3 O₂ → 2 Al₂O₃ | Al | 4 | O₂ | 3 | 4 | 3 mol | 4 | 5,333 | 7
+3 | 4 Al + 3 O₂ → 2 Al₂O₃ | Al | 4 | O₂ | 3 | 4 | 3 mol | 4 | 5,33 | 7
 4 | 2 H₂ + O₂ → 2 H₂O | O₂ | 3 | H₂O | 2 | 1 | 6 mol | 3 | 1,5 | 5
 5 | 2 H₂ + O₂ → 2 H₂O | O₂ | 1,5 | H₂O | 2 | 1 | 3 mol | 1,5 | 0,75 | 3,5
 6 | 2 H₂ + O₂ → 2 H₂O | H₂ | 3 | O₂ | 1 | 2 | 1,5 mol | 3 | 6 | 4
 7 | 2 Na + Cl₂ → 2 NaCl | Na | 0,5 | Cl₂ | 1 | 2 | 0,25 mol | 0,5 | 1 | 1,5
-8 | 4 Al + 3 O₂ → 2 Al₂O₃ | Al | 2 | O₂ | 3 | 4 | 1,5 mol | 2 | 2,667 | 5
-9 | N₂ + 3 H₂ → 2 NH₃ | N₂ | 0,5 | H₂ | 3 | 1 | 1,5 mol | 0,5 | 0,167 | 3,5
+8 | 4 Al + 3 O₂ → 2 Al₂O₃ | Al | 2 | O₂ | 3 | 4 | 1,5 mol | 2 | 2,67 | 5
+9 | N₂ + 3 H₂ → 2 NH₃ | N₂ | 0,5 | H₂ | 3 | 1 | 1,5 mol | 0,5 | 0,17 | 3,5
 10 | 2 H₂ + O₂ → 2 H₂O | H₂ | 2 | O₂ | 1 | 2 | 1 mol | 2 | 4 | 3
 11 | N₂ + 3 H₂ → 2 NH₃ | H₂ | 6 | NH₃ | 2 | 3 | 4 mol | 6 | 9 | 8
 12 | N₂ + 3 H₂ → 2 NH₃ | H₂ | 1,5 | NH₃ | 2 | 3 | 1 mol | 1,5 | 2,25 | 3,5
@@ -184,7 +186,7 @@ Nr. | g.gleichung | g.geg | g.n1 | g.ges | g.b | g.a | Lösung | F1 | F2 | F3
 16 | 2 Mg + O₂ → 2 MgO | Mg | 4 | O₂ | 1 | 2 | 2 mol | 4 | 8 | 5
 17 | 4 Al + 3 O₂ → 2 Al₂O₃ | Al | 3 | Al₂O₃ | 2 | 4 | 1,5 mol | 3 | 6 | 5
 18 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | CH₄ | 3 | H₂O | 2 | 1 | 6 mol | 3 | 1,5 | 5
-19 | N₂ + 3 H₂ → 2 NH₃ | N₂ | 2 | H₂ | 3 | 1 | 6 mol | 2 | 0,667 | 5
+19 | N₂ + 3 H₂ → 2 NH₃ | N₂ | 2 | H₂ | 3 | 1 | 6 mol | 2 | 0,67 | 5
 20 | 2 H₂ + O₂ → 2 H₂O | H₂ | 5 | O₂ | 1 | 2 | 2,5 mol | 5 | 10 | 6
 21 | 4 Al + 3 O₂ → 2 Al₂O₃ | O₂ | 6 | Al₂O₃ | 2 | 3 | 4 mol | 6 | 9 | 8
 22 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | CH₄ | 1,5 | H₂O | 2 | 1 | 3 mol | 1,5 | 0,75 | 3,5
@@ -246,7 +248,7 @@ Nr. | g.gleichung | g.m1 | g.geg | g.mGeg | g.ges | g.mGes | g.n1 | g.b | g.a | 
 - Aufgabe: Zurück zum Natron: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂. M(NaHCO₃) = 84,0 g/mol, M(Na₂CO₃) = 106,0 g/mol. Jetzt liegen 21,0 g Natron in der Schale. Wie viel g Soda bleiben? Runde auf eine Nachkommastelle.
 - Antwortformat: eine Zahl eintippen (g)
 - Lösung: 13,3 g
-- Erklärung: n = 0,25 mol Natron, 0,125 mol Soda, m = 0,125 mol · 106,0 g/mol = 13,25 g ≈ 13,3 g. Derselbe Weg liefert für 8,4 g Natron die 5,3 g, die die Waage im Versuch zeigte.
+- Erklärung: n = 0,25 mol Natron, 0,125 mol Soda, m = 0,125 mol · 106,0 g/mol = 13,25 g ≈ 13,3 g. Derselbe Weg liefert für die 8,4 g aus dem Versuch 5,3 g Soda.
 - Tipp der App: Geh die drei Schritte. Achte auf die 2 vor NaHCO₃.
 - Typische Fehler und was die App sagt:
   - 13.25: Dein Weg stimmt. Runde zum Schluss auf eine Nachkommastelle, bei 5 nach oben.
@@ -255,3 +257,35 @@ Nr. | g.gleichung | g.m1 | g.geg | g.mGeg | g.ges | g.mGes | g.n1 | g.b | g.a | 
   - 10.5: Die Zahlen vor den Formeln gelten für Mol, nicht für Gramm.
   - 21: Beim Erhitzen entweichen Wasser und Gas. Das Produkt allein wiegt weniger.
 - Link: [../?via=tutor#natron-soda](../?via=tutor#natron-soda)
+
+### Aufgabe text-masse
+
+- Aufgabe: „Zum Schluss alles selbst, vom Text zur Masse. {g.text} {g.m1} g {g.geg} reagieren. Welche Masse {g.ges} in g gehört dazu? Atommassen: {g.atome}. Schreibe Formeln und Gleichung auf, gleiche aus und rechne dann. Runde die Masse am Ende auf eine Nachkommastelle.“
+- Antwortformat: eine Zahl eintippen (g)
+- Tipp der App: „Erst die Formeln (welche Elemente kommen als Moleküle vor?), dann ausgleichen, dann die molaren Massen, dann die drei Schritte.“
+- Lösungsweg:
+  - Gleichung: {g.gleichung}. M({g.fGeg}) = {g.mGeg} g/mol, M({g.fGes}) = {g.mGes} g/mol.
+  - n({g.fGeg}) = {g.m1} g : {g.mGeg} g/mol = {g.n1} mol.
+  - n({g.fGes}) = {g.n1} mol · {g.b} : {g.a} = {g.n2} mol.
+  - m({g.fGes}) = {g.n2} mol · {g.mGes} g/mol ≈ {answer} g.
+- Typische Fehler und was die App sagt:
+  - F1: „Prüfe zwei Dinge. Die Zahlen vor den Formeln gelten für Mol, nicht für Gramm. Und am Ende zählt die molare Masse des gesuchten Stoffs.“
+  - F2: „Dein Weg stimmt. Runde zum Schluss auf eine Nachkommastelle, bei 5 nach oben.“
+  - F3: „Dein Weg stimmt. Runde zum Schluss auf eine Nachkommastelle, bei 5 nach oben.“
+  - F4: „Du hast die Gramm übernommen. Rechne zuerst in Mol um.“
+  - F5: „Du hast das Verhältnis vertauscht. Die Zahl vor dem Gesuchten steht oben im Bruch.“
+  - F6: „Das ist die Stoffmenge in mol. Gefragt ist die Masse in g.“
+  - F7: „Ist deine Gleichung ausgeglichen, und hast du die Zahlen vor den Formeln benutzt?“
+- Link zu Nummer n: `../?text-masse=n&via=tutor#text-masse`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
+
+```
+Nr. | g.text | g.m1 | g.geg | g.ges | g.atome | g.gleichung | g.fGeg | g.mGeg | g.fGes | g.mGes | g.n1 | g.b | g.a | g.n2 | Lösung | F1 | F2 | F3 | F4 | F5 | F6 | F7
+1 | Pentan (C₅H₁₂) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | 14,4 | Pentan | Wasser | C 12,0 u, H 1,0 u, O 16,0 u | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C₅H₁₂ | 72,0 | H₂O | 18,0 | 0,2 | 6 | 1 | 1,2 | 21,6 g | 86,4 | −1 | −1 | 14,4 | 0,6 | 1,2 | 3,6
+2 | Pentan (C₅H₁₂) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | 14,4 | Pentan | Kohlenstoffdioxid | C 12,0 u, H 1,0 u, O 16,0 u | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C₅H₁₂ | 72,0 | CO₂ | 44,0 | 0,2 | 5 | 1 | 1 | 44 g | 72 | −1 | −1 | 14,4 | 1,8 | 1 | 8,8
+3 | Aluminium reagiert mit Brom zu Aluminiumbromid (AlBr₃). | 5,4 | Aluminium | Brom | Al 27,0 u, Br 79,9 u | 2 Al + 3 Br₂ → 2 AlBr₃ | Al | 27,0 | Br₂ | 159,8 | 0,2 | 3 | 2 | 0,3 | 47,9 g | 8,1 | 47,94 | −1 | 5,4 | 21,3 | 0,3 | 32
+4 | Pentan (C₅H₁₂) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | 36 | Pentan | Sauerstoff | C 12,0 u, H 1,0 u, O 16,0 u | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C₅H₁₂ | 72,0 | O₂ | 32,0 | 0,5 | 8 | 1 | 4 | 128 g | 288 | −1 | −1 | 36 | 2 | 4 | 16
+5 | Zinksulfid (ZnS) wird an der Luft stark erhitzt. Es reagiert mit Sauerstoff zu Zinkoxid (ZnO) und Schwefeldioxid (SO₂). | 19,5 | Zinksulfid | Sauerstoff | Zn 65,4 u, S 32,1 u, O 16,0 u | 2 ZnS + 3 O₂ → 2 ZnO + 2 SO₂ | ZnS | 97,5 | O₂ | 32,0 | 0,2 | 3 | 2 | 0,3 | 9,6 g | 29,3 | −1 | −1 | 19,5 | 4,3 | 0,3 | 6,4
+6 | Lithium reagiert mit Stickstoff zu Lithiumnitrid (Li₃N). | 41,4 | Lithium | Lithiumnitrid | Li 6,9 u, N 14,0 u | 6 Li + N₂ → 2 Li₃N | Li | 6,9 | Li₃N | 34,7 | 6 | 2 | 6 | 2 | 69,4 g | 13,8 | −1 | −1 | 41,4 | 624,6 | 2 | 208,2
+7 | Propanol (C₃H₈O) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser. | 12 | Propanol | Kohlenstoffdioxid | C 12,0 u, H 1,0 u, O 16,0 u | 2 C₃H₈O + 9 O₂ → 6 CO₂ + 8 H₂O | C₃H₈O | 60,0 | CO₂ | 44,0 | 0,2 | 6 | 2 | 0,6 | 26,4 g | 36 | −1 | −1 | 12 | 2,9 | 0,6 | 8,8
+```
