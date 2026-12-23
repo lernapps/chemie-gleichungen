@@ -116,11 +116,13 @@ blocks:
       - type: text
         text:
           de: |
-            Runde jede Atommasse zuerst auf eine Nachkommastelle. Runde das Ergebnis nur, wenn mehr als zwei
-            Nachkommastellen herauskommen. Fang oben an: erst M, dann m, dann n, zuletzt die Teilchen.
+            Die Atommassen stehen in den Aufgaben schon auf eine Nachkommastelle gerundet. Die molare Masse gibst du mit
+            einer Nachkommastelle an. Runde andere Ergebnisse nur, wenn mehr als zwei Nachkommastellen herauskommen.
+            Fang oben an: erst M, dann m, dann n, zuletzt die Teilchen.
           en: |
-            First round each atomic mass to one decimal place. Round your result only if more than two decimal places come out. Start at
-            the top: first M, then m, then n, last the particles.
+            The atomic masses in the tasks are already rounded to one decimal place. Give the molar mass with one decimal
+            place. Round other results only if more than two decimal places come out. Start at the top: first M, then m,
+            then n, last the particles.
       - type: generated
         id: molare-masse-bestimmen
         given:

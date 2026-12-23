@@ -214,3 +214,41 @@ Triviale Übungen: keine gefunden. Über der Zielstufe: keine ganze Übung; einz
 - Fachliche Richtigkeit der Chemie, Sicherheitsangaben, Quellen und Bildrechte (das ist die fachliche Schlussprüfung).
 - `vp test` (naiv-Test über 67 Seeds) und die e2e-Tests nicht ausgeführt.
 - Die Lernlandkarte selbst nicht geöffnet; Lernziele aus `app-content` und dem Issue genommen.
+
+## Nachprüfung
+
+Stand: Branch `work`, Commit fd0bf50, 2026-12-23. Nur die behobenen Stellen, bei 360 px im Browser (Chromium), danach
+Quellen und Datensätze. Alle Gleichungen der vier Ausgleichs-Pools, von `wortgleichungen` und `mol-reaktionen` per
+Skript nachgezählt (ausgeglichen, kleinste Zahlen, `zahl`, `zaehlung`), alle Zahlen in `mol-reaktionen`, `mol-atome`,
+`mol-formeln`, `mol-portionen` nachgerechnet: kein Fehler. `lernapps check` 0 Fehler, `vp test` 80 von 80.
+
+| Fund | Stand | Beleg |
+|---|---|---|
+| 1 | erledigt | `/mol/einschaetzung/` Seite 2: „M von H₂S … Atommassen in u: H 1,0; S 32,1. Runde auf eine Nachkommastelle.“ |
+| 2 | erledigt | Rundung steht in beiden Aufgaben; „17,75“ und „17,7“, „13,25“ und „13,2“ → „Dein Weg stimmt. Runde …“ |
+| 3 | erledigt | H₂O nicht mehr in `mol-formeln.yaml`; Lösungsschritt „32,1 + 2 · 16,0 = 64,1“ |
+| 4 | erledigt, mit Rest | Zettel → Oxide → Brennstoffe → gemischt, je eigener Tipp; kein Sprung am Anfang. Reste unten (a, b) |
+| 5 | erledigt | `gleiche-stoffmenge`: Fragen statt Lösung; `natron-soda` „5,3“ → „Geh die drei Schritte. Achte auf die 2 vor NaHCO₃.“ |
+| 6 | erledigt, mit Rest | „3“, „1“, „38,3“ werden erkannt. „38,25“ und „85,33“ (vertauscht, ungerundet) fallen weiter auf „Lies dazu noch einmal …“ |
+| 7 | zum Teil | `ausgleichen`: „16“ bei C₅H₁₂ → Hinweis auf zwei Atome je Molekül. `koeffizient-finden` (Seite 1) hat noch die alte Meldung |
+| 12 | erledigt | `atomzahl` (zwei Schritte) am Schluss von `stoffmenge`; „3,01“ und „1“ werden erkannt |
+| 15 | zum Teil | Seite 1, Regel `ausgleichen`, `aufstellen`, Tipp „gemischt“ gleich. Tipp `koeffizient-oxid` widerspricht (Rest a) |
+| 16 | zum Teil | „links zu wenig: 1“ und „M = 18,0 g/mol“ erledigt; „≈ 17 g“ bei exaktem Wert steht noch |
+| 19 | erledigt | „Ein Brennstoff verbrennt.“ vor den Formeln |
+
+Neue Funde „muss vor dem Merge“: keine. Rückmeldungen und Tipps der geänderten Aufgaben nennen kein Ergebnis.
+
+Kann später (neu oder Rest):
+
+- a) Tipp `koeffizient-oxid` „Fang beim Molekül an (O₂ oder Cl₂)“ steht gegen Regel 1 derselben Seite („O₂ … kommt
+  zuletzt“) und passt nicht zu Al + C → Al₄C₃ (kein Molekül) und Si + N₂ → Si₃N₄.
+- b) Stufung: Die größten Zahlen stehen in der Mitte (C₄H₁₀: 2, 13, 8, 10; C₃H₆: 9), der Schluss-Pool enthält Leichteres
+  (Fe₂O₃ + H₂: 1, 3, 2, 3). C₄H₁₀ mit 13 kommt auch in der Selbsteinschätzung. Vorschlag: C₄H₁₀ und C₃H₆ in den Schluss.
+- c) N₂ + O₂ → N₂O₅ ist ausgeglichen, entsteht so aber nicht aus den Elementen. Besser streichen oder ersetzen.
+  Al + C → Al₄C₃, „vor C“: Antwort ist die kleine Zahl im Produkt, ablesbar.
+- d) Halbe Zahl („6,5“ vor O₂) und nicht verdoppelt („2“ vor NH₃ statt 4) bekommen keine eigene Meldung.
+- e) P + O₂ → P₂O₅ steht jetzt in `gleichungen-oxide` und `wortgleichungen` mit derselben gefragten Zahl (wie Fund 11).
+- f) `molare-masse`, Absatz über den Übungen: „Runde jede Atommasse zuerst …“ ist überholt, die Massen stehen gerundet
+  in der Aufgabe. Das Ablesen aus dem Periodensystem wird damit nicht mehr geübt.
+
+Nicht nachgeprüft: Englisch der neuen Texte nur gelesen, nicht im Browser; Funde 8–11, 13, 14, 17, 18, 20.

@@ -80,10 +80,10 @@
     "zaehlung": "Al: 4 = 4, C: 3 = 3",
   }
 - {
-    "gleichung": "N₂ + O₂ → N₂O₅",
-    "vor": "O₂",
+    "gleichung": "P + Cl₂ → PCl₅",
+    "vor": "Cl₂",
     "zahl": 5,
     "klein": 2,
-    "loesung": "2 N₂ + 5 O₂ → 2 N₂O₅",
-    "zaehlung": "N: 4 = 4, O: 10 = 10",
+    "loesung": "2 P + 5 Cl₂ → 2 PCl₅",
+    "zaehlung": "P: 2 = 2, Cl: 10 = 10",
   }

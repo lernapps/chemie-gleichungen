@@ -196,8 +196,8 @@ blocks:
               de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
               en: "Put your number in and count each kind of atom left and right. Which one does not match?"
         hint:
-          de: "Fang beim Molekül an (O₂ oder Cl₂): Es bringt seine Atome nur zu zweit. Welche Zahl passt zur 2 und zur kleinen Zahl im Produkt?"
-          en: "Start with the molecule (O₂ or Cl₂): it brings its atoms only in pairs. Which number fits both 2 and the small number in the product?"
+          de: "Fang mit der Formel mit den meisten Atomen an, hier dem Produkt. Was allein steht (wie O₂, C oder ein Metall), kommt zuletzt. Bleibt dabei eine halbe Zahl, verdopple alle Zahlen."
+          en: "Start with the formula with the most atoms, here the product. Whatever stands alone (like O₂, C or a metal) comes last. If that leaves a half, double all numbers."
         steps:
           - de: "Ausgeglichen: {{g.loesung}}"
             en: "Balanced: {{g.loesung}}"
