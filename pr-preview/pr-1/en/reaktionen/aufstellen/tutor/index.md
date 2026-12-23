@@ -43,11 +43,11 @@ From an experiment through a word equation to a chemical equation, in three step
 
 ### A bright flash
 
-In the chemistry room you write down experiments in short with formulas. The result is called a chemical
-equation. Today you write one yourself.
+Magnesium ribbon is a thin, grey strip of metal. In the chemistry room the teacher holds a piece of it with tongs in
+a flame. The ribbon burns with a glaring white light. A white powder is left: magnesium oxide.
 
-The teacher holds a piece of magnesium ribbon with tongs in a flame. It is a thin, grey strip of metal.
-The ribbon burns with a glaring white light. A white, brittle powder is left: magnesium oxide.
+How do you write down this experiment in short with formulas? Such a line of formulas is called a chemical
+equation. Today you write one yourself.
 
 **Only the teacher does this experiment**, wearing safety goggles. The glaring light dazzles. So the teacher
 shields the flame, for example with a protective filter. Still, never look straight into it.

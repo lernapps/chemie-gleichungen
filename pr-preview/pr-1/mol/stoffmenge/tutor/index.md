@@ -43,12 +43,12 @@ Atome sind zu klein zum Zählen. Deshalb zählst du sie in Päckchen, dem Mol.
 
 ### Drei Gläser auf der Waage
 
-Stoffe bestehen aus Teilchen, die zu klein zum Zählen sind. Im Vorratsraum eines Chemielabors wiegt die
-Lehrkraft drei Gläser mit Stoffen. Du schaust zu: Wie viele Teilchen stecken wohl darin?
+Drei Gläser stehen neben einer Waage. Du schaust zu, wie die Lehrkraft sie im Vorratsraum des Chemielabors wiegt.
+In den Gläsern sind Stoffe. Stoffe bestehen aus Teilchen, die zu klein zum Zählen sind. Wie viele stecken wohl darin?
 
 Was in einem Glas liegt, ist eine Stoffportion. Das ist eine bestimmte Menge eines Stoffes.
 
-**Das siehst du:** die Waage mit leerem Glas auf null gestellt, dann eine Portion nach der anderen. **Das
+**Das siehst du:** Die Waage zeigt mit leerem Glas null. Dann kommt eine Portion nach der anderen. **Das
 bedienst du:** „Zurück“ und „Nächster Schritt“.
 
 Interaktiv: Bild: Ein Glas auf der Waage. Nacheinander liegen darin 12,0 g Kohlenstoff, 55,8 g Eisen und 24,3 g Magnesium.

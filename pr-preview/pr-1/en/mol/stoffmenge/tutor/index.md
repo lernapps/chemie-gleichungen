@@ -43,12 +43,12 @@ Atoms are too small to count. So you count them in packets, the mole.
 
 ### Three jars on the balance
 
-Substances are made of particles that are too small to count. In the storeroom of a chemistry lab, the teacher
-weighs three jars of substances. You watch: how many particles might they hold?
+Three jars stand next to a balance. You watch the teacher weigh them in the storeroom of a chemistry lab. The jars
+hold substances. Substances are made of particles that are too small to count. How many might be in there?
 
 What is in one jar is a portion. That is a certain quantity of a substance.
 
-**What you see:** the balance set to zero with an empty jar, then one portion after another. **What you
+**What you see:** with an empty jar the balance shows zero. Then one portion follows another. **What you
 do:** “Back” and “Next step”.
 
 Interactive: Picture: a jar on a balance. It holds 12.0 g of carbon, 55.8 g of iron and 24.3 g of magnesium, one after another.

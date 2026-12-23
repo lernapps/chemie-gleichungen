@@ -43,11 +43,11 @@ Vom Versuch über die Wortgleichung zur Reaktionsgleichung, in drei Schritten.
 
 ### Ein heller Blitz
 
-Im Chemieraum schreibst du Versuche kurz mit Formeln auf. Was so entsteht, heißt Reaktionsgleichung. Heute stellst
-du selbst eine auf.
+Magnesiumband ist ein dünner, grauer Streifen aus Metall. Im Chemieraum hält die Lehrkraft ein Stück davon mit der
+Zange in eine Flamme. Das Band brennt mit grellem weißem Licht. Zurück bleibt ein weißes Pulver: Magnesiumoxid.
 
-Die Lehrkraft hält ein Stück Magnesiumband mit der Zange in eine Flamme. Das ist ein dünner, grauer Metallstreifen.
-Das Band brennt mit grellem weißem Licht. Zurück bleibt ein weißes, sprödes Pulver: Magnesiumoxid.
+Wie schreibst du diesen Versuch kurz mit Formeln auf? So eine Zeile aus Formeln heißt Reaktionsgleichung. Heute
+stellst du selbst eine auf.
 
 **Nur die Lehrkraft macht diesen Versuch**, mit Schutzbrille. Das grelle Licht blendet. Deshalb schirmt die
 Lehrkraft die Flamme ab, zum Beispiel mit einem Schutzfilter. Schau trotzdem nie direkt hinein.

@@ -39,15 +39,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Geschickt ausgleichen“
 
-Wenn Probieren hakt. Du gleichst Gleichungen mit ungeraden Zahlen planvoll aus und nimmst die kleinsten Zahlen.
+Wenn Probieren nicht reicht. Du gleichst Gleichungen mit ungeraden Zahlen planvoll aus und nimmst die kleinsten Zahlen.
 
-### Wo Probieren hakt
+### Wenn Probieren nicht reicht
 
-Im Chemieunterricht schreibst du Reaktionen als Reaktionsgleichung auf. Links und rechts vom Pfeil stehen darin
-gleich viele Atome. Ali aus deiner Klasse will aufschreiben, wie das Metall Aluminium verbrennt. Du hilfst dabei.
+Ali aus deiner Klasse will aufschreiben, wie das Metall Aluminium verbrennt. Du hilfst in der Chemiestunde dabei.
+Ali braucht dafür eine Reaktionsgleichung. Darin stehen links und rechts vom Pfeil gleich viele Atome.
 
-Der Anfang ist Al + O₂ → Al₂O₃. Ali setzt Zahlen davor, streicht sie durch und setzt neue. Rechts kommen immer
-3 O-Atome pro Al₂O₃ dazu, links immer 2 pro O₂. Wie passt das zusammen?
+Dabei entsteht Aluminiumoxid. Ali beginnt so: Al + O₂ → Al₂O₃. Ali setzt Zahlen davor, streicht sie durch und
+setzt neue. Rechts bringt jedes Al₂O₃ drei O-Atome mit. Links bringt jedes O₂ zwei mit. Wie passt das zusammen?
 
 ### Am Modell probieren
 

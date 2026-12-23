@@ -41,11 +41,11 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 The equation becomes a calculation in three steps. This is how you work out which masses react.
 
-### The powder gets lighter
+### What happens to the powder?
 
-In a chemistry lab you often want to know in advance how much substance will form. To learn this, you watch the
-teacher. The teacher heats baking soda long and strongly. Baking soda is a white powder from the baking shelf.
-Chemists call it sodium hydrogencarbonate.
+You may know baking soda as a white powder from the kitchen cupboard. Today the teacher heats it strongly for a
+long time in a chemistry lab. You watch. How much substance is left at the end? People often want to know that
+beforehand. Chemists call baking soda sodium hydrogencarbonate.
 
 **What you see:** baking soda on the balance, before and after. **What you do:** “Back” and “Next step”.
 
@@ -53,12 +53,12 @@ Chemists call it sodium hydrogencarbonate.
 
 Interactive: Picture: 8.4 g of baking soda on a balance. After heating there is a white powder, and the balance shows less.
 
-When heated, baking soda breaks down. It forms soda (sodium carbonate, Na₂CO₃), water and carbon dioxide. Water
+When heated, baking soda breaks down. It forms washing soda (sodium carbonate, Na₂CO₃), water and carbon dioxide. Water
 and gas escape, so the balance shows less. The mass has not disappeared. But can you work out **in advance** how
-much soda will be left, for any amount of baking soda? You will learn that here.
+much washing soda will be left, for any amount of baking soda? You will learn that here.
 
-A second experiment: the teacher heats iron powder with sulfur powder (only in a fume hood and wearing safety
-goggles). It glows and a
+A second experiment: the teacher heats iron powder with sulfur powder. This is only done with safety goggles in
+a fume hood. A fume hood sucks harmful gases away. The mixture glows and a
 dark grey solid forms, iron sulfide. With too little iron some sulfur is left over. **How much iron do you
 need for all the sulfur?**
 
@@ -247,15 +247,15 @@ No. | g.gleichung | g.m1 | g.geg | g.mGeg | g.ges | g.mGes | g.n1 | g.b | g.a | 
 
 ### Exercise natron-soda
 
-- Task: Back to the baking soda: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂. M(NaHCO₃) = 84.0 g/mol, M(Na₂CO₃) = 106.0 g/mol. Now there are 21.0 g of baking soda in the dish. How many g of soda remain? Round to one decimal place.
+- Task: Back to the baking soda: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂. M(NaHCO₃) = 84.0 g/mol, M(Na₂CO₃) = 106.0 g/mol. Now there are 21.0 g of baking soda in the dish. How many g of washing soda remain? Round to one decimal place.
 - Answer format: type a number (g)
 - Solution: 13.3 g
-- Explanation: n = 0.25 mol of baking soda, 0.125 mol of soda, m = 0.125 mol × 106.0 g/mol = 13.25 g ≈ 13.3 g. The same way gives 5.3 g of soda for the 8.4 g in the experiment.
+- Explanation: n = 0.25 mol of baking soda, 0.125 mol of washing soda, m = 0.125 mol × 106.0 g/mol = 13.25 g ≈ 13.3 g. The same way gives 5.3 g of washing soda for the 8.4 g in the experiment.
 - The app's hint: Go through the three steps. Watch the 2 before NaHCO₃.
 - Typical mistakes and what the app says:
   - 13.25: Your way is right. Round the result to one decimal place at the end, rounding 5 up.
   - 13.2: Your way is right. Round the result to one decimal place at the end, rounding 5 up.
-  - 26.5: You left out the numbers before the formulas. How many mol of soda go with the baking soda?
+  - 26.5: You left out the numbers before the formulas. How many mol of washing soda go with the baking soda?
   - 10.5: The numbers before the formulas are for moles, not for grams.
   - 21: On heating water and gas escape. The product alone weighs less.
 - Link: [../?via=tutor#natron-soda](../?via=tutor#natron-soda)

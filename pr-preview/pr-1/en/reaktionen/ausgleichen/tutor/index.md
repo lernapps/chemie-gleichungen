@@ -39,15 +39,16 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Balancing with a plan”
 
-When trial and error gets stuck. You balance equations with odd numbers with a plan and use the smallest numbers.
+When trial and error is not enough. You balance equations with odd numbers with a plan and use the smallest numbers.
 
-### Where trying gets stuck
+### When trying is not enough
 
-In chemistry class you write reactions as chemical equations. They have equally many atoms on both sides of the
-arrow. Ali from your class wants to write down how the metal aluminium burns. You help.
+Ali from your class wants to write down how the metal aluminium burns. You help in chemistry class. Ali needs a
+chemical equation for this. It has the same number of atoms on both sides of the arrow.
 
-The start is Al + O₂ → Al₂O₃. Ali puts numbers in front, crosses them out and tries new ones. On the right,
-O atoms always come in threes, one Al₂O₃ each. On the left, they come in twos, one O₂ each. How can this fit?
+This makes aluminium oxide. Ali starts like this: Al + O₂ → Al₂O₃. Ali puts numbers in front, crosses them out
+and tries new ones. On the right, each Al₂O₃ brings three O atoms. On the left, each O₂ brings two. How can
+this fit?
 
 ### Try it on the model
 

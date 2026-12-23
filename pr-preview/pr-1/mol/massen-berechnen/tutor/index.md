@@ -41,11 +41,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus der Gleichung wird ein Rechenweg in drei Schritten. So berechnest du, welche Massen reagieren.
 
-### Das Pulver wird leichter
+### Was passiert mit dem Pulver?
 
-Im Chemielabor will man oft vorher wissen, wie viel Stoff entsteht. Dazu schaust du der Lehrkraft zu: Sie erhitzt
-Natron lange und kräftig. Natron ist ein weißes Pulver aus dem Küchenschrank. Chemisch heißt es
-Natriumhydrogencarbonat.
+Natron kennst du vielleicht als weißes Pulver aus dem Küchenschrank. Heute erhitzt die Lehrkraft es im Chemielabor
+lange und kräftig. Du schaust zu. Wie viel Stoff bleibt am Ende? Das will man oft vorher wissen. Chemisch heißt
+Natron Natriumhydrogencarbonat.
 
 **Das siehst du:** Natron auf der Waage, vorher und nachher. **Das bedienst du:** „Zurück“ und „Nächster
 Schritt“.
@@ -58,8 +58,8 @@ Beim Erhitzen zerfällt Natron. Es entstehen Soda (Natriumcarbonat, Na₂CO₃),
 und Gas entweichen, deshalb zeigt die Waage weniger. Die Masse ist nicht verschwunden. Aber kannst du **vorher**
 ausrechnen, wie viel Soda übrig bleibt, für jede Menge Natron? Das lernst du hier.
 
-Ein zweiter Versuch: Die Lehrkraft erhitzt Eisenpulver mit Schwefelpulver (nur unter dem Abzug und mit
-Schutzbrille). Es glüht auf,
+Ein zweiter Versuch: Die Lehrkraft erhitzt Eisenpulver mit Schwefelpulver. Das geht nur mit Schutzbrille unter
+dem Abzug. Der Abzug saugt schädliche Gase weg. Das Gemisch glüht auf,
 und ein dunkelgrauer Feststoff entsteht, das Eisensulfid. Hat man zu wenig Eisen, bleibt Schwefel übrig. **Wie
 viel Eisen braucht man für allen Schwefel?**
 
