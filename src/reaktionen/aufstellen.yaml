@@ -145,8 +145,8 @@ blocks:
               de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?"
               en: "Put your number in and count each kind of atom left and right. Is each element that stands alone written correctly?"
         hint:
-          de: Schreibe zuerst alle Formeln auf. Gleiche dann die Atomart aus, die im Produkt die größte kleine Zahl hat.
-          en: Write all formulas first. Then balance the kind of atom with the largest small number in the product.
+          de: "Schreibe zuerst alle Formeln auf. Fang dann mit der Formel mit den meisten Atomen an. Was allein steht (O₂, H₂, Metalle), kommt zuletzt."
+          en: "Write all formulas first. Then start with the formula with the most atoms. Whatever stands alone (O₂, H₂, metals) comes last."
         steps:
           - de: "Ausgeglichen: {{g.loesung}}"
             en: "Balanced: {{g.loesung}}"

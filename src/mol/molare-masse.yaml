@@ -127,8 +127,8 @@ blocks:
           s: { pick: 1, from: { data: mol-formeln } }
         task:
           text:
-            de: "Wie groß ist die molare Masse M von {{s.formel}} in g/mol? Prüfe: Hast du jedes Atom gezählt?"
-            en: "What is the molar mass M of {{s.formel}} in g/mol? Check: did you count every atom?"
+            de: "Wie groß ist die molare Masse M von {{s.formel}} in g/mol? Atommassen in u: {{s.massen}}. Runde auf eine Nachkommastelle. Prüfe: Hast du jedes Atom gezählt?"
+            en: "What is the molar mass M of {{s.formel}} in g/mol? Atomic masses in u: {{s.massen}}. Round to one decimal place. Check: did you count every atom?"
         answer:
           {
             value: "s.molar",
@@ -147,16 +147,16 @@ blocks:
           de: Schreibe jede Atomart auf, ihre Masse daneben und wie oft sie vorkommt. Addiere dann.
           en: Write down each kind of atom, its mass next to it and how often it occurs. Then add.
         steps:
-          - de: "M({{s.formel}}) = {{answer}} g/mol."
-            en: "M({{s.formel}}) = {{answer}} g/mol."
+          - de: "M({{s.formel}}) = {{s.rechnung}} = {{answer}} (in g/mol)."
+            en: "M({{s.formel}}) = {{s.rechnung}} = {{answer}} (in g/mol)."
       - type: generated
         id: masse-aus-mol
         given:
           p: { pick: 1, from: { data: mol-portionen } }
         task:
           text:
-            de: "Wie viel Gramm wiegen {{p.n}} mol {{p.formel}}? M = {{p.molar}} g/mol. Prüfe: Mehr Mol wiegen mehr."
-            en: "How many grams do {{p.n}} mol of {{p.formel}} weigh? M = {{p.molar}} g/mol. Check: more moles weigh more."
+            de: "Wie viel Gramm wiegen {{p.n}} mol {{p.formel}}? M = {{p.mText}} g/mol. Prüfe: Mehr Mol wiegen mehr."
+            en: "How many grams do {{p.n}} mol of {{p.formel}} weigh? M = {{p.mText}} g/mol. Check: more moles weigh more."
         answer:
           {
             value: "p.m",
@@ -179,16 +179,16 @@ blocks:
           de: "Nutze m = n · M."
           en: "Use m = n × M."
         steps:
-          - de: "m = {{p.n}} mol · {{p.molar}} g/mol = {{answer}} g."
-            en: "m = {{p.n}} mol × {{p.molar}} g/mol = {{answer}} g."
+          - de: "m = {{p.n}} mol · {{p.mText}} g/mol = {{answer}} g."
+            en: "m = {{p.n}} mol × {{p.mText}} g/mol = {{answer}} g."
       - type: generated
         id: mol-aus-masse
         given:
           p: { pick: 1, from: { data: mol-portionen } }
         task:
           text:
-            de: "{{p.m}} g {{p.formel}} mit M = {{p.molar}} g/mol: Wie groß ist die Stoffmenge in mol? Prüfe: Deine Zahl mal M muss die Masse ergeben."
-            en: "{{p.m}} g of {{p.formel}} with M = {{p.molar}} g/mol: what is the amount of substance in mol? Check: your number times M must give the mass."
+            de: "{{p.m}} g {{p.formel}} mit M = {{p.mText}} g/mol: Wie groß ist die Stoffmenge in mol? Prüfe: Deine Zahl mal M muss die Masse ergeben."
+            en: "{{p.m}} g of {{p.formel}} with M = {{p.mText}} g/mol: what is the amount of substance in mol? Check: your number times M must give the mass."
         answer:
           {
             value: "p.n",
@@ -211,16 +211,16 @@ blocks:
           de: "n = m : M. Die Einheit g kürzt sich weg."
           en: "n = m ÷ M. The unit g cancels."
         steps:
-          - de: "n = {{p.m}} g : {{p.molar}} g/mol = {{answer}} mol."
-            en: "n = {{p.m}} g ÷ {{p.molar}} g/mol = {{answer}} mol."
+          - de: "n = {{p.m}} g : {{p.mText}} g/mol = {{answer}} mol."
+            en: "n = {{p.m}} g ÷ {{p.mText}} g/mol = {{answer}} mol."
       - type: generated
         id: teilchen-aus-masse
         given:
           p: { pick: 1, from: { data: mol-portionen } }
         task:
           text:
-            de: "Zwei Schritte: Wie viele Teilchen stecken in {{p.m}} g {{p.formel}} (M = {{p.molar}} g/mol)? Gib die Zahl vor · 10²³ an und rechne mit 6,02 · 10²³ je mol. Rechne in zwei Zeilen: erst Mol, dann Teilchen."
-            en: "Two steps: how many particles are in {{p.m}} g of {{p.formel}} (M = {{p.molar}} g/mol)? Give the number in front of × 10²³ and use 6.02 × 10²³ per mol. Work in two lines: moles first, then particles."
+            de: "Zwei Schritte: Wie viele Teilchen stecken in {{p.m}} g {{p.formel}} (M = {{p.mText}} g/mol)? Gib die Zahl vor · 10²³ an und rechne mit 6,02 · 10²³ je mol. Rechne in zwei Zeilen: erst Mol, dann Teilchen."
+            en: "Two steps: how many particles are in {{p.m}} g of {{p.formel}} (M = {{p.mText}} g/mol)? Give the number in front of × 10²³ and use 6.02 × 10²³ per mol. Work in two lines: moles first, then particles."
         answer: { value: "p.teilchen", compare: { number: { format: decimal, decimals: 2, tolerance: 0 } } }
         mistakes:
           - value: "p.n"
@@ -235,8 +235,8 @@ blocks:
           de: "Erst n = m : M, dann Teilchen = n · 6,02 · 10²³."
           en: "First n = m ÷ M, then particles = n × 6.02 × 10²³."
         steps:
-          - de: "n = {{p.m}} g : {{p.molar}} g/mol = {{p.n}} mol."
-            en: "n = {{p.m}} g ÷ {{p.molar}} g/mol = {{p.n}} mol."
+          - de: "n = {{p.m}} g : {{p.mText}} g/mol = {{p.n}} mol."
+            en: "n = {{p.m}} g ÷ {{p.mText}} g/mol = {{p.n}} mol."
           - de: "{{p.n}} · 6,02 · 10²³ = {{answer}} · 10²³ Teilchen."
             en: "{{p.n}} × 6.02 × 10²³ = {{answer}} × 10²³ particles."
       - type: single-choice
@@ -249,8 +249,8 @@ blocks:
               { de: "Im Eisen, weil Eisen-Atome schwerer sind.", en: "In the iron, because iron atoms are heavier." }
             correct: false
             info:
-              de: Schwerere Atome bedeuten bei gleicher Masse weniger Atome. Vergleiche die molaren Massen.
-              en: Heavier atoms mean fewer atoms for the same mass. Compare the molar masses.
+              de: "Wenn jedes einzelne Atom schwerer ist: Passen dann mehr oder weniger davon in 10 g?"
+              en: "If each single atom is heavier: do more or fewer of them fit into 10 g?"
           - text:
               {
                 de: "In beiden gleich viele, weil die Masse gleich ist.",
@@ -258,8 +258,8 @@ blocks:
               }
             correct: false
             info:
-              de: "Gleiche Masse heißt nicht gleich viele Teilchen. Rechne n = m : M."
-              en: "Equal mass does not mean equally many particles. Work out n = m ÷ M."
+              de: "Wiegt ein Eisen-Atom so viel wie ein Schwefel-Atom?"
+              en: "Does an iron atom weigh as much as a sulfur atom?"
           - text:
               {
                 de: "Im Schwefel, weil ein Schwefel-Atom leichter ist.",

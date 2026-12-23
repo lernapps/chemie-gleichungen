@@ -129,8 +129,8 @@ blocks:
             rechts: { de: rechts, en: right }
             vergleich: { de: Vergleich, en: Comparison }
             gleich: { de: gleich viele, en: equal }
-            linksFehlen: { de: "links fehlen {n}", en: "left is short {n}" }
-            rechtsFehlen: { de: "rechts fehlen {n}", en: "right is short {n}" }
+            linksFehlen: { de: "links zu wenig: {n}", en: "left is short {n}" }
+            rechtsFehlen: { de: "rechts zu wenig: {n}", en: "right is short {n}" }
             ausgeglichen:
               de: "Ausgeglichen: Links und rechts stehen gleich viele Atome jeder Art."
               en: "Balanced: there are equally many atoms of each kind left and right."
@@ -276,8 +276,8 @@ blocks:
         where: ["g.a != g.b", "g.massenVerh != g.ohneVerh"]
         task:
           text:
-            de: "Alle drei Schritte. {{g.gleichung}}: {{g.m1}} g {{g.geg}} reagieren. M({{g.geg}}) = {{g.mGeg}} g/mol, M({{g.ges}}) = {{g.mGes}} g/mol. Welche Masse {{g.ges}} in g gehört dazu? Schreibe alle drei Schritte auf und prüfe die Einheiten."
-            en: "All three steps. {{g.gleichung}}: {{g.m1}} g of {{g.geg}} react. M({{g.geg}}) = {{g.mGeg}} g/mol, M({{g.ges}}) = {{g.mGes}} g/mol. Which mass of {{g.ges}} in g goes with it? Write down all three steps and check the units."
+            de: "Alle drei Schritte. {{g.gleichung}}: {{g.m1}} g {{g.geg}} reagieren. M({{g.geg}}) = {{g.mGeg}} g/mol, M({{g.ges}}) = {{g.mGes}} g/mol. Welche Masse {{g.ges}} in g gehört dazu? Schreibe alle drei Schritte auf. Runde die Masse am Ende auf eine Nachkommastelle und prüfe die Einheiten."
+            en: "All three steps. {{g.gleichung}}: {{g.m1}} g of {{g.geg}} react. M({{g.geg}}) = {{g.mGeg}} g/mol, M({{g.ges}}) = {{g.mGes}} g/mol. Which mass of {{g.ges}} in g goes with it? Write down all three steps. Round the final mass to one decimal place and check the units."
         answer:
           {
             value: "g.m2",
@@ -288,6 +288,26 @@ blocks:
             message:
               de: Prüfe zwei Dinge. Die Zahlen vor den Formeln gelten für Mol, nicht für Gramm. Und in Schritt 3 zählt die molare Masse des gesuchten Stoffs.
               en: Check two things. The numbers before the formulas apply to moles, not to grams. And step 3 needs the molar mass of the wanted substance.
+          - value: "g.m2Roh"
+            message:
+              de: "Dein Weg stimmt. Runde zum Schluss auf eine Nachkommastelle, bei 5 nach oben."
+              en: "Your way is right. Round the result to one decimal place at the end, rounding 5 up."
+          - value: "g.m2Ab"
+            message:
+              de: "Dein Weg stimmt. Runde zum Schluss auf eine Nachkommastelle, bei 5 nach oben."
+              en: "Your way is right. Round the result to one decimal place at the end, rounding 5 up."
+          - value: "g.m2Gleich"
+            message:
+              de: "Du hast die Gramm übernommen. Gleiche Masse heißt nicht, dass es zusammengehört: Rechne zuerst in Mol um."
+              en: "You took over the grams. Equal mass does not mean they belong together: convert to moles first."
+          - value: "g.m2Kehr"
+            message:
+              de: "Du hast das Verhältnis vertauscht. Die Zahl vor dem Gesuchten steht oben im Bruch."
+              en: "You swapped the ratio. The number before the wanted substance goes on top of the fraction."
+          - value: "g.n2Statt"
+            message:
+              de: "Das ist die Stoffmenge in mol. Gefragt ist die Masse in g."
+              en: "That is the amount in mol. The mass in g is wanted."
           - value: "g.ohneVerh"
             message:
               de: Du hast die Zahlen vor den Formeln vergessen. Wie viel mol des Gesuchten gehören dazu?
@@ -311,21 +331,29 @@ blocks:
         unit: { de: g, en: g }
         tolerance: 0
         mistakes:
+          - answer: 13.25
+            message:
+              de: "Dein Weg stimmt. Runde zum Schluss auf eine Nachkommastelle, bei 5 nach oben."
+              en: "Your way is right. Round the result to one decimal place at the end, rounding 5 up."
+          - answer: 13.2
+            message:
+              de: "Dein Weg stimmt. Runde zum Schluss auf eine Nachkommastelle, bei 5 nach oben."
+              en: "Your way is right. Round the result to one decimal place at the end, rounding 5 up."
           - answer: 26.5
             message:
-              de: Du hast die 2 vor NaHCO₃ vergessen. Aus 2 mol Natron entsteht nur 1 mol Soda.
-              en: You forgot the 2 before NaHCO₃. 2 mol of baking soda give only 1 mol of soda.
+              de: Du hast die Zahlen vor den Formeln nicht beachtet. Wie viel mol Soda gehören laut Gleichung zum Natron?
+              en: You left out the numbers before the formulas. How many mol of soda go with the baking soda?
           - answer: 10.5
             message:
-              de: Du hast die Gramm halbiert. Das Verhältnis 2 zu 1 gilt für Mol, nicht für Gramm.
-              en: You halved the grams. The ratio 2 to 1 is for moles, not grams.
+              de: Die Zahlen vor den Formeln gelten für Mol, nicht für Gramm.
+              en: The numbers before the formulas are for moles, not for grams.
           - answer: 21
             message:
               de: Beim Erhitzen entweichen Wasser und Gas. Das Produkt allein wiegt weniger.
               en: On heating water and gas escape. The product alone weighs less.
         hint:
-          de: "n(Natron) = 21,0 g : 84,0 g/mol. Dann halbieren wegen 2 : 1, dann mal 106,0."
-          en: "n(baking soda) = 21.0 g ÷ 84.0 g/mol. Halve it because of 2 : 1, then times 106.0."
+          de: Geh die drei Schritte. Achte auf die 2 vor NaHCO₃.
+          en: Go through the three steps. Watch the 2 before NaHCO₃.
         explanation:
           de: "n = 0,25 mol Natron, 0,125 mol Soda, m = 0,125 mol · 106,0 g/mol = 13,25 g ≈ 13,3 g. Derselbe Weg liefert für 8,4 g Natron die 5,3 g, die die Waage im Versuch zeigte."
           en: "n = 0.25 mol of baking soda, 0.125 mol of soda, m = 0.125 mol × 106.0 g/mol = 13.25 g ≈ 13.3 g. The same way gives the 5.3 g that the balance showed for 8.4 g of baking soda."

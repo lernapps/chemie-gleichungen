@@ -15,6 +15,8 @@ import massenText from "../src/mol/massen-berechnen.yaml?raw";
 import formeln from "../src/data/formeln.yaml?raw";
 import gleichungen from "../src/data/gleichungen.yaml?raw";
 import schwer from "../src/data/gleichungen-schwer.yaml?raw";
+import oxide from "../src/data/gleichungen-oxide.yaml?raw";
+import verbrennung from "../src/data/gleichungen-verbrennung.yaml?raw";
 import woerter from "../src/data/wortgleichungen.yaml?raw";
 import seitenText from "../src/reaktionen/reaktionsgleichungen.yaml?raw";
 import ausgleichenText from "../src/reaktionen/ausgleichen.yaml?raw";
@@ -23,6 +25,8 @@ import aufstellenText from "../src/reaktionen/aufstellen.yaml?raw";
 const data = {
   gleichungen: parse(gleichungen),
   "gleichungen-schwer": parse(schwer),
+  "gleichungen-oxide": parse(oxide),
+  "gleichungen-verbrennung": parse(verbrennung),
   wortgleichungen: parse(woerter),
   formeln: parse(formeln),
   "mol-formeln": parse(molFormeln),
@@ -45,6 +49,8 @@ describe.each([
   ["koeffizient-finden", naivKoeffizient],
   ["atome-zaehlen", naivAtome],
   ["koeffizient-methan", naivKoeffizient],
+  ["koeffizient-oxid", naivKoeffizient],
+  ["koeffizient-gemischt", naivKoeffizient],
   ["gleichung-aufstellen", naivAufstellen],
   ...Object.entries(naivMol),
 ] as [string, (task: Task) => number[]][])("%s", (id, naiv) => {

@@ -1,0 +1,129 @@
+# Balancing tasks of reaktionen/ausgleichen, second step: burning fuels, several with a half number (rule step 3).
+- {
+    "gleichung": "C₃H₈ + O₂ → CO₂ + H₂O",
+    "vor": "O₂",
+    "zahl": 5,
+    "klein": 2,
+    "loesung": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O",
+    "zaehlung": "C: 3 = 3, H: 8 = 8, O: 10 = 10",
+  }
+- {
+    "gleichung": "C₃H₈ + O₂ → CO₂ + H₂O",
+    "vor": "CO₂",
+    "zahl": 3,
+    "klein": 2,
+    "loesung": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O",
+    "zaehlung": "C: 3 = 3, H: 8 = 8, O: 10 = 10",
+  }
+- {
+    "gleichung": "C₃H₈ + O₂ → CO₂ + H₂O",
+    "vor": "H₂O",
+    "zahl": 4,
+    "klein": 2,
+    "loesung": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O",
+    "zaehlung": "C: 3 = 3, H: 8 = 8, O: 10 = 10",
+  }
+- {
+    "gleichung": "C₄H₁₀ + O₂ → CO₂ + H₂O",
+    "vor": "O₂",
+    "zahl": 13,
+    "klein": 2,
+    "loesung": "2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O",
+    "zaehlung": "C: 8 = 8, H: 20 = 20, O: 26 = 26",
+  }
+- {
+    "gleichung": "C₄H₁₀ + O₂ → CO₂ + H₂O",
+    "vor": "CO₂",
+    "zahl": 8,
+    "klein": 2,
+    "loesung": "2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O",
+    "zaehlung": "C: 8 = 8, H: 20 = 20, O: 26 = 26",
+  }
+- {
+    "gleichung": "C₄H₁₀ + O₂ → CO₂ + H₂O",
+    "vor": "H₂O",
+    "zahl": 10,
+    "klein": 2,
+    "loesung": "2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O",
+    "zaehlung": "C: 8 = 8, H: 20 = 20, O: 26 = 26",
+  }
+- {
+    "gleichung": "C₄H₁₀ + O₂ → CO₂ + H₂O",
+    "vor": "C₄H₁₀",
+    "zahl": 2,
+    "klein": 10,
+    "loesung": "2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O",
+    "zaehlung": "C: 8 = 8, H: 20 = 20, O: 26 = 26",
+  }
+- {
+    "gleichung": "C₃H₆ + O₂ → CO₂ + H₂O",
+    "vor": "O₂",
+    "zahl": 9,
+    "klein": 2,
+    "loesung": "2 C₃H₆ + 9 O₂ → 6 CO₂ + 6 H₂O",
+    "zaehlung": "C: 6 = 6, H: 12 = 12, O: 18 = 18",
+  }
+- {
+    "gleichung": "C₃H₆ + O₂ → CO₂ + H₂O",
+    "vor": "CO₂",
+    "zahl": 6,
+    "klein": 2,
+    "loesung": "2 C₃H₆ + 9 O₂ → 6 CO₂ + 6 H₂O",
+    "zaehlung": "C: 6 = 6, H: 12 = 12, O: 18 = 18",
+  }
+- {
+    "gleichung": "C₂H₂ + O₂ → CO₂ + H₂O",
+    "vor": "O₂",
+    "zahl": 5,
+    "klein": 2,
+    "loesung": "2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O",
+    "zaehlung": "C: 4 = 4, H: 4 = 4, O: 10 = 10",
+  }
+- {
+    "gleichung": "C₂H₂ + O₂ → CO₂ + H₂O",
+    "vor": "CO₂",
+    "zahl": 4,
+    "klein": 2,
+    "loesung": "2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O",
+    "zaehlung": "C: 4 = 4, H: 4 = 4, O: 10 = 10",
+  }
+- {
+    "gleichung": "C₂H₂ + O₂ → CO₂ + H₂O",
+    "vor": "C₂H₂",
+    "zahl": 2,
+    "klein": 0,
+    "loesung": "2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O",
+    "zaehlung": "C: 4 = 4, H: 4 = 4, O: 10 = 10",
+  }
+- {
+    "gleichung": "C₅H₁₂ + O₂ → CO₂ + H₂O",
+    "vor": "O₂",
+    "zahl": 8,
+    "klein": 2,
+    "loesung": "C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O",
+    "zaehlung": "C: 5 = 5, H: 12 = 12, O: 16 = 16",
+  }
+- {
+    "gleichung": "C₅H₁₂ + O₂ → CO₂ + H₂O",
+    "vor": "H₂O",
+    "zahl": 6,
+    "klein": 2,
+    "loesung": "C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O",
+    "zaehlung": "C: 5 = 5, H: 12 = 12, O: 16 = 16",
+  }
+- {
+    "gleichung": "CH₄O + O₂ → CO₂ + H₂O",
+    "vor": "O₂",
+    "zahl": 3,
+    "klein": 2,
+    "loesung": "2 CH₄O + 3 O₂ → 2 CO₂ + 4 H₂O",
+    "zaehlung": "C: 2 = 2, H: 8 = 8, O: 8 = 8",
+  }
+- {
+    "gleichung": "CH₄O + O₂ → CO₂ + H₂O",
+    "vor": "H₂O",
+    "zahl": 4,
+    "klein": 2,
+    "loesung": "2 CH₄O + 3 O₂ → 2 CO₂ + 4 H₂O",
+    "zaehlung": "C: 2 = 2, H: 8 = 8, O: 8 = 8",
+  }

@@ -1,36 +1,63 @@
 # Amount of one kind of atom in n mol of a substance.
-- { "formel": "H₂O", "element": "H", "index": 2, "n": 0.5, "atome": 1, "summe": 2.5 }
-- { "formel": "H₂O", "element": "H", "index": 2, "n": 4, "atome": 8, "summe": 6 }
-- { "formel": "CO₂", "element": "O", "index": 2, "n": 1.5, "atome": 3, "summe": 3.5 }
-- { "formel": "CO₂", "element": "O", "index": 2, "n": 5, "atome": 10, "summe": 7 }
-- { "formel": "NH₃", "element": "H", "index": 3, "n": 3, "atome": 9, "summe": 6 }
-- { "formel": "CH₄", "element": "H", "index": 4, "n": 0.5, "atome": 2, "summe": 4.5 }
-- { "formel": "CH₄", "element": "H", "index": 4, "n": 3, "atome": 12, "summe": 7 }
-- { "formel": "O₂", "element": "O", "index": 2, "n": 0.5, "atome": 1, "summe": 2.5 }
-- { "formel": "O₂", "element": "O", "index": 2, "n": 4, "atome": 8, "summe": 6 }
-- { "formel": "N₂", "element": "N", "index": 2, "n": 1.5, "atome": 3, "summe": 3.5 }
-- { "formel": "N₂", "element": "N", "index": 2, "n": 5, "atome": 10, "summe": 7 }
-- { "formel": "Cl₂", "element": "Cl", "index": 2, "n": 3, "atome": 6, "summe": 5 }
-- { "formel": "SO₂", "element": "O", "index": 2, "n": 0.5, "atome": 1, "summe": 2.5 }
-- { "formel": "SO₂", "element": "O", "index": 2, "n": 4, "atome": 8, "summe": 6 }
-- { "formel": "Al₂O₃", "element": "Al", "index": 2, "n": 1.5, "atome": 3, "summe": 3.5 }
-- { "formel": "Al₂O₃", "element": "Al", "index": 2, "n": 5, "atome": 10, "summe": 7 }
-- { "formel": "Al₂O₃", "element": "O", "index": 3, "n": 3, "atome": 9, "summe": 6 }
-- { "formel": "Fe₂O₃", "element": "Fe", "index": 2, "n": 0.5, "atome": 1, "summe": 2.5 }
-- { "formel": "Fe₂O₃", "element": "Fe", "index": 2, "n": 4, "atome": 8, "summe": 6 }
-- { "formel": "Fe₂O₃", "element": "O", "index": 3, "n": 2, "atome": 6, "summe": 5 }
-- { "formel": "Fe₂O₃", "element": "O", "index": 3, "n": 5, "atome": 15, "summe": 8 }
-- { "formel": "CaCl₂", "element": "Cl", "index": 2, "n": 3, "atome": 6, "summe": 5 }
-- { "formel": "Na₂O", "element": "Na", "index": 2, "n": 0.5, "atome": 1, "summe": 2.5 }
-- { "formel": "Na₂O", "element": "Na", "index": 2, "n": 4, "atome": 8, "summe": 6 }
-- { "formel": "H₂S", "element": "H", "index": 2, "n": 1.5, "atome": 3, "summe": 3.5 }
-- { "formel": "H₂S", "element": "H", "index": 2, "n": 5, "atome": 10, "summe": 7 }
-- { "formel": "C₃H₈", "element": "C", "index": 3, "n": 3, "atome": 9, "summe": 6 }
-- { "formel": "C₃H₈", "element": "H", "index": 8, "n": 0.5, "atome": 4, "summe": 8.5 }
-- { "formel": "C₃H₈", "element": "H", "index": 8, "n": 3, "atome": 24, "summe": 11 }
-- { "formel": "H₂SO₄", "element": "H", "index": 2, "n": 0.5, "atome": 1, "summe": 2.5 }
-- { "formel": "H₂SO₄", "element": "H", "index": 2, "n": 4, "atome": 8, "summe": 6 }
-- { "formel": "H₂SO₄", "element": "O", "index": 4, "n": 1.5, "atome": 6, "summe": 5.5 }
-- { "formel": "H₂SO₄", "element": "O", "index": 4, "n": 4, "atome": 16, "summe": 8 }
-- { "formel": "CaCO₃", "element": "O", "index": 3, "n": 2, "atome": 6, "summe": 5 }
-- { "formel": "CaCO₃", "element": "O", "index": 3, "n": 5, "atome": 15, "summe": 8 }
+- { "formel": "H₂O", "element": "H", "index": 2, "n": 0.5, "atome": 1, "summe": 2.5, "zahl": 6.02, "molekuele": 3.01 }
+- { "formel": "H₂O", "element": "H", "index": 2, "n": 4, "atome": 8, "summe": 6, "zahl": 48.16, "molekuele": 24.08 }
+- { "formel": "CO₂", "element": "O", "index": 2, "n": 1.5, "atome": 3, "summe": 3.5, "zahl": 18.06, "molekuele": 9.03 }
+- { "formel": "CO₂", "element": "O", "index": 2, "n": 5, "atome": 10, "summe": 7, "zahl": 60.2, "molekuele": 30.1 }
+- { "formel": "NH₃", "element": "H", "index": 3, "n": 3, "atome": 9, "summe": 6, "zahl": 54.18, "molekuele": 18.06 }
+- { "formel": "CH₄", "element": "H", "index": 4, "n": 0.5, "atome": 2, "summe": 4.5, "zahl": 12.04, "molekuele": 3.01 }
+- { "formel": "CH₄", "element": "H", "index": 4, "n": 3, "atome": 12, "summe": 7, "zahl": 72.24, "molekuele": 18.06 }
+- { "formel": "O₂", "element": "O", "index": 2, "n": 0.5, "atome": 1, "summe": 2.5, "zahl": 6.02, "molekuele": 3.01 }
+- { "formel": "O₂", "element": "O", "index": 2, "n": 4, "atome": 8, "summe": 6, "zahl": 48.16, "molekuele": 24.08 }
+- { "formel": "N₂", "element": "N", "index": 2, "n": 1.5, "atome": 3, "summe": 3.5, "zahl": 18.06, "molekuele": 9.03 }
+- { "formel": "N₂", "element": "N", "index": 2, "n": 5, "atome": 10, "summe": 7, "zahl": 60.2, "molekuele": 30.1 }
+- { "formel": "Cl₂", "element": "Cl", "index": 2, "n": 3, "atome": 6, "summe": 5, "zahl": 36.12, "molekuele": 18.06 }
+- { "formel": "SO₂", "element": "O", "index": 2, "n": 0.5, "atome": 1, "summe": 2.5, "zahl": 6.02, "molekuele": 3.01 }
+- { "formel": "SO₂", "element": "O", "index": 2, "n": 4, "atome": 8, "summe": 6, "zahl": 48.16, "molekuele": 24.08 }
+- {
+    "formel": "Al₂O₃",
+    "element": "Al",
+    "index": 2,
+    "n": 1.5,
+    "atome": 3,
+    "summe": 3.5,
+    "zahl": 18.06,
+    "molekuele": 9.03,
+  }
+- { "formel": "Al₂O₃", "element": "Al", "index": 2, "n": 5, "atome": 10, "summe": 7, "zahl": 60.2, "molekuele": 30.1 }
+- { "formel": "Al₂O₃", "element": "O", "index": 3, "n": 3, "atome": 9, "summe": 6, "zahl": 54.18, "molekuele": 18.06 }
+- {
+    "formel": "Fe₂O₃",
+    "element": "Fe",
+    "index": 2,
+    "n": 0.5,
+    "atome": 1,
+    "summe": 2.5,
+    "zahl": 6.02,
+    "molekuele": 3.01,
+  }
+- { "formel": "Fe₂O₃", "element": "Fe", "index": 2, "n": 4, "atome": 8, "summe": 6, "zahl": 48.16, "molekuele": 24.08 }
+- { "formel": "Fe₂O₃", "element": "O", "index": 3, "n": 2, "atome": 6, "summe": 5, "zahl": 36.12, "molekuele": 12.04 }
+- { "formel": "Fe₂O₃", "element": "O", "index": 3, "n": 5, "atome": 15, "summe": 8, "zahl": 90.3, "molekuele": 30.1 }
+- { "formel": "CaCl₂", "element": "Cl", "index": 2, "n": 3, "atome": 6, "summe": 5, "zahl": 36.12, "molekuele": 18.06 }
+- { "formel": "Na₂O", "element": "Na", "index": 2, "n": 0.5, "atome": 1, "summe": 2.5, "zahl": 6.02, "molekuele": 3.01 }
+- { "formel": "Na₂O", "element": "Na", "index": 2, "n": 4, "atome": 8, "summe": 6, "zahl": 48.16, "molekuele": 24.08 }
+- { "formel": "H₂S", "element": "H", "index": 2, "n": 1.5, "atome": 3, "summe": 3.5, "zahl": 18.06, "molekuele": 9.03 }
+- { "formel": "H₂S", "element": "H", "index": 2, "n": 5, "atome": 10, "summe": 7, "zahl": 60.2, "molekuele": 30.1 }
+- { "formel": "C₃H₈", "element": "C", "index": 3, "n": 3, "atome": 9, "summe": 6, "zahl": 54.18, "molekuele": 18.06 }
+- { "formel": "C₃H₈", "element": "H", "index": 8, "n": 0.5, "atome": 4, "summe": 8.5, "zahl": 24.08, "molekuele": 3.01 }
+- { "formel": "C₃H₈", "element": "H", "index": 8, "n": 3, "atome": 24, "summe": 11, "zahl": 144.48, "molekuele": 18.06 }
+- { "formel": "H₂SO₄", "element": "H", "index": 2, "n": 0.5, "atome": 1, "summe": 2.5, "zahl": 6.02, "molekuele": 3.01 }
+- { "formel": "H₂SO₄", "element": "H", "index": 2, "n": 4, "atome": 8, "summe": 6, "zahl": 48.16, "molekuele": 24.08 }
+- {
+    "formel": "H₂SO₄",
+    "element": "O",
+    "index": 4,
+    "n": 1.5,
+    "atome": 6,
+    "summe": 5.5,
+    "zahl": 36.12,
+    "molekuele": 9.03,
+  }
+- { "formel": "H₂SO₄", "element": "O", "index": 4, "n": 4, "atome": 16, "summe": 8, "zahl": 96.32, "molekuele": 24.08 }
+- { "formel": "CaCO₃", "element": "O", "index": 3, "n": 2, "atome": 6, "summe": 5, "zahl": 36.12, "molekuele": 12.04 }
+- { "formel": "CaCO₃", "element": "O", "index": 3, "n": 5, "atome": 15, "summe": 8, "zahl": 90.3, "molekuele": 30.1 }

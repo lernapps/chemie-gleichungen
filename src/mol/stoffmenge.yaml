@@ -59,10 +59,10 @@ blocks:
       - type: text
         text:
           de: |
-            Drei ganz verschiedene Massen. Trotzdem stecken in jedem Glas gleich viele Atome. Wie kann man das wissen, wenn
+            Drei ganz verschiedene Massen. Trotzdem stecken in jedem Glas ungefähr gleich viele Atome. Wie kann man das wissen, wenn
             man Atome nicht zählen kann?
           en: |
-            Three very different masses. Still, each jar holds the same number of atoms. How can anyone know that if
+            Three very different masses. Still, each jar holds about the same number of atoms. How can anyone know that if
             atoms cannot be counted?
   - type: section
     id: modell
@@ -220,8 +220,8 @@ blocks:
           - text: { de: "Beide Gläser wiegen gleich viel.", en: "Both jars weigh the same." }
             correct: false
             info:
-              de: Gleich viele Teilchen heißt nicht gleiche Masse. Ein Eisen-Atom ist schwerer als ein Schwefel-Atom.
-              en: Equally many particles do not mean equal mass. An iron atom is heavier than a sulfur atom.
+              de: "Vergleiche: Wiegt ein Eisen-Atom so viel wie ein Schwefel-Atom?"
+              en: "Compare: does an iron atom weigh as much as a sulfur atom?"
           - text: { de: "Beide enthalten gleich viele Teilchen.", en: "Both contain the same number of particles." }
             correct: true
             info:
@@ -234,8 +234,34 @@ blocks:
               }
             correct: false
             info:
-              de: Die Masse ändert nichts an der Zahl der Päckchen. 2 mol sind 2 Päckchen.
-              en: Mass does not change the number of packets. 2 mol are 2 packets.
+              de: Was zählt die Einheit Mol?
+              en: What does the unit mole count?
         explanation:
           de: Gleiche Stoffmenge heißt gleich viele Teilchen. Die Massen können trotzdem verschieden sein.
           en: Equal amount of substance means equally many particles. The masses can still differ.
+      - type: generated
+        id: atomzahl
+        given:
+          a: { pick: 1, from: { data: mol-atome } }
+        task:
+          text:
+            de: "Zum Schluss zwei Schritte: {{a.n}} mol {{a.formel}}. Wie viele {{a.element}}-Atome sind das? Gib die Zahl vor · 10²³ an und rechne mit 6,02 · 10²³ je mol. Prüfe: Gezählt sind Atome, nicht Teilchen {{a.formel}}."
+            en: "Two steps to finish: {{a.n}} mol of {{a.formel}}. How many {{a.element}} atoms is that? Give the number in front of × 10²³ and use 6.02 × 10²³ per mol. Check: you count atoms, not particles of {{a.formel}}."
+        answer: { value: "a.zahl", compare: { number: { format: decimal, decimals: 2, tolerance: 0 } } }
+        mistakes:
+          - value: "a.molekuele"
+            message:
+              de: Du hast die Teilchen der Verbindung gezählt. Gefragt sind die Atome darin.
+              en: You counted the particles of the compound. The question is about the atoms inside them.
+          - value: "a.atome"
+            message:
+              de: Das ist die Stoffmenge der Atome in mol. Gefragt ist, wie viele Atome das sind.
+              en: That is the amount of the atoms in mol. The question is how many atoms that is.
+        hint:
+          de: Überlege zuerst, wie viel mol der gesuchten Atome darin stecken. Danach zählst du sie.
+          en: First think about how many mol of the wanted atoms there are. Then count them.
+        steps:
+          - de: "{{a.n}} mol · {{a.index}} = {{a.atome}} mol {{a.element}}-Atome."
+            en: "{{a.n}} mol × {{a.index}} = {{a.atome}} mol of {{a.element}} atoms."
+          - de: "{{a.atome}} · 6,02 · 10²³ = {{answer}} · 10²³ Atome."
+            en: "{{a.atome}} × 6.02 × 10²³ = {{answer}} × 10²³ atoms."

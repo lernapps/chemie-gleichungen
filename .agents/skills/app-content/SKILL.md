@@ -64,7 +64,17 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
 - Rechenaufgaben: `tolerance: 0`. Die Daten tragen den exakten oder den nach der Anweisung gerundeten Wert (bei 5
   aufrunden); eine Toleranz ließe falsch gerundete Werte gelten. Molare Massen in Texten mit einer Nachkommastelle
   (`mGeg`, `mGes`).
-- Fe₂O₃, P₂O₅, AlCl₃ gleicht man erst auf `ausgleichen` und danach aus (`gleichungen-schwer.yaml`).
+- Fe₂O₃, P₂O₅, AlCl₃ gleicht man erst auf `ausgleichen` und danach aus.
+- `ausgleichen` steigt: Zettel prüfen (`zettel-kuerzen`), dann `koeffizient-oxid` (`gleichungen-oxide.yaml`),
+  `koeffizient-methan` (Brennstoffe, `gleichungen-verbrennung.yaml`; ID ist alt), `koeffizient-gemischt`
+  (`gleichungen-schwer.yaml`). Jeder Pool hat seinen Tipp. Startregel überall: Formel mit den meisten Atomen zuerst,
+  was allein steht zuletzt.
+- Jedes Kapitel beginnt mit einfachen, nicht trivialen Übungen und endet mit schwierigeren; `stoffmenge` endet mit
+  `atomzahl` (zwei Schritte).
+- Was in der Selbsteinschätzung steht, ist ohne seine Seite lösbar: Werte (Atommassen) und Rundung stehen in der Aufgabe.
+- Rückmeldungen (`info`, `mistakes`, `hint` von `number`) nennen Fehler und Weg, keine Ergebnisse, keine Zahlen des
+  Rechenwegs und nicht die richtige Option im Wortlaut. Ein `mistakes`-Wert, der je Datensatz der Lösung gleichen
+  würde, steht als -1 in den Daten.
 - Alte IDs behalten, wo die Aufgabe bleibt (`koeffizient-ammoniak`); triviale alte Aufgaben entfallen.
 
 ## Figures

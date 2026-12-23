@@ -1,4 +1,4 @@
-// Kopie von C-02 aus lernapps/chemie-gleichungen Branch vorgaben, konzepte/komponenten/C-02, Commit 1932845 (Herkunft: lernapps/chemie-stoffe 9bc18a6).
+// Kopie von C-02 aus lernapps/chemie-gleichungen Branch vorgaben, konzepte/komponenten/C-02, Commit d63e769 (Herkunft: lernapps/chemie-stoffe d15effe mit lernapps/chemie-reaktionen 0e418e6).
 // The types and the pure logic of VersuchAnzeige (C-02): what the step shows, what a screen reader reads of the devices
 // and the scale of the thermometer. A new device: a name in Geraet, its field in Stand, its texts in Texte, a line in
 // ablesungen and a layer in the .vue file.
@@ -22,13 +22,18 @@ export interface Inhalt {
   trueb?: boolean;
   /** The solid glows, e.g. burning steel wool. */
   glut?: boolean;
+  /** The solid is one piece that the rods touch, not a heap of powder. */
+  stueck?: boolean;
+  /** The label of the sample, written below the vessel. */
+  name?: string;
 }
 
 export interface Stand {
   /** Temperature in °C, whole degrees. */
   thermometer?: number;
   brenner?: boolean;
-  lampe?: boolean;
+  /** "schwach": the lamp glows, but less than with true. */
+  lampe?: boolean | "schwach";
   span?: "glimmt" | "flammt" | "aus";
   /** The splint is still above the mouth of the tube. */
   spanOben?: boolean;
@@ -39,6 +44,8 @@ export interface Stand {
   waage?: number;
   /** A balloon closes the mouth: slack or blown up. Without it the vessel is open. Not on a beaker. */
   ballon?: "schlaff" | "prall";
+  /** A rigid stopper closes the mouth: nothing gets in or out, the volume stays. Not on a beaker, not with a balloon. */
+  stopfen?: boolean;
 }
 
 export interface Schritt {
@@ -62,6 +69,7 @@ export interface Texte {
     ghs03?: string;
     ghs05?: string;
     ghs07?: string;
+    ghs08?: string;
   };
   /** With {t}. */
   thermometer?: string;
@@ -69,6 +77,9 @@ export interface Texte {
   brennerAus?: string;
   lampeAn?: string;
   lampeAus?: string;
+  lampeSchwach?: string;
+  /** Writing on the power source, else "6 V ~". */
+  quelle?: string;
   spanGlimmt?: string;
   spanFlammt?: string;
   spanAus?: string;
@@ -85,6 +96,8 @@ export interface Texte {
   offen?: string;
   ballonSchlaff?: string;
   ballonPrall?: string;
+  /** Read while a stopper closes the vessel. */
+  stopfen?: string;
 }
 
 export interface Skala {
@@ -136,6 +149,12 @@ export function schrittText(vorlage: string, index: number, anzahl: number): str
   return vorlage.replace("{n}", String(index + 1)).replace("{m}", String(anzahl));
 }
 
+/** The word for the lamp. Without `lampeSchwach` a weak glow is read as on. */
+export function lampenText(lampe: Stand["lampe"], texte: Texte): string | undefined {
+  if (lampe === "schwach") return texte.lampeSchwach ?? texte.lampeAn;
+  return lampe ? texte.lampeAn : texte.lampeAus;
+}
+
 /** What the devices of a step show, in words, for screen readers. A device without a text is left out. */
 export function ablesungen(geraete: readonly Geraet[], schritt: Schritt, texte: Texte, gefaess?: Gefaess): string[] {
   const { stand, inhalt } = schritt;
@@ -149,9 +168,11 @@ export function ablesungen(geraete: readonly Geraet[], schritt: Schritt, texte: 
   }
   if (stand.ballon !== undefined && gefaess !== "becherglas") {
     zeilen.push(stand.ballon === "prall" ? texte.ballonPrall : texte.ballonSchlaff);
-  } else if (gefaess === "erlenmeyerkolben") zeilen.push(texte.offen);
+  } else if (stand.stopfen && gefaess !== "becherglas") zeilen.push(texte.stopfen);
+  else if (gefaess === "erlenmeyerkolben") zeilen.push(texte.offen);
   if (hat("brenner")) zeilen.push(stand.brenner ? texte.brennerAn : texte.brennerAus);
-  if (hat("leitfaehigkeit")) zeilen.push(stand.lampe ? texte.lampeAn : texte.lampeAus);
+  if (inhalt.name !== undefined) zeilen.unshift(inhalt.name);
+  if (hat("leitfaehigkeit")) zeilen.push(lampenText(stand.lampe, texte));
   if (hat("glimmspan") && stand.span !== undefined) {
     zeilen.push({ glimmt: texte.spanGlimmt, flammt: texte.spanFlammt, aus: texte.spanAus }[stand.span]);
   }

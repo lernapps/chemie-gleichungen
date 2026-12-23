@@ -43,6 +43,7 @@ export const naivMol: Record<string, (task: Task) => number[]> = {
   "teilchen-aus-mol": (t) => [...zahlen(t, "s", ["n", "plusNA"]), 6.02],
   "mol-aus-teilchen": (t) => [...zahlen(t, "s", ["teilchen"]), 6.02, 1],
   "atome-im-mol": (t) => zahlen(t, "a", ["n", "index", "summe"]),
+  atomzahl: (t) => [...zahlen(t, "a", ["n", "index", "summe"]), 6.02],
   "molare-masse-bestimmen": (t) => zahlen(t, "s", ["atome", "ohneIndex"]),
   "masse-aus-mol": (t) => zahlen(t, "p", ["n", "molar", "nPlusM"]),
   "mol-aus-masse": (t) => [...zahlen(t, "p", ["m", "molar"]), 1],

@@ -50,6 +50,10 @@ Regeln für den Inhalt in `.agents/skills/app-content/SKILL.md`.
   Gefahren von Eisenpulver, Schwefel, Magnesiumband (kein SDB); Farben und Aussehen aus `daten/stoffe.yaml`;
   Wikipedia „Mol“ und „Molare Masse“; Beschlagen des Glases; die ersetzten Oxid-Beispiele (Schulbuchwissen).
 
+## Lernprüfung (2026-12-23, `fable`, Stand d3b787e: `.vibe/lernpruefung.md`)
+- Alle sechs Funde „muss vor dem Merge“ behoben, dazu 7, 12, 15 und Teile von 16 und 19. Offen mit Grund: PR.
+- C-02 neu aus `vorgaben` d63e769 (mit `ghs08`), ohne eigene Änderungen.
+
 ## Offen
 - PR `work` → `main`: Merge und Katalogeintrag machen Mensch und Orchestrator. Nicht veröffentlicht.
 - Hinweise des Checks (kein Fehler): je 3 Aufgaben auf `ausgleichen` und `aufstellen`, drei Seiten textreich,

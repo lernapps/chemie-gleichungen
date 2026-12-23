@@ -190,8 +190,8 @@ blocks:
             rechts: { de: rechts, en: right }
             vergleich: { de: Vergleich, en: Comparison }
             gleich: { de: gleich viele, en: equal }
-            linksFehlen: { de: "links fehlen {n}", en: "left is short {n}" }
-            rechtsFehlen: { de: "rechts fehlen {n}", en: "right is short {n}" }
+            linksFehlen: { de: "links zu wenig: {n}", en: "left is short {n}" }
+            rechtsFehlen: { de: "rechts zu wenig: {n}", en: "right is short {n}" }
             ausgeglichen:
               de: "Ausgeglichen: Links und rechts stehen gleich viele Atome jeder Art."
               en: "Balanced: there are equally many atoms of each kind left and right."
@@ -323,8 +323,8 @@ blocks:
               de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
               en: "Put your number in and count each kind of atom left and right. Which one does not match?"
         hint:
-          de: Beginne mit der Atomart, die im Produkt steht und die meisten Atome hat. Setze eine Zahl davor, dann gleiche die andere Seite an. Zähle nach jeder Änderung neu.
-          en: Start with the kind of atom that has the most atoms in the product. Put a number before it, then match the other side. Count again after every change.
+          de: "Fang mit der Formel mit den meisten Atomen an. Was allein steht (O₂, H₂, Metalle), kommt zuletzt. Zähle nach jeder Änderung neu."
+          en: "Start with the formula with the most atoms. Whatever stands alone (O₂, H₂, metals) comes last. Count again after every change."
         steps:
           - de: "Ausgeglichen: {{g.loesung}}"
             en: "Balanced: {{g.loesung}}"
