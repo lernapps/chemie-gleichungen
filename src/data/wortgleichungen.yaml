@@ -9,13 +9,13 @@
     "zaehlung": "Li: 4 = 4, O: 2 = 2",
   }
 - {
-    "wort": { "de": "Aluminium + Brom → Aluminiumbromid", "en": "aluminium + bromine → aluminium bromide" },
-    "produkt": "AlBr₃",
-    "vor": { "de": "Aluminium", "en": "aluminium" },
+    "wort": { "de": "Chrom + Brom → Chrombromid", "en": "chromium + bromine → chromium bromide" },
+    "produkt": "CrBr₃",
+    "vor": { "de": "Chrom", "en": "chromium" },
     "zahl": 2,
     "klein": 0,
-    "loesung": "2 Al + 3 Br₂ → 2 AlBr₃",
-    "zaehlung": "Al: 2 = 2, Br: 6 = 6",
+    "loesung": "2 Cr + 3 Br₂ → 2 CrBr₃",
+    "zaehlung": "Cr: 2 = 2, Br: 6 = 6",
   }
 - {
     "wort": { "de": "Phosphor + Chlor → Phosphorchlorid", "en": "phosphorus + chlorine → phosphorus chloride" },
@@ -45,13 +45,13 @@
     "zaehlung": "Li: 6 = 6, N: 2 = 2",
   }
 - {
-    "wort": { "de": "Phosphor + Sauerstoff → Phosphoroxid", "en": "phosphorus + oxygen → phosphorus oxide" },
-    "produkt": "P₂O₅",
+    "wort": { "de": "Vanadium + Sauerstoff → Vanadiumoxid", "en": "vanadium + oxygen → vanadium oxide" },
+    "produkt": "V₂O₅",
     "vor": { "de": "Sauerstoff", "en": "oxygen" },
     "zahl": 5,
     "klein": 2,
-    "loesung": "4 P + 5 O₂ → 2 P₂O₅",
-    "zaehlung": "P: 4 = 4, O: 10 = 10",
+    "loesung": "4 V + 5 O₂ → 2 V₂O₅",
+    "zaehlung": "V: 4 = 4, O: 10 = 10",
   }
 - {
     "wort": { "de": "Lithium + Stickstoff → Lithiumnitrid", "en": "lithium + nitrogen → lithium nitride" },
@@ -72,13 +72,13 @@
     "zaehlung": "Fe: 3 = 3, O: 4 = 4",
   }
 - {
-    "wort": { "de": "Phosphor + Sauerstoff → Phosphoroxid", "en": "phosphorus + oxygen → phosphorus oxide" },
-    "produkt": "P₂O₅",
-    "vor": { "de": "Phosphor", "en": "phosphorus" },
+    "wort": { "de": "Vanadium + Sauerstoff → Vanadiumoxid", "en": "vanadium + oxygen → vanadium oxide" },
+    "produkt": "V₂O₅",
+    "vor": { "de": "Vanadium", "en": "vanadium" },
     "zahl": 4,
     "klein": 0,
-    "loesung": "4 P + 5 O₂ → 2 P₂O₅",
-    "zaehlung": "P: 4 = 4, O: 10 = 10",
+    "loesung": "4 V + 5 O₂ → 2 V₂O₅",
+    "zaehlung": "V: 4 = 4, O: 10 = 10",
   }
 - {
     "wort": { "de": "Magnesium + Stickstoff → Magnesiumnitrid", "en": "magnesium + nitrogen → magnesium nitride" },

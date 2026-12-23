@@ -61,8 +61,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Zeichen: Al Aluminium, B Bor, Br Brom, Cl Chlor, Fe Eisen, K Kalium, Li Lithium, Mg Magnesium, N Stickstoff, O Sauerstoff, P Phosphor, C Kohlenstoff, H Wasserstoff, S Schwefel, Zn Zink."
-          en: "Symbols: Al aluminium, B boron, Br bromine, Cl chlorine, Fe iron, K potassium, Li lithium, Mg magnesium, N nitrogen, O oxygen, P phosphorus, C carbon, H hydrogen, S sulfur, Zn zinc."
+          de: "Zeichen: Al Aluminium, B Bor, Br Brom, Cl Chlor, Fe Eisen, K Kalium, Li Lithium, Mg Magnesium, N Stickstoff, O Sauerstoff, P Phosphor, C Kohlenstoff, Cr Chrom, H Wasserstoff, S Schwefel, V Vanadium, Zn Zink."
+          en: "Symbols: Al aluminium, B boron, Br bromine, Cl chlorine, Fe iron, K potassium, Li lithium, Mg magnesium, N nitrogen, O oxygen, P phosphorus, C carbon, Cr chromium, H hydrogen, S sulfur, V vanadium, Zn zinc."
       - type: matching
         id: formel-zum-stoff
         text:

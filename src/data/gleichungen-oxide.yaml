@@ -16,20 +16,20 @@
     "zaehlung": "Fe: 4 = 4, O: 6 = 6",
   }
 - {
-    "gleichung": "P + O₂ → P₂O₅",
-    "vor": "P",
+    "gleichung": "Nb + O₂ → Nb₂O₅",
+    "vor": "Nb",
     "zahl": 4,
     "klein": 0,
-    "loesung": "4 P + 5 O₂ → 2 P₂O₅",
-    "zaehlung": "P: 4 = 4, O: 10 = 10",
+    "loesung": "4 Nb + 5 O₂ → 2 Nb₂O₅",
+    "zaehlung": "Nb: 4 = 4, O: 10 = 10",
   }
 - {
-    "gleichung": "P + O₂ → P₂O₅",
+    "gleichung": "Nb + O₂ → Nb₂O₅",
     "vor": "O₂",
     "zahl": 5,
     "klein": 2,
-    "loesung": "4 P + 5 O₂ → 2 P₂O₅",
-    "zaehlung": "P: 4 = 4, O: 10 = 10",
+    "loesung": "4 Nb + 5 O₂ → 2 Nb₂O₅",
+    "zaehlung": "Nb: 4 = 4, O: 10 = 10",
   }
 - {
     "gleichung": "Cr + O₂ → Cr₂O₃",

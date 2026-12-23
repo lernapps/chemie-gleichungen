@@ -57,7 +57,7 @@ Regeln für den Inhalt in `.agents/skills/app-content/SKILL.md`.
 ## Nachbesserung zum PR
 - Beide Kapitel enden mit einer Text-Aufgabe mit neuen Stoffen; Natron-Bild ohne Wert nachher; Fehlwerte auf zwei Stellen;
   Chromoxid statt P₂O₃. Bei 360 px angesehen (de). Noch von keinem Lerner geprüft.
-- P₂O₅ steht weiter in den Pools, ist aber ebenfalls nur die Verhältnisformel (Molekül P₄O₁₀): offen.
+- P₂O₅ (Molekül P₄O₁₀) und AlBr₃ (Molekül Al₂Br₆) ersetzt: Nb₂O₅, V₂O₅, IF₅, CrBr₃.
 
 ## Offen
 - PR `work` → `main`: Merge und Katalogeintrag machen Mensch und Orchestrator. Nicht veröffentlicht.

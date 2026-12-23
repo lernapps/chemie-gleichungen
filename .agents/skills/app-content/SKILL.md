@@ -64,7 +64,7 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
 - Rechenaufgaben: `tolerance: 0`. Die Daten tragen den exakten oder den nach der Anweisung gerundeten Wert (bei 5
   aufrunden); eine Toleranz ließe falsch gerundete Werte gelten. Molare Massen in Texten mit einer Nachkommastelle
   (`mGeg`, `mGes`).
-- Fe₂O₃, P₂O₅, AlCl₃ gleicht man erst auf `ausgleichen` und danach aus.
+- Fe₂O₃, AlCl₃ gleicht man erst auf `ausgleichen` und danach aus.
 - `ausgleichen` steigt: Zettel prüfen (`zettel-kuerzen`), dann `koeffizient-oxid` (`gleichungen-oxide.yaml`),
   `koeffizient-methan` (Brennstoffe, `gleichungen-verbrennung.yaml`; ID ist alt), `koeffizient-gemischt`
   (`gleichungen-schwer.yaml`). Jeder Pool hat seinen Tipp. Startregel überall: Formel mit den meisten Atomen zuerst,
@@ -76,7 +76,7 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
   drei Schritte).
 - Fehlwerte in den Daten auf höchstens zwei Nachkommastellen runden und gegen den richtigen Wert prüfen.
 - Ein Versuchsbild zeigt keinen Wert, aus dem eine Aufgabe per Dreisatz lösbar ist (`natron`: Anzeige nachher leer).
-- P₂O₃ nicht verwenden: Das Molekül ist P₄O₆.
+- P₂O₃, P₂O₅, AlBr₃ nicht verwenden: Die Moleküle sind P₄O₆, P₄O₁₀, Al₂Br₆.
 - Was in der Selbsteinschätzung steht, ist ohne seine Seite lösbar: Werte (Atommassen) und Rundung stehen in der Aufgabe.
 - Rückmeldungen (`info`, `mistakes`, `hint` von `number`) nennen Fehler und Weg, keine Ergebnisse, keine Zahlen des
   Rechenwegs und nicht die richtige Option im Wortlaut. Ein `mistakes`-Wert, der je Datensatz der Lösung gleichen

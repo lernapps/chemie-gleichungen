@@ -5,5 +5,5 @@
 - { formel: "CH₄", element: "H", index: 4 }
 - { formel: "Al₂O₃", element: "O", index: 3 }
 - { formel: "Fe₂O₃", element: "Fe", index: 2 }
-- { formel: "P₂O₅", element: "O", index: 5 }
+- { formel: "IF₅", element: "F", index: 5 }
 - { formel: "C₃H₈", element: "H", index: 8 }
