@@ -210,12 +210,12 @@ blocks:
           g: { pick: 1, from: { data: mol-reaktionen } }
         task:
           text:
-            de: "Schritt 1. {{g.gleichung}}: {{g.m1}} g {{g.geg}} reagieren. M({{g.geg}}) = {{g.molarGeg}} g/mol. Wie groß ist die Stoffmenge von {{g.geg}} in mol? Prüfe: n mal M muss wieder die Masse ergeben."
-            en: "Step 1. {{g.gleichung}}: {{g.m1}} g of {{g.geg}} react. M({{g.geg}}) = {{g.molarGeg}} g/mol. What is the amount of {{g.geg}} in mol? Check: n times M must give the mass again."
+            de: "Schritt 1. {{g.gleichung}}: {{g.m1}} g {{g.geg}} reagieren. M({{g.geg}}) = {{g.mGeg}} g/mol. Wie groß ist die Stoffmenge von {{g.geg}} in mol? Prüfe: n mal M muss wieder die Masse ergeben."
+            en: "Step 1. {{g.gleichung}}: {{g.m1}} g of {{g.geg}} react. M({{g.geg}}) = {{g.mGeg}} g/mol. What is the amount of {{g.geg}} in mol? Check: n times M must give the mass again."
         answer:
           {
             value: "g.n1",
-            compare: { number: { unit: { de: "mol", en: "mol" }, format: decimal, decimals: 2, tolerance: 0.01 } },
+            compare: { number: { unit: { de: "mol", en: "mol" }, format: decimal, decimals: 2, tolerance: 0 } },
           }
         mistakes:
           - value: "g.n1Mal"
@@ -234,8 +234,8 @@ blocks:
           de: "n = m : M."
           en: "n = m ÷ M."
         steps:
-          - de: "n = {{g.m1}} g : {{g.molarGeg}} g/mol = {{answer}} mol."
-            en: "n = {{g.m1}} g ÷ {{g.molarGeg}} g/mol = {{answer}} mol."
+          - de: "n = {{g.m1}} g : {{g.mGeg}} g/mol = {{answer}} mol."
+            en: "n = {{g.m1}} g ÷ {{g.mGeg}} g/mol = {{answer}} mol."
       - type: generated
         id: schritt-verhaeltnis
         given:
@@ -248,7 +248,7 @@ blocks:
         answer:
           {
             value: "g.n2",
-            compare: { number: { unit: { de: "mol", en: "mol" }, format: decimal, decimals: 2, tolerance: 0.01 } },
+            compare: { number: { unit: { de: "mol", en: "mol" }, format: decimal, decimals: 2, tolerance: 0 } },
           }
         mistakes:
           - value: "g.n1"
@@ -276,12 +276,12 @@ blocks:
         where: ["g.a != g.b", "g.massenVerh != g.ohneVerh"]
         task:
           text:
-            de: "Alle drei Schritte. {{g.gleichung}}: {{g.m1}} g {{g.geg}} reagieren. M({{g.geg}}) = {{g.molarGeg}} g/mol, M({{g.ges}}) = {{g.molarGes}} g/mol. Welche Masse {{g.ges}} in g gehört dazu? Schreibe alle drei Schritte auf und prüfe die Einheiten."
-            en: "All three steps. {{g.gleichung}}: {{g.m1}} g of {{g.geg}} react. M({{g.geg}}) = {{g.molarGeg}} g/mol, M({{g.ges}}) = {{g.molarGes}} g/mol. Which mass of {{g.ges}} in g goes with it? Write down all three steps and check the units."
+            de: "Alle drei Schritte. {{g.gleichung}}: {{g.m1}} g {{g.geg}} reagieren. M({{g.geg}}) = {{g.mGeg}} g/mol, M({{g.ges}}) = {{g.mGes}} g/mol. Welche Masse {{g.ges}} in g gehört dazu? Schreibe alle drei Schritte auf und prüfe die Einheiten."
+            en: "All three steps. {{g.gleichung}}: {{g.m1}} g of {{g.geg}} react. M({{g.geg}}) = {{g.mGeg}} g/mol, M({{g.ges}}) = {{g.mGes}} g/mol. Which mass of {{g.ges}} in g goes with it? Write down all three steps and check the units."
         answer:
           {
             value: "g.m2",
-            compare: { number: { unit: { de: "g", en: "g" }, format: decimal, decimals: 1, tolerance: 0.15 } },
+            compare: { number: { unit: { de: "g", en: "g" }, format: decimal, decimals: 1, tolerance: 0 } },
           }
         mistakes:
           - value: "g.massenVerh"
@@ -296,20 +296,20 @@ blocks:
           de: "Schritte: n1 = m : M, dann mit den Zahlen vor den Formeln zu n2, dann m2 = n2 · M."
           en: "Steps: n1 = m ÷ M, then use the numbers before the formulas for n2, then m2 = n2 × M."
         steps:
-          - de: "n({{g.geg}}) = {{g.m1}} g : {{g.molarGeg}} g/mol = {{g.n1}} mol."
-            en: "n({{g.geg}}) = {{g.m1}} g ÷ {{g.molarGeg}} g/mol = {{g.n1}} mol."
+          - de: "n({{g.geg}}) = {{g.m1}} g : {{g.mGeg}} g/mol = {{g.n1}} mol."
+            en: "n({{g.geg}}) = {{g.m1}} g ÷ {{g.mGeg}} g/mol = {{g.n1}} mol."
           - de: "n({{g.ges}}) = {{g.n1}} mol · {{g.b}} : {{g.a}} = {{g.n2}} mol."
             en: "n({{g.ges}}) = {{g.n1}} mol × {{g.b}} ÷ {{g.a}} = {{g.n2}} mol."
-          - de: "m({{g.ges}}) = {{g.n2}} mol · {{g.molarGes}} g/mol ≈ {{answer}} g."
-            en: "m({{g.ges}}) = {{g.n2}} mol × {{g.molarGes}} g/mol ≈ {{answer}} g."
+          - de: "m({{g.ges}}) = {{g.n2}} mol · {{g.mGes}} g/mol ≈ {{answer}} g."
+            en: "m({{g.ges}}) = {{g.n2}} mol × {{g.mGes}} g/mol ≈ {{answer}} g."
       - type: number
         id: natron-soda
         text:
           de: "Zurück zum Natron: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂. M(NaHCO₃) = 84,0 g/mol, M(Na₂CO₃) = 106,0 g/mol. Jetzt liegen 21,0 g Natron in der Schale. Wie viel g Soda bleiben? Runde auf eine Nachkommastelle."
           en: "Back to the baking soda: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂. M(NaHCO₃) = 84.0 g/mol, M(Na₂CO₃) = 106.0 g/mol. Now there are 21.0 g of baking soda in the dish. How many g of soda remain? Round to one decimal place."
-        answer: 13.25
+        answer: 13.3
         unit: { de: g, en: g }
-        tolerance: 0.06
+        tolerance: 0
         mistakes:
           - answer: 26.5
             message:

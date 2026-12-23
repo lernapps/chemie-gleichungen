@@ -61,6 +61,10 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
 - Keine eigene Übungskomponente: Komponenten zeigen, geübt wird mit Blöcken. Ausgleichen und Rechnen: `generated` mit
   einer gesuchten Zahl, Daten in `src/data/` (`gleichungen*.yaml`, `wortgleichungen.yaml`, `formeln.yaml`), an anderen Gleichungen als in Anzeige
   und Beispiel. Ihr `naiv(task)` in `test/naiv.ts`, Test `test/naiv.test.ts`; neue Generatoren dort eintragen.
+- Rechenaufgaben: `tolerance: 0`. Die Daten tragen den exakten oder den nach der Anweisung gerundeten Wert (bei 5
+  aufrunden); eine Toleranz ließe falsch gerundete Werte gelten. Molare Massen in Texten mit einer Nachkommastelle
+  (`mGeg`, `mGes`).
+- Fe₂O₃, P₂O₅, AlCl₃ gleicht man erst auf `ausgleichen` und danach aus (`gleichungen-schwer.yaml`).
 - Alte IDs behalten, wo die Aufgabe bleibt (`koeffizient-ammoniak`); triviale alte Aufgaben entfallen.
 
 ## Figures

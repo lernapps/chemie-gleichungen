@@ -46,15 +46,15 @@ blocks:
       - type: text
         text:
           de: |
-            Sieben Elemente kommen als Moleküle aus zwei Atomen vor: H₂, N₂, O₂, F₂, Cl₂, Br₂ und I₂. So schreibst du
-            sie, wenn sie allein stehen. Metalle wie Magnesium und auch Schwefel und Phosphor schreibst du hier ohne
-            kleine Zahl: Mg, S, P. Die Formel einer Verbindung übernimmst du und änderst sie nicht. Erst danach setzt du
-            Zahlen davor.
+            Sieben Elemente kommen als Moleküle aus zwei Atomen vor: Wasserstoff, Stickstoff, Sauerstoff, Fluor, Chlor,
+            Brom und Iod. Stehen sie allein, bekommt ihr Zeichen eine kleine 2. Metalle wie Magnesium und auch Schwefel
+            und Phosphor schreibst du hier ohne kleine Zahl. Die Formel einer Verbindung übernimmst du und änderst sie
+            nicht. Erst danach setzt du Zahlen davor.
           en: |
-            Seven elements occur as molecules of two atoms: H₂, N₂, O₂, F₂, Cl₂, Br₂ and I₂. Write them like this
-            when they stand alone. Write metals such as magnesium, and also sulfur and phosphorus, without a small
-            number here: Mg, S, P. Take the formula of a compound as it is and do not change it. Only then put numbers
-            in front.
+            Seven elements occur as molecules of two atoms: hydrogen, nitrogen, oxygen, fluorine, chlorine, bromine and
+            iodine. When they stand alone, their symbol gets a small 2. Write metals such as magnesium, and also sulfur
+            and phosphorus, without a small number here. Take the formula of a compound as it is and do not change it.
+            Only then put numbers in front.
   - type: section
     id: uebung
     title: { de: Vom Versuch zur Gleichung, en: From experiment to equation }
@@ -69,14 +69,14 @@ blocks:
           de: Die Stoffe stehen allein als Ausgangsstoff. Wie schreibst du sie in die Gleichung?
           en: The substances stand alone as reactants. How do you write them in the equation?
         pairs:
-          - { left: { de: Sauerstoff, en: oxygen }, right: { de: "O₂", en: "O₂" } }
           - { left: { de: Stickstoff, en: nitrogen }, right: { de: "N₂", en: "N₂" } }
-          - { left: { de: Magnesium, en: magnesium }, right: { de: "Mg", en: "Mg" } }
-          - { left: { de: Schwefel, en: sulfur }, right: { de: "S", en: "S" } }
-        distractors: [{ de: "O", en: "O" }, { de: "Mg₂", en: "Mg₂" }, { de: "N", en: "N" }]
+          - { left: { de: Brom, en: bromine }, right: { de: "Br₂", en: "Br₂" } }
+          - { left: { de: Lithium, en: lithium }, right: { de: "Li", en: "Li" } }
+          - { left: { de: Phosphor, en: phosphorus }, right: { de: "P", en: "P" } }
+        distractors: [{ de: "N", en: "N" }, { de: "Br", en: "Br" }, { de: "Li₂", en: "Li₂" }]
         explanation:
-          de: Sauerstoff und Stickstoff bestehen aus Molekülen aus zwei Atomen. Magnesium und Schwefel stehen ohne kleine Zahl.
-          en: Oxygen and nitrogen are made of molecules of two atoms. Magnesium and sulfur are written without a small number.
+          de: Stickstoff und Brom bestehen aus Molekülen aus zwei Atomen. Lithium und Phosphor stehen ohne kleine Zahl.
+          en: Nitrogen and bromine are made of molecules of two atoms. Lithium and phosphorus are written without a small number.
       - type: single-choice
         id: gleichung-waehlen
         text:

@@ -70,16 +70,16 @@ blocks:
       - type: definition
         term: { de: Molare Masse, en: Molar mass }
         explanation:
-          de: Die molare Masse M sagt, wie viele Gramm ein Mol eines Stoffes wiegt. Einheit g/mol. Bei Elementen hat sie denselben Zahlenwert wie die Atommasse in u.
-          en: The molar mass M says how many grams one mole of a substance weighs. Unit g/mol. For elements it has the same number as the atomic mass in u.
+          de: Die molare Masse M sagt, wie viele Gramm ein Mol eines Stoffes wiegt. Einheit g/mol. Ein Mol Atome eines Elements wiegt so viele Gramm, wie ein Atom in u wiegt.
+          en: The molar mass M says how many grams one mole of a substance weighs. Unit g/mol. One mole of atoms of an element weighs as many grams as one atom weighs in u.
       - type: text
         text:
           de: |
             Erinnerst du dich an die drei Gläser bei „Stoffmenge und Mol“? 12,0 g Kohlenstoff, 55,8 g Eisen und 24,3 g
-            Magnesium sind jeweils genau 1 mol. Deshalb steckten in jedem gleich viele Atome.
+            Magnesium sind jeweils rund 1 mol. Deshalb steckten in jedem ungefähr gleich viele Atome.
           en: |
             Remember the three jars on “Amount of substance and the mole”? 12.0 g of carbon, 55.8 g of iron and 24.3 g of
-            magnesium are each 1 mol. That is why each held the same number of atoms.
+            magnesium are each about 1 mol. That is why each held about the same number of atoms.
       - type: example
         title: { de: "Beispiel: Wasser", en: "Example: water" }
         blocks:
@@ -116,10 +116,10 @@ blocks:
       - type: text
         text:
           de: |
-            Runde jede Atommasse zuerst auf eine Nachkommastelle. Das Ergebnis rundest du auf höchstens zwei
-            Nachkommastellen. Fang oben an: erst M, dann m, dann n, zuletzt die Teilchen.
+            Runde jede Atommasse zuerst auf eine Nachkommastelle. Runde das Ergebnis nur, wenn mehr als zwei
+            Nachkommastellen herauskommen. Fang oben an: erst M, dann m, dann n, zuletzt die Teilchen.
           en: |
-            First round each atomic mass to one decimal place. Round your result to at most two decimal places. Start at
+            First round each atomic mass to one decimal place. Round your result only if more than two decimal places come out. Start at
             the top: first M, then m, then n, last the particles.
       - type: generated
         id: molare-masse-bestimmen
@@ -132,7 +132,7 @@ blocks:
         answer:
           {
             value: "s.molar",
-            compare: { number: { unit: { de: "g/mol", en: "g/mol" }, format: decimal, decimals: 1, tolerance: 0.15 } },
+            compare: { number: { unit: { de: "g/mol", en: "g/mol" }, format: decimal, decimals: 1, tolerance: 0 } },
           }
         mistakes:
           - value: "s.ohneIndex"
@@ -160,7 +160,7 @@ blocks:
         answer:
           {
             value: "p.m",
-            compare: { number: { unit: { de: "g", en: "g" }, format: decimal, decimals: 2, tolerance: 0.05 } },
+            compare: { number: { unit: { de: "g", en: "g" }, format: decimal, decimals: 2, tolerance: 0 } },
           }
         mistakes:
           - value: "p.molarDurchN"
@@ -192,7 +192,7 @@ blocks:
         answer:
           {
             value: "p.n",
-            compare: { number: { unit: { de: "mol", en: "mol" }, format: decimal, decimals: 2, tolerance: 0.01 } },
+            compare: { number: { unit: { de: "mol", en: "mol" }, format: decimal, decimals: 2, tolerance: 0 } },
           }
         mistakes:
           - value: "p.mMalM"
@@ -221,7 +221,7 @@ blocks:
           text:
             de: "Zwei Schritte: Wie viele Teilchen stecken in {{p.m}} g {{p.formel}} (M = {{p.molar}} g/mol)? Gib die Zahl vor · 10²³ an und rechne mit 6,02 · 10²³ je mol. Rechne in zwei Zeilen: erst Mol, dann Teilchen."
             en: "Two steps: how many particles are in {{p.m}} g of {{p.formel}} (M = {{p.molar}} g/mol)? Give the number in front of × 10²³ and use 6.02 × 10²³ per mol. Work in two lines: moles first, then particles."
-        answer: { value: "p.teilchen", compare: { number: { format: decimal, decimals: 2, tolerance: 0.02 } } }
+        answer: { value: "p.teilchen", compare: { number: { format: decimal, decimals: 2, tolerance: 0 } } }
         mistakes:
           - value: "p.n"
             message:

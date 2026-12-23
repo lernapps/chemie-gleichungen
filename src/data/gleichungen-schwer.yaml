@@ -135,3 +135,27 @@
     "loesung": "C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O",
     "zaehlung": "C: 5 = 5, H: 12 = 12, O: 16 = 16",
   }
+- {
+    "gleichung": "Fe + O₂ → Fe₂O₃",
+    "vor": "Fe₂O₃",
+    "zahl": 2,
+    "klein": 3,
+    "loesung": "4 Fe + 3 O₂ → 2 Fe₂O₃",
+    "zaehlung": "Fe: 4 = 4, O: 6 = 6",
+  }
+- {
+    "gleichung": "P + O₂ → P₂O₅",
+    "vor": "P",
+    "zahl": 4,
+    "klein": 0,
+    "loesung": "4 P + 5 O₂ → 2 P₂O₅",
+    "zaehlung": "P: 4 = 4, O: 10 = 10",
+  }
+- {
+    "gleichung": "Al + Cl₂ → AlCl₃",
+    "vor": "Al",
+    "zahl": 2,
+    "klein": 0,
+    "loesung": "2 Al + 3 Cl₂ → 2 AlCl₃",
+    "zaehlung": "Al: 2 = 2, Cl: 6 = 6",
+  }

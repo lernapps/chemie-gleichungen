@@ -118,8 +118,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Zeichen: Al Aluminium, C Kohlenstoff, Cl Chlor, Fe Eisen, H Wasserstoff, N Stickstoff, O Sauerstoff."
-          en: "Symbols: Al aluminium, C carbon, Cl chlorine, Fe iron, H hydrogen, N nitrogen, O oxygen."
+          de: "Zeichen: Al Aluminium, C Kohlenstoff, Cl Chlor, Fe Eisen, H Wasserstoff, N Stickstoff, O Sauerstoff, P Phosphor."
+          en: "Symbols: Al aluminium, C carbon, Cl chlorine, Fe iron, H hydrogen, N nitrogen, O oxygen, P phosphorus."
       - type: generated
         id: koeffizient-methan
         given:

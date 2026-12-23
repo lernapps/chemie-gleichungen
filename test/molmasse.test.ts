@@ -70,7 +70,8 @@ describe("mol data", () => {
       expect(r["molarGeg"]).toBe(molar(String(r["geg"])));
       expect(r["molarGes"]).toBe(molar(String(r["ges"])));
       expect(Number(r["n2"])).toBeCloseTo((Number(r["n1"]) * Number(r["b"])) / Number(r["a"]), 6);
-      expect(Math.abs(Number(r["m2"]) - Number(r["n2"]) * Number(r["molarGes"]))).toBeLessThanOrEqual(0.051);
+      // rounded half up to one decimal: the exercise takes no other value (tolerance 0)
+      expect(r["m2"]).toBe(Math.round(Number(r["n2"]) * Number(r["molarGes"]) * 10 + 1e-9) / 10);
     }
   });
 });

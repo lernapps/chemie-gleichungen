@@ -278,8 +278,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Zeichen: Al Aluminium, Cl Chlor, Fe Eisen, Li Lithium, N Stickstoff, Na Natrium, O Sauerstoff, P Phosphor."
-          en: "Symbols: Al aluminium, Cl chlorine, Fe iron, Li lithium, N nitrogen, Na sodium, O oxygen, P phosphorus."
+          de: "Zeichen: Cl Chlor, Cu Kupfer, Fe Eisen, H Wasserstoff, Li Lithium, Mg Magnesium, N Stickstoff, Na Natrium, O Sauerstoff."
+          en: "Symbols: Cl chlorine, Cu copper, Fe iron, H hydrogen, Li lithium, Mg magnesium, N nitrogen, Na sodium, O oxygen."
       - type: generated
         id: koeffizient-finden
         given:

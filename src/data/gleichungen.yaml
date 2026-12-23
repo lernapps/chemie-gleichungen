@@ -17,6 +17,22 @@
     "zaehlung": "Li: 6 = 6, N: 2 = 2",
   }
 - {
+    "gleichung": "Fe + O₂ → Fe₃O₄",
+    "vor": "Fe",
+    "zahl": 3,
+    "klein": 0,
+    "loesung": "3 Fe + 2 O₂ → Fe₃O₄",
+    "zaehlung": "Fe: 3 = 3, O: 4 = 4",
+  }
+- {
+    "gleichung": "Cu + O₂ → Cu₂O",
+    "vor": "Cu",
+    "zahl": 4,
+    "klein": 0,
+    "loesung": "4 Cu + O₂ → 2 Cu₂O",
+    "zaehlung": "Cu: 4 = 4, O: 2 = 2",
+  }
+- {
     "gleichung": "Li + N₂ → Li₃N",
     "vor": "Li₃N",
     "zahl": 2,
@@ -25,42 +41,18 @@
     "zaehlung": "Li: 6 = 6, N: 2 = 2",
   }
 - {
-    "gleichung": "Fe + O₂ → Fe₂O₃",
-    "vor": "Fe",
-    "zahl": 4,
-    "klein": 0,
-    "loesung": "4 Fe + 3 O₂ → 2 Fe₂O₃",
-    "zaehlung": "Fe: 4 = 4, O: 6 = 6",
-  }
-- {
-    "gleichung": "Fe + O₂ → Fe₂O₃",
-    "vor": "O₂",
-    "zahl": 3,
-    "klein": 2,
-    "loesung": "4 Fe + 3 O₂ → 2 Fe₂O₃",
-    "zaehlung": "Fe: 4 = 4, O: 6 = 6",
-  }
-- {
-    "gleichung": "P + O₂ → P₂O₅",
-    "vor": "O₂",
-    "zahl": 5,
-    "klein": 2,
-    "loesung": "4 P + 5 O₂ → 2 P₂O₅",
-    "zaehlung": "P: 4 = 4, O: 10 = 10",
-  }
-- {
-    "gleichung": "Al + Cl₂ → AlCl₃",
-    "vor": "Al",
-    "zahl": 2,
-    "klein": 0,
-    "loesung": "2 Al + 3 Cl₂ → 2 AlCl₃",
-    "zaehlung": "Al: 2 = 2, Cl: 6 = 6",
-  }
-- {
     "gleichung": "Fe + O₂ → Fe₃O₄",
-    "vor": "Fe",
-    "zahl": 3,
+    "vor": "O₂",
+    "zahl": 2,
     "klein": 0,
     "loesung": "3 Fe + 2 O₂ → Fe₃O₄",
     "zaehlung": "Fe: 3 = 3, O: 4 = 4",
+  }
+- {
+    "gleichung": "Mg + N₂ → Mg₃N₂",
+    "vor": "Mg",
+    "zahl": 3,
+    "klein": 0,
+    "loesung": "3 Mg + N₂ → Mg₃N₂",
+    "zaehlung": "Mg: 3 = 3, N: 2 = 2",
   }

@@ -12,7 +12,7 @@ Regeln für den Inhalt in `.agents/skills/app-content/SKILL.md`.
 - (b) Kein Veröffentlichen, kein Push auf `main`, kein Listing (regeln.md §6). Der PR `work` → `main` bleibt.
 - (c) Päckchen-Sicht der Atom-Bilanz: auf `mol/massen-berechnen`.
 - (d) Vor dem PR zwei Schlussprüfungen, je ein neuer Agent: Kind der Zielstufe (de, en); Chemie, Sicherheit, Bildrechte.
-  Stoffwerte, GESTIS, Lehrpläne belegen oder im PR „ungeprüft“ nennen. Stand der Belege: Abschnitt „Belege“.
+  Stoffwerte, Sicherheitsangaben (Sicherheitsdatenblatt, ECHA, RiSU), Lehrpläne belegen oder im PR „ungeprüft“ nennen. Stand der Belege: Abschnitt „Belege“.
 
 ## Fertig
 - Gerüst, LICENSE, Deutsch und Englisch; `strand` und `competencies` gesetzt.

@@ -131,7 +131,7 @@ blocks:
           text:
             de: "{{s.n}} mol {{s.formel}}: Wie viele Teilchen sind das? Gib die Zahl vor · 10²³ an. Prüfe: Mehr als 1 mol heißt mehr als 6,02 · 10²³."
             en: "{{s.n}} mol of {{s.formel}}: how many particles is that? Give the number in front of × 10²³. Check: more than 1 mol means more than 6.02 × 10²³."
-        answer: { value: "s.teilchen", compare: { number: { format: decimal, decimals: 2, tolerance: 0.02 } } }
+        answer: { value: "s.teilchen", compare: { number: { format: decimal, decimals: 2, tolerance: 0 } } }
         mistakes:
           - value: "s.n"
             message:
@@ -162,7 +162,7 @@ blocks:
         answer:
           {
             value: "s.n",
-            compare: { number: { unit: { de: "mol", en: "mol" }, format: decimal, decimals: 2, tolerance: 0.02 } },
+            compare: { number: { unit: { de: "mol", en: "mol" }, format: decimal, decimals: 2, tolerance: 0 } },
           }
         mistakes:
           - value: "s.teilchen"
@@ -190,7 +190,7 @@ blocks:
         answer:
           {
             value: "a.atome",
-            compare: { number: { unit: { de: "mol", en: "mol" }, format: decimal, decimals: 2, tolerance: 0.001 } },
+            compare: { number: { unit: { de: "mol", en: "mol" }, format: decimal, decimals: 2, tolerance: 0 } },
           }
         mistakes:
           - value: "a.n"

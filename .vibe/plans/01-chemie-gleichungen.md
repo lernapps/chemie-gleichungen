@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 2, plan-file: 2 }
+failedChecks: { checks-pass: 3, plan-file: 2 }
 ---
 
 # Plan: chemie-gleichungen, first version
@@ -35,7 +35,7 @@ Lernende stellen Reaktionsgleichungen auf, gleichen sie aus und berechnen damit 
 - Auflage (b): Veröffentlichen, Push auf `main` und Listing entfallen (regeln.md §6); der PR `work` → `main` bleibt.
 - Auflage (c): Die Päckchen-Sicht der Atom-Bilanz gehört auf `mol/massen-berechnen`.
 - Auflage (d): vor dem PR zwei Schlussprüfungen, je ein neuer Agent: einer als Kind der Zielstufe (de und en), einer
-  für Chemie, Sicherheit und Bildrechte. Stoffwerte, GESTIS und Lehrpläne vorher belegen oder im PR „ungeprüft“ nennen.
+  für Chemie, Sicherheit und Bildrechte. Stoffwerte, Sicherheitsangaben (Sicherheitsdatenblatt, ECHA, RiSU) und Lehrpläne vorher belegen oder im PR „ungeprüft“ nennen.
 - Kein `scope`: keine `open-task`, kein Material eines Auftraggebers.
 
 ## Notes
@@ -71,7 +71,7 @@ Wasserstoff-Gefahren belegt mit dem Sicherheitsdatenblatt (Carbo, V4.2), Blendge
 wörtlich: ungeprüft. Die Seite gibt keine Versuchsanleitung.
 
 Nicht geprüft: Wikipedia „Molare Masse“ und „Magnesiumoxid“ (HTTP 429), Lehrpläne der Länder (nur die Vermerke der
-Karte), GESTIS (vor jedem Sicherheitshinweis zu öffnen), Stoffwerte aus `daten/stoffe.yaml` (vor Nutzung zu prüfen).
+Karte), Sicherheitsangaben (vor jedem Sicherheitshinweis an Sicherheitsdatenblatt, ECHA oder RiSU zu prüfen), Stoffwerte aus `daten/stoffe.yaml` (vor Nutzung zu prüfen).
 
 ### Seiten
 
