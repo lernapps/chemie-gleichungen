@@ -3,7 +3,7 @@ import { describe, expect, test } from "vite-plus/test";
 import { parse } from "yaml";
 import type { Generated, Task } from "../node_modules/@lernapps/app-templates/runtime/explainer/generated/types.ts";
 import { generate } from "../node_modules/@lernapps/app-templates/runtime/explainer/generated/values.ts";
-import { naivAtome, naivAufstellen, naivKoeffizient, naivMol } from "./naiv.ts";
+import { naivAtome, naivAufstellen, naivKoeffizient, naivMol, naivText } from "./naiv.ts";
 import molFormeln from "../src/data/mol-formeln.yaml?raw";
 import molPortionen from "../src/data/mol-portionen.yaml?raw";
 import molAtome from "../src/data/mol-atome.yaml?raw";
@@ -18,6 +18,8 @@ import schwer from "../src/data/gleichungen-schwer.yaml?raw";
 import oxide from "../src/data/gleichungen-oxide.yaml?raw";
 import verbrennung from "../src/data/gleichungen-verbrennung.yaml?raw";
 import woerter from "../src/data/wortgleichungen.yaml?raw";
+import textgleichungen from "../src/data/textgleichungen.yaml?raw";
+import molText from "../src/data/mol-text.yaml?raw";
 import seitenText from "../src/reaktionen/reaktionsgleichungen.yaml?raw";
 import ausgleichenText from "../src/reaktionen/ausgleichen.yaml?raw";
 import aufstellenText from "../src/reaktionen/aufstellen.yaml?raw";
@@ -29,6 +31,8 @@ const data = {
   "gleichungen-verbrennung": parse(verbrennung),
   wortgleichungen: parse(woerter),
   formeln: parse(formeln),
+  textgleichungen: parse(textgleichungen),
+  "mol-text": parse(molText),
   "mol-formeln": parse(molFormeln),
   "mol-portionen": parse(molPortionen),
   "mol-atome": parse(molAtome),
@@ -52,6 +56,7 @@ describe.each([
   ["koeffizient-oxid", naivKoeffizient],
   ["koeffizient-gemischt", naivKoeffizient],
   ["gleichung-aufstellen", naivAufstellen],
+  ["gleichung-aus-text", naivText],
   ...Object.entries(naivMol),
 ] as [string, (task: Task) => number[]][])("%s", (id, naiv) => {
   const tasks = Array.from({ length: 67 }, (_, i) => generate(finde(seite, id) as Generated, i + 1, data));

@@ -7,6 +7,7 @@ import elemente from "../src/data/elemente.yaml?raw";
 import formeln from "../src/data/mol-formeln.yaml?raw";
 import portionen from "../src/data/mol-portionen.yaml?raw";
 import reaktionen from "../src/data/mol-reaktionen.yaml?raw";
+import texte from "../src/data/mol-text.yaml?raw";
 
 const masse = new Map(
   (parse(elemente) as { symbol: { de: string }; masse?: number }[]).map((e) => [
@@ -58,7 +59,7 @@ describe("mol data", () => {
         }
       }
     };
-    for (const r of parse(reaktionen) as Record<string, number | string>[]) {
+    for (const r of [...parse(reaktionen), ...parse(texte)] as Record<string, number | string>[]) {
       const [links = "", rechts = ""] = String(r["gleichung"]).split(" → ");
       const z = new Map<string, number>();
       atome(links, z, 1);
@@ -67,8 +68,8 @@ describe("mol data", () => {
         [...z.values()].every((v) => v === 0),
         String(r["gleichung"]),
       ).toBe(true);
-      expect(r["molarGeg"]).toBe(molar(String(r["geg"])));
-      expect(r["molarGes"]).toBe(molar(String(r["ges"])));
+      expect(r["molarGeg"]).toBe(molar(String(r["fGeg"] ?? r["geg"])));
+      expect(r["molarGes"]).toBe(molar(String(r["fGes"] ?? r["ges"])));
       expect(Number(r["n2"])).toBeCloseTo((Number(r["n1"]) * Number(r["b"])) / Number(r["a"]), 6);
       // rounded half up to one decimal: the exercise takes no other value (tolerance 0)
       expect(r["m2"]).toBe(Math.round(Number(r["n2"]) * Number(r["molarGes"]) * 10 + 1e-9) / 10);

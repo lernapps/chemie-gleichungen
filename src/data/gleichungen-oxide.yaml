@@ -32,12 +32,12 @@
     "zaehlung": "P: 4 = 4, O: 10 = 10",
   }
 - {
-    "gleichung": "P + O₂ → P₂O₃",
-    "vor": "P",
+    "gleichung": "Cr + O₂ → Cr₂O₃",
+    "vor": "Cr",
     "zahl": 4,
     "klein": 0,
-    "loesung": "4 P + 3 O₂ → 2 P₂O₃",
-    "zaehlung": "P: 4 = 4, O: 6 = 6",
+    "loesung": "4 Cr + 3 O₂ → 2 Cr₂O₃",
+    "zaehlung": "Cr: 4 = 4, O: 6 = 6",
   }
 - {
     "gleichung": "Al + Cl₂ → AlCl₃",

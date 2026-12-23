@@ -54,6 +54,11 @@ Regeln für den Inhalt in `.agents/skills/app-content/SKILL.md`.
 - Alle sechs Funde „muss vor dem Merge“ behoben, dazu 7, 12, 15 und Teile von 16 und 19. Offen mit Grund: PR.
 - C-02 neu aus `vorgaben` d63e769 (mit `ghs08`), ohne eigene Änderungen.
 
+## Nachbesserung zum PR
+- Beide Kapitel enden mit einer Text-Aufgabe mit neuen Stoffen; Natron-Bild ohne Wert nachher; Fehlwerte auf zwei Stellen;
+  Chromoxid statt P₂O₃. Bei 360 px angesehen (de). Noch von keinem Lerner geprüft.
+- P₂O₅ steht weiter in den Pools, ist aber ebenfalls nur die Verhältnisformel (Molekül P₄O₁₀): offen.
+
 ## Offen
 - PR `work` → `main`: Merge und Katalogeintrag machen Mensch und Orchestrator. Nicht veröffentlicht.
 - Hinweise des Checks (kein Fehler): je 3 Aufgaben auf `ausgleichen` und `aufstellen`, drei Seiten textreich,

@@ -1,0 +1,109 @@
+# Last exercise of reaktionen/aufstellen: text -> formulas -> balance, new substances; one sought number.
+- {
+    "text":
+      {
+        "de": "Pentan (C₅H₁₂) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser.",
+        "en": "Pentane (C₅H₁₂) burns. Carbon dioxide and water are formed.",
+      },
+    "vor": { "de": "Sauerstoff", "en": "oxygen" },
+    "zahl": 8,
+    "klein": 2,
+    "loesung": "C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O",
+    "zaehlung": "C: 5 = 5, H: 12 = 12, O: 16 = 16",
+  }
+- {
+    "text":
+      {
+        "de": "Pentan (C₅H₁₂) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser.",
+        "en": "Pentane (C₅H₁₂) burns. Carbon dioxide and water are formed.",
+      },
+    "vor": { "de": "Wasser", "en": "water" },
+    "zahl": 6,
+    "klein": 2,
+    "loesung": "C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O",
+    "zaehlung": "C: 5 = 5, H: 12 = 12, O: 16 = 16",
+  }
+- {
+    "text":
+      {
+        "de": "Propanol (C₃H₈O) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser.",
+        "en": "Propanol (C₃H₈O) burns. Carbon dioxide and water are formed.",
+      },
+    "vor": { "de": "Sauerstoff", "en": "oxygen" },
+    "zahl": 9,
+    "klein": 2,
+    "loesung": "2 C₃H₈O + 9 O₂ → 6 CO₂ + 8 H₂O",
+    "zaehlung": "C: 6 = 6, H: 16 = 16, O: 20 = 20",
+  }
+- {
+    "text":
+      {
+        "de": "Propanol (C₃H₈O) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser.",
+        "en": "Propanol (C₃H₈O) burns. Carbon dioxide and water are formed.",
+      },
+    "vor": { "de": "Wasser", "en": "water" },
+    "zahl": 8,
+    "klein": 2,
+    "loesung": "2 C₃H₈O + 9 O₂ → 6 CO₂ + 8 H₂O",
+    "zaehlung": "C: 6 = 6, H: 16 = 16, O: 20 = 20",
+  }
+- {
+    "text":
+      {
+        "de": "Zinksulfid (ZnS) wird an der Luft stark erhitzt. Es reagiert mit Sauerstoff zu Zinkoxid (ZnO) und Schwefeldioxid (SO₂).",
+        "en": "Zinc sulfide (ZnS) is heated strongly in air. It reacts with oxygen to form zinc oxide (ZnO) and sulfur dioxide (SO₂).",
+      },
+    "vor": { "de": "Sauerstoff", "en": "oxygen" },
+    "zahl": 3,
+    "klein": 2,
+    "loesung": "2 ZnS + 3 O₂ → 2 ZnO + 2 SO₂",
+    "zaehlung": "Zn: 2 = 2, S: 2 = 2, O: 6 = 6",
+  }
+- {
+    "text":
+      {
+        "de": "Pyrit (FeS₂) wird an der Luft stark erhitzt. Es reagiert mit Sauerstoff zu Eisenoxid (Fe₂O₃) und Schwefeldioxid (SO₂).",
+        "en": "Pyrite (FeS₂) is heated strongly in air. It reacts with oxygen to form iron oxide (Fe₂O₃) and sulfur dioxide (SO₂).",
+      },
+    "vor": { "de": "Sauerstoff", "en": "oxygen" },
+    "zahl": 11,
+    "klein": 2,
+    "loesung": "4 FeS₂ + 11 O₂ → 2 Fe₂O₃ + 8 SO₂",
+    "zaehlung": "Fe: 4 = 4, S: 8 = 8, O: 22 = 22",
+  }
+- {
+    "text":
+      {
+        "de": "Propanol (C₃H₈O) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser.",
+        "en": "Propanol (C₃H₈O) burns. Carbon dioxide and water are formed.",
+      },
+    "vor": { "de": "Kohlenstoffdioxid", "en": "carbon dioxide" },
+    "zahl": 6,
+    "klein": 2,
+    "loesung": "2 C₃H₈O + 9 O₂ → 6 CO₂ + 8 H₂O",
+    "zaehlung": "C: 6 = 6, H: 16 = 16, O: 20 = 20",
+  }
+- {
+    "text":
+      {
+        "de": "Ethin (C₂H₂) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser.",
+        "en": "Ethyne (C₂H₂) burns. Carbon dioxide and water are formed.",
+      },
+    "vor": { "de": "Sauerstoff", "en": "oxygen" },
+    "zahl": 5,
+    "klein": 2,
+    "loesung": "2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O",
+    "zaehlung": "C: 4 = 4, H: 4 = 4, O: 10 = 10",
+  }
+- {
+    "text":
+      {
+        "de": "Ethin (C₂H₂) verbrennt. Dabei entstehen Kohlenstoffdioxid und Wasser.",
+        "en": "Ethyne (C₂H₂) burns. Carbon dioxide and water are formed.",
+      },
+    "vor": { "de": "Kohlenstoffdioxid", "en": "carbon dioxide" },
+    "zahl": 4,
+    "klein": 2,
+    "loesung": "2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O",
+    "zaehlung": "C: 4 = 4, H: 4 = 4, O: 10 = 10",
+  }

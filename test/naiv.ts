@@ -35,6 +35,14 @@ export function naivAufstellen(task: Task): number[] {
   return [Math.max(1, ...alle), alle[0] ?? 1, 1];
 }
 
+/** gleichung-aus-text: the largest and the first small number in the text, and 1. */
+export function naivText(task: Task): number[] {
+  const alle = indizes(
+    String(((task.values["g"] as Felder)["text"] as Felder)["de"] ?? (task.values["g"] as Felder)["text"]),
+  );
+  return [Math.max(1, ...alle), alle[0] ?? 1, 1];
+}
+
 // Chapter mol. The naive answers: numbers that stand in the task, their sum, or a fixed number.
 const zahlen = (task: Task, name: string, felder: string[]): number[] =>
   felder.map((feld) => Number((task.values[name] as Felder)[feld]));
@@ -51,4 +59,5 @@ export const naivMol: Record<string, (task: Task) => number[]> = {
   "schritt-stoffmenge": (t) => [...zahlen(t, "g", ["m1", "molarGeg"]), 1],
   "schritt-verhaeltnis": (t) => zahlen(t, "g", ["n1", "a", "b"]),
   "masse-berechnen": (t) => zahlen(t, "g", ["m1", "massenVerh", "molarGes"]),
+  "text-masse": (t) => zahlen(t, "g", ["m1", "massenVerh", "molarGes"]),
 };

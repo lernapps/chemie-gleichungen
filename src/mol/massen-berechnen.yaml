@@ -54,14 +54,14 @@ blocks:
               stand: { waage: 8.4 }
             - satz:
                 {
-                  de: "Nach langem Erhitzen: immer noch ein weißes Pulver.",
-                  en: "After long heating: still a white powder.",
+                  de: "Nach langem Erhitzen: immer noch ein weißes Pulver. Die Waage zeigt weniger als vorher. Wie viel, rechnest du unten selbst aus.",
+                  en: "After long heating: still a white powder. The balance shows less than before. How much, you work out below.",
                 }
               inhalt: { feststoff: weiss }
-              stand: { waage: 5.3 }
+              stand: {}
         nojs:
-          de: "Bild: 8,4 g Natron auf der Waage. Nach dem Erhitzen liegt dort ein weißes Pulver mit 5,3 g."
-          en: "Picture: 8.4 g of baking soda on a balance. After heating there is a white powder of 5.3 g."
+          de: "Bild: 8,4 g Natron auf der Waage. Nach dem Erhitzen liegt dort ein weißes Pulver, und die Waage zeigt weniger."
+          en: "Picture: 8.4 g of baking soda on a balance. After heating there is a white powder, and the balance shows less."
       - type: text
         text:
           de: |
@@ -355,8 +355,62 @@ blocks:
           de: Geh die drei Schritte. Achte auf die 2 vor NaHCO₃.
           en: Go through the three steps. Watch the 2 before NaHCO₃.
         explanation:
-          de: "n = 0,25 mol Natron, 0,125 mol Soda, m = 0,125 mol · 106,0 g/mol = 13,25 g ≈ 13,3 g. Derselbe Weg liefert für 8,4 g Natron die 5,3 g, die die Waage im Versuch zeigte."
-          en: "n = 0.25 mol of baking soda, 0.125 mol of soda, m = 0.125 mol × 106.0 g/mol = 13.25 g ≈ 13.3 g. The same way gives the 5.3 g that the balance showed for 8.4 g of baking soda."
+          de: "n = 0,25 mol Natron, 0,125 mol Soda, m = 0,125 mol · 106,0 g/mol = 13,25 g ≈ 13,3 g. Derselbe Weg liefert für die 8,4 g aus dem Versuch 5,3 g Soda."
+          en: "n = 0.25 mol of baking soda, 0.125 mol of soda, m = 0.125 mol × 106.0 g/mol = 13.25 g ≈ 13.3 g. The same way gives 5.3 g of soda for the 8.4 g in the experiment."
+      - type: generated
+        id: text-masse
+        given:
+          g: { pick: 1, from: { data: mol-text } }
+        task:
+          text:
+            de: "Zum Schluss alles selbst, vom Text zur Masse. {{g.text}} {{g.m1}} g {{g.geg}} reagieren. Welche Masse {{g.ges}} in g gehört dazu? Atommassen: {{g.atome}}. Schreibe Formeln und Gleichung auf, gleiche aus und rechne dann. Runde die Masse am Ende auf eine Nachkommastelle."
+            en: "To finish, do it all yourself, from text to mass. {{g.text}} {{g.m1}} g of {{g.geg}} react. Which mass of {{g.ges}} in g goes with it? Atomic masses: {{g.atome}}. Write down formulas and equation, balance it and then calculate. Round the final mass to one decimal place."
+        answer:
+          {
+            value: "g.m2",
+            compare: { number: { unit: { de: "g", en: "g" }, format: decimal, decimals: 1, tolerance: 0 } },
+          }
+        mistakes:
+          - value: "g.massenVerh"
+            message:
+              de: "Prüfe zwei Dinge. Die Zahlen vor den Formeln gelten für Mol, nicht für Gramm. Und am Ende zählt die molare Masse des gesuchten Stoffs."
+              en: "Check two things. The numbers before the formulas apply to moles, not to grams. And the last step needs the molar mass of the wanted substance."
+          - value: "g.m2Roh"
+            message:
+              de: "Dein Weg stimmt. Runde zum Schluss auf eine Nachkommastelle, bei 5 nach oben."
+              en: "Your way is right. Round the result to one decimal place at the end, rounding 5 up."
+          - value: "g.m2Ab"
+            message:
+              de: "Dein Weg stimmt. Runde zum Schluss auf eine Nachkommastelle, bei 5 nach oben."
+              en: "Your way is right. Round the result to one decimal place at the end, rounding 5 up."
+          - value: "g.m2Gleich"
+            message:
+              de: "Du hast die Gramm übernommen. Rechne zuerst in Mol um."
+              en: "You took over the grams. Convert to moles first."
+          - value: "g.m2Kehr"
+            message:
+              de: "Du hast das Verhältnis vertauscht. Die Zahl vor dem Gesuchten steht oben im Bruch."
+              en: "You swapped the ratio. The number before the wanted substance goes on top of the fraction."
+          - value: "g.n2Statt"
+            message:
+              de: "Das ist die Stoffmenge in mol. Gefragt ist die Masse in g."
+              en: "That is the amount in mol. The mass in g is wanted."
+          - value: "g.ohneVerh"
+            message:
+              de: "Ist deine Gleichung ausgeglichen, und hast du die Zahlen vor den Formeln benutzt?"
+              en: "Is your equation balanced, and did you use the numbers before the formulas?"
+        hint:
+          de: "Erst die Formeln (welche Elemente kommen als Moleküle vor?), dann ausgleichen, dann die molaren Massen, dann die drei Schritte."
+          en: "First the formulas (which elements come as molecules?), then balance, then the molar masses, then the three steps."
+        steps:
+          - de: "Gleichung: {{g.gleichung}}. M({{g.fGeg}}) = {{g.mGeg}} g/mol, M({{g.fGes}}) = {{g.mGes}} g/mol."
+            en: "Equation: {{g.gleichung}}. M({{g.fGeg}}) = {{g.mGeg}} g/mol, M({{g.fGes}}) = {{g.mGes}} g/mol."
+          - de: "n({{g.fGeg}}) = {{g.m1}} g : {{g.mGeg}} g/mol = {{g.n1}} mol."
+            en: "n({{g.fGeg}}) = {{g.m1}} g ÷ {{g.mGeg}} g/mol = {{g.n1}} mol."
+          - de: "n({{g.fGes}}) = {{g.n1}} mol · {{g.b}} : {{g.a}} = {{g.n2}} mol."
+            en: "n({{g.fGes}}) = {{g.n1}} mol × {{g.b}} ÷ {{g.a}} = {{g.n2}} mol."
+          - de: "m({{g.fGes}}) = {{g.n2}} mol · {{g.mGes}} g/mol ≈ {{answer}} g."
+            en: "m({{g.fGes}}) = {{g.n2}} mol × {{g.mGes}} g/mol ≈ {{answer}} g."
       - type: text
         text:
           de: |

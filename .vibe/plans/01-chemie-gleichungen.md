@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 3, plan-file: 2 }
+failedChecks: { checks-pass: 4, plan-file: 2 }
 ---
 
 # Plan: chemie-gleichungen, first version

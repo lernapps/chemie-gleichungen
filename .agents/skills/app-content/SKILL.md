@@ -71,6 +71,12 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
   was allein steht zuletzt.
 - Jedes Kapitel beginnt mit einfachen, nicht trivialen Übungen und endet mit schwierigeren; `stoffmenge` endet mit
   `atomzahl` (zwei Schritte).
+- Die letzte Übung jedes Kapitels geht vom Text aus, mit neuen Stoffen: `aufstellen` endet mit `gleichung-aus-text`
+  (`textgleichungen.yaml`), `massen-berechnen` mit `text-masse` (`mol-text.yaml`: Formeln, ausgleichen, molare Massen,
+  drei Schritte).
+- Fehlwerte in den Daten auf höchstens zwei Nachkommastellen runden und gegen den richtigen Wert prüfen.
+- Ein Versuchsbild zeigt keinen Wert, aus dem eine Aufgabe per Dreisatz lösbar ist (`natron`: Anzeige nachher leer).
+- P₂O₃ nicht verwenden: Das Molekül ist P₄O₆.
 - Was in der Selbsteinschätzung steht, ist ohne seine Seite lösbar: Werte (Atommassen) und Rundung stehen in der Aufgabe.
 - Rückmeldungen (`info`, `mistakes`, `hint` von `number`) nennen Fehler und Weg, keine Ergebnisse, keine Zahlen des
   Rechenwegs und nicht die richtige Option im Wortlaut. Ein `mistakes`-Wert, der je Datensatz der Lösung gleichen

@@ -61,8 +61,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Zeichen: Al Aluminium, B Bor, Br Brom, Cl Chlor, Fe Eisen, K Kalium, Li Lithium, Mg Magnesium, N Stickstoff, O Sauerstoff, P Phosphor."
-          en: "Symbols: Al aluminium, B boron, Br bromine, Cl chlorine, Fe iron, K potassium, Li lithium, Mg magnesium, N nitrogen, O oxygen, P phosphorus."
+          de: "Zeichen: Al Aluminium, B Bor, Br Brom, Cl Chlor, Fe Eisen, K Kalium, Li Lithium, Mg Magnesium, N Stickstoff, O Sauerstoff, P Phosphor, C Kohlenstoff, H Wasserstoff, S Schwefel, Zn Zink."
+          en: "Symbols: Al aluminium, B boron, Br bromine, Cl chlorine, Fe iron, K potassium, Li lithium, Mg magnesium, N nitrogen, O oxygen, P phosphorus, C carbon, H hydrogen, S sulfur, Zn zinc."
       - type: matching
         id: formel-zum-stoff
         text:
@@ -114,6 +114,52 @@ blocks:
           text:
             de: "{{g.wort}}. Die Formel des Produkts ist {{g.produkt}}. Stelle die Reaktionsgleichung mit den kleinsten ganzen Zahlen auf, am besten auf Papier. Welche Zahl steht vor der Formel von {{g.vor}}?"
             en: "{{g.wort}}. The formula of the product is {{g.produkt}}. Write the equation with the smallest whole numbers, on paper if you like. Which number stands before the formula of {{g.vor}}?"
+        answer: { value: "g.zahl", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "g.klein"
+            message:
+              de: Das ist die kleine Zahl in einer Formel. Gesucht ist die Zahl davor. Prüfe, ob jede Atomart links und rechts gleich oft steht.
+              en: That is the small number inside a formula. We want the number in front. Check that each kind of atom appears equally often on both sides.
+          - value: "2 * g.zahl"
+            message:
+              de: Prüfe, ob du die kleinsten ganzen Zahlen genommen hast.
+              en: Check whether you used the smallest whole numbers.
+          - value: "1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?"
+              en: "Put your number in and count each kind of atom left and right. Is each element that stands alone written correctly?"
+          - value: "g.zahl + 1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?"
+              en: "Put your number in and count each kind of atom left and right. Is each element that stands alone written correctly?"
+          - value: "g.zahl - 1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?"
+              en: "Put your number in and count each kind of atom left and right. Is each element that stands alone written correctly?"
+          - value: "g.zahl + 2"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?"
+              en: "Put your number in and count each kind of atom left and right. Is each element that stands alone written correctly?"
+          - value: "g.zahl + 3"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?"
+              en: "Put your number in and count each kind of atom left and right. Is each element that stands alone written correctly?"
+        hint:
+          de: "Schreibe zuerst alle Formeln auf. Fang dann mit der Formel mit den meisten Atomen an. Was allein steht (O₂, H₂, Metalle), kommt zuletzt."
+          en: "Write all formulas first. Then start with the formula with the most atoms. Whatever stands alone (O₂, H₂, metals) comes last."
+        steps:
+          - de: "Ausgeglichen: {{g.loesung}}"
+            en: "Balanced: {{g.loesung}}"
+          - de: "Atome links = rechts: {{g.zaehlung}}"
+            en: "Atoms left = right: {{g.zaehlung}}"
+      - type: generated
+        id: gleichung-aus-text
+        given:
+          g: { pick: 1, from: { data: textgleichungen } }
+        task:
+          text:
+            de: "Zum Schluss alles selbst, mit neuen Stoffen. {{g.text}} Schreibe alle Formeln auf und stelle die Reaktionsgleichung mit den kleinsten ganzen Zahlen auf, am besten auf Papier. Welche Zahl steht vor der Formel von {{g.vor}}?"
+            en: "To finish, do it all yourself with new substances. {{g.text}} Write down all formulas and write the equation with the smallest whole numbers, on paper if you like. Which number stands before the formula of {{g.vor}}?"
         answer: { value: "g.zahl", compare: { number: { format: integer } } }
         mistakes:
           - value: "g.klein"
