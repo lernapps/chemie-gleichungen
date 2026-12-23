@@ -43,8 +43,11 @@ Atoms are too small to count. So you count them in packets, the mole.
 
 ### Three jars on the balance
 
-In the storeroom of the lab there are jars for the next experiment. The teacher weighs three portions. A
-portion is a certain quantity of a substance.
+All substances are made of tiny particles that are far too small to count. Imagine you are in the storeroom of a
+chemistry lab, watching the teacher weigh three jars of substances for the next experiment: how many
+particles might they hold?
+
+Each weighed amount is a portion, that is, a certain quantity of a substance.
 
 **What you see:** the balance set to zero with an empty jar, then one portion after another. **What you
 do:** “Back” and “Next step”.

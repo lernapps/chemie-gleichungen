@@ -43,8 +43,9 @@ The equation becomes a calculation in three steps. This is how you work out whic
 
 ### The powder gets lighter
 
-The teacher heats baking soda (sodium hydrogencarbonate), a white powder from the baking shelf, long and
-strongly. Where the mass goes you cannot see.
+In a chemistry lab you often want to know before an experiment how much of a substance will form. To learn this,
+you watch the teacher heat baking soda (sodium hydrogencarbonate), a white powder from the baking shelf, long and
+strongly.
 
 **What you see:** baking soda on the balance, before and after. **What you do:** “Back” and “Next step”.
 

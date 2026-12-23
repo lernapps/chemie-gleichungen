@@ -43,9 +43,12 @@ From an experiment to a chemical equation. You change the numbers before the for
 
 ### Where do the drops come from?
 
-Chemistry class. The teacher does the squeaky pop test with hydrogen: the gas is in a test tube, and the
-teacher holds its mouth to a flame. Hydrogen mixed with air burns with a squeak or a bang, a “pop”. In German the
-test is called the “bang gas test” for that reason.
+Chemistry often happens in a lab, a room for experiments. Imagine you are sitting in such a room, watching the
+teacher. The teacher has a test tube, a narrow glass tube, with the gas hydrogen in it. What happens when it is
+held to a flame, and how can you write that down in short?
+
+The experiment is called the squeaky pop test, because hydrogen mixed with air burns with a squeak or a bang, a
+“pop”. In German it is called the “bang gas test”.
 
 **What you see:** the experiment in steps. **What you do:** “Back” and “Next step”.
 

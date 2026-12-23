@@ -43,9 +43,11 @@ When trial and error gets stuck. You balance equations with odd numbers with a p
 
 ### Where trying gets stuck
 
-Ali from your class wants to write down how aluminium burns: Al + O₂ → Al₂O₃. Ali puts numbers in front, crosses them out
-and tries new ones. On the right, O atoms always come in threes, one Al₂O₃ each. On the left, they come in
-twos, one O₂ each. How can this fit?
+In chemistry class you write a reaction as a chemical equation: with formulas and with equally many atoms on both
+sides of the arrow. Ali from your class wants to write down how the metal aluminium burns this way, and you help.
+
+The start is Al + O₂ → Al₂O₃. Ali puts numbers in front, crosses them out and tries new ones. On the right,
+O atoms always come in threes, one Al₂O₃ each. On the left, they come in twos, one O₂ each. How can this fit?
 
 ### Try it on the model
 
