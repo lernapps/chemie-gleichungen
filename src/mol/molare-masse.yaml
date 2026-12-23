@@ -24,17 +24,20 @@ blocks:
       - type: text
         text:
           de: |
-            Jedes Element hat eine Atommasse in u. Wiegt ein Atom 12 u, dann wiegt ein Mol davon 12 g. Die Zahl bleibt, nur
+            Jedes Element hat eine Atommasse in u. Das u ist eine sehr kleine Einheit für die Masse eines Atoms. Wiegt ein Atom 12 u, dann wiegt ein Mol davon 12 g. Die Zahl bleibt, nur
             die Einheit wechselt. Das ist die molare Masse M in g/mol.
 
-            **Das siehst du:** ein Periodensystem mit den Atommassen in u. **Das bedienst du:** Tippe auf ein Element und
-            lies unten seine Masse. Eisen und Kupfer findest du, wenn du „Mit Nebengruppen“ wählst.
+            **Das siehst du:** ein Periodensystem. Es ordnet alle Elemente in Zeilen (Perioden) und Spalten (Gruppen) und
+            nennt ihre Atommassen in u. Für die Masse brauchst du nur das Element. **Das bedienst du:** Tippe auf ein
+            Element oder wähle es in der Liste und lies seine Masse. Eisen und Kupfer findest du, wenn du „Mit
+            Nebengruppen“ wählst.
           en: |
-            Every element has an atomic mass in u. If one atom weighs 12 u, one mole of them weighs 12 g. The number stays,
+            Every element has an atomic mass in u. The u is a very small unit for the mass of one atom. If one atom weighs 12 u, one mole of them weighs 12 g. The number stays,
             only the unit changes. That is the molar mass M in g/mol.
 
-            **What you see:** a periodic table with the atomic masses in u. **What you do:** tap an element and read its
-            mass below. You find iron and copper if you choose “With transition groups”.
+            **What you see:** a periodic table. It arranges all elements in rows (periods) and columns (groups) and gives
+            their atomic masses in u. For the mass you only need the element. **What you do:** tap an element or choose it
+            in the list and read its mass. You find iron and copper if you choose “With transition groups”.
       - type: vue-component
         id: periodensystem
         component: PeriodensystemAnzeige
@@ -69,6 +72,14 @@ blocks:
         explanation:
           de: Die molare Masse M sagt, wie viele Gramm ein Mol eines Stoffes wiegt. Einheit g/mol. Bei Elementen hat sie denselben Zahlenwert wie die Atommasse in u.
           en: The molar mass M says how many grams one mole of a substance weighs. Unit g/mol. For elements it has the same number as the atomic mass in u.
+      - type: text
+        text:
+          de: |
+            Erinnerst du dich an die drei Gläser bei „Stoffmenge und Mol“? 12,0 g Kohlenstoff, 55,8 g Eisen und 24,3 g
+            Magnesium sind jeweils genau 1 mol. Deshalb steckten in jedem gleich viele Atome.
+          en: |
+            Remember the three jars on “Amount of substance and the mole”? 12.0 g of carbon, 55.8 g of iron and 24.3 g of
+            magnesium are each 1 mol. That is why each held the same number of atoms.
       - type: example
         title: { de: "Beispiel: Wasser", en: "Example: water" }
         blocks:

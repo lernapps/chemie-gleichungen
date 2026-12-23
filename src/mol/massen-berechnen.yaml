@@ -18,21 +18,21 @@ blocks:
             **Das siehst du:** Natron auf der Waage, vorher und nachher. **Das bedienst du:** „Zurück“ und „Nächster
             Schritt“.
 
-            **Diesen Versuch macht die Lehrkraft**, mit Schutzbrille.
+            **Diesen Versuch macht die Lehrkraft**, mit Schutzbrille. Was am Ende übrig bleibt, reizt die Augen stark.
           en: |
             The teacher heats baking soda (sodium hydrogencarbonate), a white powder from the baking shelf, long and
             strongly. Where the mass goes you cannot see.
 
             **What you see:** baking soda on the balance, before and after. **What you do:** “Back” and “Next step”.
 
-            **The teacher does this experiment**, wearing safety goggles.
+            **The teacher does this experiment**, wearing safety goggles. What is left at the end irritates the eyes badly.
       - type: vue-component
         id: natron
         component: VersuchAnzeige
         props:
           gefaess: becherglas
           geraete: [waage]
-          sicherheit: [schutzbrille]
+          sicherheit: [schutzbrille, ghs07]
           texte:
             bild:
               {
@@ -43,7 +43,9 @@ blocks:
             schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
             zurueck: { de: Zurück, en: Back }
             weiter: { de: Nächster Schritt, en: Next step }
-            sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } }
+            sicherheit:
+              schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
+              ghs07: { de: reizt die Augen, en: irritates the eyes }
             waage: { de: "Die Waage zeigt {m} g", en: "The balance shows {m} g" }
             dezimal: { de: ",", en: "." }
           schritte:
@@ -64,20 +66,22 @@ blocks:
         text:
           de: |
             Beim Erhitzen zerfällt Natron. Es entstehen Soda (Natriumcarbonat, Na₂CO₃), Wasser und Kohlenstoffdioxid. Wasser
-            und Gas entweichen, deshalb zeigt die Waage weniger. Die Masse ist nicht verschwunden. Wie viel Soda **muss** übrig
-            bleiben? Das kannst du gleich berechnen.
+            und Gas entweichen, deshalb zeigt die Waage weniger. Die Masse ist nicht verschwunden. Aber kannst du **vorher**
+            ausrechnen, wie viel Soda übrig bleibt, für jede Menge Natron? Das lernst du hier.
           en: |
             When heated, baking soda breaks down. It forms soda (sodium carbonate, Na₂CO₃), water and carbon dioxide. Water
-            and gas escape, so the balance shows less. The mass has not disappeared. How much soda **must** be left? You will
-            work it out in a moment.
+            and gas escape, so the balance shows less. The mass has not disappeared. But can you work out **in advance** how
+            much soda will be left, for any amount of baking soda? You will learn that here.
       - type: text
         text:
           de: |
-            Ein zweiter Versuch: Die Lehrkraft erhitzt Eisenpulver mit Schwefelpulver (nur unter dem Abzug). Es glüht auf,
+            Ein zweiter Versuch: Die Lehrkraft erhitzt Eisenpulver mit Schwefelpulver (nur unter dem Abzug und mit
+            Schutzbrille). Es glüht auf,
             und ein dunkelgrauer Feststoff entsteht, das Eisensulfid. Hat man zu wenig Eisen, bleibt Schwefel übrig. **Wie
             viel Eisen braucht man für allen Schwefel?**
           en: |
-            A second experiment: the teacher heats iron powder with sulfur powder (only in a fume hood). It glows and a
+            A second experiment: the teacher heats iron powder with sulfur powder (only in a fume hood and wearing safety
+            goggles). It glows and a
             dark grey solid forms, iron sulfide. With too little iron some sulfur is left over. **How much iron do you
             need for all the sulfur?**
   - type: section
@@ -88,17 +92,17 @@ blocks:
         text:
           de: |
             Die Zahlen vor den Formeln zählen Teilchen. Sie zählen genauso gut Päckchen: 2 Mg + O₂ → 2 MgO heißt auch 2 mol
-            Magnesium und 1 mol Sauerstoff ergeben 2 mol Magnesiumoxid. Magnesiumoxid besteht aus Ionen. Ein „Teilchen“ MgO
-            steht hier für ein Mg und ein O.
+            Magnesium und 1 mol Sauerstoff ergeben 2 mol Magnesiumoxid. Magnesiumoxid besteht nicht aus Molekülen. Ein
+            „Teilchen“ MgO steht hier für ein Mg und ein O.
 
-            **Das siehst du:** die Atom-Bilanz von vorhin, jetzt mit zwei Ansichten. **Das bedienst du:** „−“ und „+“, und
+            **Das siehst du:** das Teilchen-Modell mit Tabelle aus „Reaktionsgleichungen“, jetzt mit zwei Ansichten. **Das bedienst du:** „−“ und „+“, und
             du wechselst zwischen „Teilchen“ und „Päckchen“. Gleiche zuerst aus, dann schau auf die Massen.
           en: |
             The numbers before the formulas count particles. They count packets just as well: 2 Mg + O₂ → 2 MgO also means
-            2 mol of magnesium and 1 mol of oxygen give 2 mol of magnesium oxide. Magnesium oxide is made of ions. A
-            “particle” MgO stands for one Mg and one O.
+            2 mol of magnesium and 1 mol of oxygen give 2 mol of magnesium oxide. Magnesium oxide is not made of molecules.
+            A “particle” MgO stands for one Mg and one O.
 
-            **What you see:** the atom balance from before, now with two views. **What you do:** “−” and “+”, and you switch
+            **What you see:** the particle model with its table from “Chemical equations”, now with two views. **What you do:** “−” and “+”, and you switch
             between “Particles” and “Packets”. Balance first, then look at the masses.
       - type: vue-component
         id: paeckchen
@@ -269,7 +273,7 @@ blocks:
         id: masse-berechnen
         given:
           g: { pick: 1, from: { data: mol-reaktionen } }
-        where: ["g.a != g.b"]
+        where: ["g.a != g.b", "g.massenVerh != g.ohneVerh"]
         task:
           text:
             de: "Alle drei Schritte. {{g.gleichung}}: {{g.m1}} g {{g.geg}} reagieren. M({{g.geg}}) = {{g.molarGeg}} g/mol, M({{g.ges}}) = {{g.molarGes}} g/mol. Welche Masse {{g.ges}} in g gehört dazu? Schreibe alle drei Schritte auf und prüfe die Einheiten."
@@ -282,16 +286,12 @@ blocks:
         mistakes:
           - value: "g.massenVerh"
             message:
-              de: Du hast die Zahlen vor den Formeln auf die Gramm angewendet. Sie gelten nur für Mol. Gehe zuerst zur Stoffmenge.
-              en: You applied the numbers before the formulas to grams. They apply to moles only. Go to the amount first.
+              de: Prüfe zwei Dinge. Die Zahlen vor den Formeln gelten für Mol, nicht für Gramm. Und in Schritt 3 zählt die molare Masse des gesuchten Stoffs.
+              en: Check two things. The numbers before the formulas apply to moles, not to grams. And step 3 needs the molar mass of the wanted substance.
           - value: "g.ohneVerh"
             message:
               de: Du hast die Zahlen vor den Formeln vergessen. Wie viel mol des Gesuchten gehören dazu?
               en: You forgot the numbers before the formulas. How many mol of the wanted substance go with it?
-          - value: "g.falschM"
-            message:
-              de: Du hast die falsche molare Masse benutzt. Am Ende zählt der gesuchte Stoff.
-              en: You used the wrong molar mass. At the end the wanted substance counts.
         hint:
           de: "Schritte: n1 = m : M, dann mit den Zahlen vor den Formeln zu n2, dann m2 = n2 · M."
           en: "Steps: n1 = m ÷ M, then use the numbers before the formulas for n2, then m2 = n2 × M."
@@ -305,30 +305,30 @@ blocks:
       - type: number
         id: natron-soda
         text:
-          de: "Zurück zum Natron: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂. M(NaHCO₃) = 84,0 g/mol, M(Na₂CO₃) = 106,0 g/mol. Wie viel g Soda bleiben aus 8,4 g Natron?"
-          en: "Back to the baking soda: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂. M(NaHCO₃) = 84.0 g/mol, M(Na₂CO₃) = 106.0 g/mol. How many g of soda remain from 8.4 g?"
-        answer: 5.3
+          de: "Zurück zum Natron: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂. M(NaHCO₃) = 84,0 g/mol, M(Na₂CO₃) = 106,0 g/mol. Jetzt liegen 21,0 g Natron in der Schale. Wie viel g Soda bleiben? Runde auf eine Nachkommastelle."
+          en: "Back to the baking soda: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂. M(NaHCO₃) = 84.0 g/mol, M(Na₂CO₃) = 106.0 g/mol. Now there are 21.0 g of baking soda in the dish. How many g of soda remain? Round to one decimal place."
+        answer: 13.25
         unit: { de: g, en: g }
-        tolerance: 0.05
+        tolerance: 0.06
         mistakes:
-          - answer: 10.6
+          - answer: 26.5
             message:
               de: Du hast die 2 vor NaHCO₃ vergessen. Aus 2 mol Natron entsteht nur 1 mol Soda.
               en: You forgot the 2 before NaHCO₃. 2 mol of baking soda give only 1 mol of soda.
-          - answer: 4.2
+          - answer: 10.5
             message:
               de: Du hast die Gramm halbiert. Das Verhältnis 2 zu 1 gilt für Mol, nicht für Gramm.
               en: You halved the grams. The ratio 2 to 1 is for moles, not grams.
-          - answer: 8.4
+          - answer: 21
             message:
               de: Beim Erhitzen entweichen Wasser und Gas. Das Produkt allein wiegt weniger.
               en: On heating water and gas escape. The product alone weighs less.
         hint:
-          de: "n(Natron) = 8,4 g : 84,0 g/mol. Dann halbieren wegen 2 : 1, dann mal 106,0."
-          en: "n(baking soda) = 8.4 g ÷ 84.0 g/mol. Halve it because of 2 : 1, then times 106.0."
+          de: "n(Natron) = 21,0 g : 84,0 g/mol. Dann halbieren wegen 2 : 1, dann mal 106,0."
+          en: "n(baking soda) = 21.0 g ÷ 84.0 g/mol. Halve it because of 2 : 1, then times 106.0."
         explanation:
-          de: "n = 0,1 mol Natron, 0,05 mol Soda, m = 0,05 mol · 106,0 g/mol = 5,3 g. Genau so viel zeigte die Waage."
-          en: "n = 0.1 mol of baking soda, 0.05 mol of soda, m = 0.05 mol × 106.0 g/mol = 5.3 g. That is what the balance showed."
+          de: "n = 0,25 mol Natron, 0,125 mol Soda, m = 0,125 mol · 106,0 g/mol = 13,25 g ≈ 13,3 g. Derselbe Weg liefert für 8,4 g Natron die 5,3 g, die die Waage im Versuch zeigte."
+          en: "n = 0.25 mol of baking soda, 0.125 mol of soda, m = 0.125 mol × 106.0 g/mol = 13.25 g ≈ 13.3 g. The same way gives the 5.3 g that the balance showed for 8.4 g of baking soda."
       - type: text
         text:
           de: |

@@ -1,5 +1,5 @@
 # Three steps from mass to mass: m1 g of geg -> n1 mol -> n2 = n1*b/a mol of ges -> m2 = n2*M2 g (M from atomic masses rounded to one decimal).
-# massenVerh: ratio of the numbers applied to the mass; ohneVerh: numbers forgotten; falschM: M of the other substance.
+# massenVerh: ratio of the numbers applied to the mass; ohneVerh: numbers forgotten.
 - {
     "gleichung": "2 H₂ + O₂ → 2 H₂O",
     "geg": "H₂",
@@ -18,7 +18,6 @@
     "nSumme": 3,
     "massenVerh": 2,
     "ohneVerh": 64,
-    "falschM": 2,
   }
 - {
     "gleichung": "2 H₂ + O₂ → 2 H₂O",
@@ -38,7 +37,6 @@
     "nSumme": 4,
     "massenVerh": 3,
     "ohneVerh": 96,
-    "falschM": 3,
   }
 - {
     "gleichung": "2 H₂ + O₂ → 2 H₂O",
@@ -58,7 +56,6 @@
     "nSumme": 6,
     "massenVerh": 5,
     "ohneVerh": 160,
-    "falschM": 5,
   }
 - {
     "gleichung": "2 H₂ + O₂ → 2 H₂O",
@@ -78,7 +75,6 @@
     "nSumme": 2.5,
     "massenVerh": 32,
     "ohneVerh": 9,
-    "falschM": 32,
   }
 - {
     "gleichung": "2 H₂ + O₂ → 2 H₂O",
@@ -98,7 +94,6 @@
     "nSumme": 3.5,
     "massenVerh": 96,
     "ohneVerh": 27,
-    "falschM": 96,
   }
 - {
     "gleichung": "2 H₂ + O₂ → 2 H₂O",
@@ -118,7 +113,6 @@
     "nSumme": 5,
     "massenVerh": 192,
     "ohneVerh": 54,
-    "falschM": 192,
   }
 - {
     "gleichung": "2 Mg + O₂ → 2 MgO",
@@ -138,7 +132,6 @@
     "nSumme": 4,
     "massenVerh": 36.5,
     "ohneVerh": 96,
-    "falschM": 36.5,
   }
 - {
     "gleichung": "2 Mg + O₂ → 2 MgO",
@@ -158,7 +151,6 @@
     "nSumme": 5,
     "massenVerh": 48.6,
     "ohneVerh": 128,
-    "falschM": 48.6,
   }
 - {
     "gleichung": "2 Mg + O₂ → 2 MgO",
@@ -178,7 +170,6 @@
     "nSumme": 4.5,
     "massenVerh": 160,
     "ohneVerh": 100.8,
-    "falschM": 160,
   }
 - {
     "gleichung": "N₂ + 3 H₂ → 2 NH₃",
@@ -198,7 +189,6 @@
     "nSumme": 3.5,
     "massenVerh": 42,
     "ohneVerh": 1,
-    "falschM": 42,
   }
 - {
     "gleichung": "N₂ + 3 H₂ → 2 NH₃",
@@ -218,7 +208,6 @@
     "nSumme": 5,
     "massenVerh": 168,
     "ohneVerh": 4,
-    "falschM": 168,
   }
 - {
     "gleichung": "N₂ + 3 H₂ → 2 NH₃",
@@ -238,7 +227,6 @@
     "nSumme": 3.5,
     "massenVerh": 84,
     "ohneVerh": 25.5,
-    "falschM": 84,
   }
 - {
     "gleichung": "N₂ + 3 H₂ → 2 NH₃",
@@ -258,7 +246,6 @@
     "nSumme": 5,
     "massenVerh": 168,
     "ohneVerh": 51,
-    "falschM": 168,
   }
 - {
     "gleichung": "N₂ + 3 H₂ → 2 NH₃",
@@ -278,7 +265,6 @@
     "nSumme": 8,
     "massenVerh": 8,
     "ohneVerh": 102,
-    "falschM": 8,
   }
 - {
     "gleichung": "N₂ + 3 H₂ → 2 NH₃",
@@ -298,7 +284,6 @@
     "nSumme": 3.5,
     "massenVerh": 2,
     "ohneVerh": 25.5,
-    "falschM": 2,
   }
 - {
     "gleichung": "4 Al + 3 O₂ → 2 Al₂O₃",
@@ -318,7 +303,6 @@
     "nSumme": 5,
     "massenVerh": 40.5,
     "ohneVerh": 64,
-    "falschM": 40.5,
   }
 - {
     "gleichung": "4 Al + 3 O₂ → 2 Al₂O₃",
@@ -338,7 +322,6 @@
     "nSumme": 7,
     "massenVerh": 81,
     "ohneVerh": 128,
-    "falschM": 81,
   }
 - {
     "gleichung": "4 Al + 3 O₂ → 2 Al₂O₃",
@@ -358,7 +341,6 @@
     "nSumme": 5,
     "massenVerh": 40.5,
     "ohneVerh": 306,
-    "falschM": 40.5,
   }
 - {
     "gleichung": "4 Al + 3 O₂ → 2 Al₂O₃",
@@ -378,7 +360,6 @@
     "nSumme": 3.5,
     "massenVerh": 32,
     "ohneVerh": 153,
-    "falschM": 32,
   }
 - {
     "gleichung": "4 Al + 3 O₂ → 2 Al₂O₃",
@@ -398,7 +379,6 @@
     "nSumme": 8,
     "massenVerh": 128,
     "ohneVerh": 612,
-    "falschM": 128,
   }
 - {
     "gleichung": "2 Na + Cl₂ → 2 NaCl",
@@ -418,7 +398,6 @@
     "nSumme": 1.5,
     "massenVerh": 5.8,
     "ohneVerh": 35.5,
-    "falschM": 5.8,
   }
 - {
     "gleichung": "2 Na + Cl₂ → 2 NaCl",
@@ -438,7 +417,6 @@
     "nSumme": 3.5,
     "massenVerh": 213,
     "ohneVerh": 87.8,
-    "falschM": 213,
   }
 - {
     "gleichung": "Fe + S → FeS",
@@ -458,7 +436,6 @@
     "nSumme": 1.5,
     "massenVerh": 16.1,
     "ohneVerh": 27.9,
-    "falschM": 16.1,
   }
 - {
     "gleichung": "Fe + S → FeS",
@@ -478,7 +455,6 @@
     "nSumme": 1.2,
     "massenVerh": 11.2,
     "ohneVerh": 17.6,
-    "falschM": 11.2,
   }
 - {
     "gleichung": "CH₄ + 2 O₂ → CO₂ + 2 H₂O",
@@ -498,7 +474,6 @@
     "nSumme": 2.5,
     "massenVerh": 16,
     "ohneVerh": 16,
-    "falschM": 16,
   }
 - {
     "gleichung": "CH₄ + 2 O₂ → CO₂ + 2 H₂O",
@@ -518,7 +493,6 @@
     "nSumme": 3.5,
     "massenVerh": 48,
     "ohneVerh": 27,
-    "falschM": 48,
   }
 - {
     "gleichung": "CH₄ + 2 O₂ → CO₂ + 2 H₂O",
@@ -538,5 +512,4 @@
     "nSumme": 5,
     "massenVerh": 96,
     "ohneVerh": 54,
-    "falschM": 96,
   }

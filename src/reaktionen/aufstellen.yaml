@@ -15,12 +15,14 @@ blocks:
             Die Lehrkraft hält ein Stück graues Magnesiumband mit der Zange in eine Flamme. Es brennt mit grellem weißem
             Licht. Zurück bleibt ein weißes, sprödes Pulver: Magnesiumoxid.
 
-            **Nur die Lehrkraft macht diesen Versuch.** Schau nie direkt in die Flamme.
+            **Nur die Lehrkraft macht diesen Versuch**, mit Schutzbrille. Das grelle Licht blendet. Deshalb schirmt die
+            Lehrkraft die Flamme ab, zum Beispiel mit einem Schutzfilter. Schau trotzdem nie direkt hinein.
           en: |
             The teacher holds a piece of grey magnesium ribbon with tongs in a flame. It burns with a glaring white
             light. A white, brittle powder is left: magnesium oxide.
 
-            **Only the teacher does this experiment.** Never look straight into the flame.
+            **Only the teacher does this experiment**, wearing safety goggles. The glaring light dazzles. So the teacher
+            shields the flame, for example with a protective filter. Still, never look straight into it.
   - type: section
     id: modell
     title: { de: Vom Wort zur Formel, en: From word to formula }
@@ -57,6 +59,10 @@ blocks:
     id: uebung
     title: { de: Vom Versuch zur Gleichung, en: From experiment to equation }
     blocks:
+      - type: text
+        text:
+          de: "Zeichen: Al Aluminium, B Bor, Br Brom, Cl Chlor, Fe Eisen, K Kalium, Li Lithium, Mg Magnesium, N Stickstoff, O Sauerstoff, P Phosphor."
+          en: "Symbols: Al aluminium, B boron, Br bromine, Cl chlorine, Fe iron, K potassium, Li lithium, Mg magnesium, N nitrogen, O oxygen, P phosphorus."
       - type: matching
         id: formel-zum-stoff
         text:

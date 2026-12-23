@@ -14,7 +14,8 @@ blocks:
         text:
           de: |
             Chemiestunde. Die Lehrkraft macht mit Wasserstoff die Knallgasprobe: Das Gas steckt in einem Reagenzglas,
-            dessen Öffnung sie an eine Flamme hält.
+            dessen Öffnung sie an eine Flamme hält. Die Probe heißt so, weil Wasserstoff mit Luft ein Gemisch bildet, das
+            knallt: das Knallgas. Ein „Plopp“ ist ein kleiner Knall.
 
             **Das siehst du:** den Versuch in Schritten. **Das bedienst du:** „Zurück“ und „Nächster Schritt“.
 
@@ -22,7 +23,8 @@ blocks:
             explodieren.
           en: |
             Chemistry class. The teacher does the squeaky pop test with hydrogen: the gas is in a test tube, and the
-            teacher holds its mouth to a flame.
+            teacher holds its mouth to a flame. Hydrogen mixed with air burns with a squeak or a bang, a “pop”. In German the
+            test is called the “bang gas test” for that reason.
 
             **What you see:** the experiment in steps. **What you do:** “Back” and “Next step”.
 
@@ -74,6 +76,16 @@ blocks:
           en: |
             Picture: hydrogen in a test tube, mouth downwards. At the flame there is a bang. Afterwards small drops hang
             on the inside of the glass.
+      - type: figure
+        image: images/tropfen.svg
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: MIT
+        alt:
+          de: "Nahaufnahme eines Reagenzglases mit der Öffnung nach unten. Innen an der Glaswand hängen mehrere kleine Tropfen."
+          en: "Close-up of a test tube with its mouth downwards. Several small drops hang on the inside of the glass."
+        caption:
+          de: "**Stoff:** Schritt 3 aus der Nähe. Innen am Glas hängen die Tropfen."
+          en: "**Substance:** step 3 close up. The drops hang on the inside of the glass."
       - type: text
         text:
           de: |
@@ -111,7 +123,7 @@ blocks:
         given:
           g: { pick: 1, from: { data: formeln } }
           n: { int: [2, 6] }
-        where: ["n + g.index != n * g.index"]
+        where: ["n + g.index != n * g.index", "n != g.index"]
         task:
           text:
             de: "Du hast {{n}} Teilchen {{g.formel}}. Wie viele {{g.element}}-Atome sind das zusammen?"
@@ -233,6 +245,14 @@ blocks:
           en: A chemical equation describes a reaction with formulas. The reactants are on the left of the arrow, the products on the right.
       - type: formula
         formula: '\ce{2Mg + O2 -> 2MgO}'
+      - type: text
+        text:
+          de: |
+            Magnesiumoxid besteht nicht aus Molekülen. Ein „Teilchen“ MgO steht hier für ein Mg und ein O: So zählst du
+            die Atome.
+          en: |
+            Magnesium oxide is not made of molecules. A “particle” MgO stands for one Mg and one O: that is how you count
+            the atoms.
       - type: example
         title: { de: "Beispiel: Magnesium verbrennt", en: "Example: magnesium burns" }
         blocks:
@@ -258,8 +278,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Zeichen: Al Aluminium, Cl Chlor, Fe Eisen, K Kalium, Li Lithium, N Stickstoff, Na Natrium, O Sauerstoff, P Phosphor."
-          en: "Symbols: Al aluminium, Cl chlorine, Fe iron, K potassium, Li lithium, N nitrogen, Na sodium, O oxygen, P phosphorus."
+          de: "Zeichen: Al Aluminium, Cl Chlor, Fe Eisen, Li Lithium, N Stickstoff, Na Natrium, O Sauerstoff, P Phosphor."
+          en: "Symbols: Al aluminium, Cl chlorine, Fe iron, Li lithium, N nitrogen, Na sodium, O oxygen, P phosphorus."
       - type: generated
         id: koeffizient-finden
         given:
@@ -335,8 +355,8 @@ blocks:
       - type: single-choice
         id: index-geaendert
         text:
-          de: "Natrium reagiert mit Chlor zu Kochsalz (Natriumchlorid), NaCl. Kim schreibt Na + Cl₂ → NaCl₂ und sagt: „Jetzt stimmen alle Atome.“ Was stimmt?"
-          en: "Sodium reacts with chlorine to form table salt (sodium chloride), NaCl. Kim writes Na + Cl₂ → NaCl₂ and says: “Now all the atoms match.” What is right?"
+          de: "Natrium reagiert mit Chlor zu Kochsalz (Natriumchlorid), NaCl. Kim aus deiner Klasse schreibt Na + Cl₂ → NaCl₂ und sagt: „Jetzt stimmen alle Atome.“ Was stimmt?"
+          en: "Sodium reacts with chlorine to form table salt (sodium chloride), NaCl. Kim from your class writes Na + Cl₂ → NaCl₂ and says: “Now all the atoms match.” What is right?"
         options:
           - text:
               {

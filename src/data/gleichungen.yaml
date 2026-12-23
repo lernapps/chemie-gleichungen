@@ -1,18 +1,18 @@
 # Balancing tasks of reaktionen/reaktionsgleichungen: two substances on the left, one on the right, one sought number.
-# klein: the small number of the asked formula (1 if none), the typical mix-up; never equal to zahl.
+# klein: the small number of the asked formula (0 if none or equal to zahl), the typical mix-up; 0 also where it equals zahl.
 - {
-    "gleichung": "Na + O₂ → Na₂O",
-    "vor": "Na",
+    "gleichung": "Li + O₂ → Li₂O",
+    "vor": "Li",
     "zahl": 4,
-    "klein": 1,
-    "loesung": "4 Na + O₂ → 2 Na₂O",
-    "zaehlung": "Na: 4 = 4, O: 2 = 2",
+    "klein": 0,
+    "loesung": "4 Li + O₂ → 2 Li₂O",
+    "zaehlung": "Li: 4 = 4, O: 2 = 2",
   }
 - {
     "gleichung": "Li + N₂ → Li₃N",
     "vor": "Li",
     "zahl": 6,
-    "klein": 1,
+    "klein": 0,
     "loesung": "6 Li + N₂ → 2 Li₃N",
     "zaehlung": "Li: 6 = 6, N: 2 = 2",
   }
@@ -28,7 +28,7 @@
     "gleichung": "Fe + O₂ → Fe₂O₃",
     "vor": "Fe",
     "zahl": 4,
-    "klein": 1,
+    "klein": 0,
     "loesung": "4 Fe + 3 O₂ → 2 Fe₂O₃",
     "zaehlung": "Fe: 4 = 4, O: 6 = 6",
   }
@@ -52,7 +52,7 @@
     "gleichung": "Al + Cl₂ → AlCl₃",
     "vor": "Al",
     "zahl": 2,
-    "klein": 1,
+    "klein": 0,
     "loesung": "2 Al + 3 Cl₂ → 2 AlCl₃",
     "zaehlung": "Al: 2 = 2, Cl: 6 = 6",
   }
@@ -60,7 +60,7 @@
     "gleichung": "Fe + O₂ → Fe₃O₄",
     "vor": "Fe",
     "zahl": 3,
-    "klein": 1,
+    "klein": 0,
     "loesung": "3 Fe + 2 O₂ → Fe₃O₄",
     "zaehlung": "Fe: 3 = 3, O: 4 = 4",
   }

@@ -27,7 +27,7 @@
     "gleichung": "C₂H₂ + O₂ → CO₂ + H₂O",
     "vor": "C₂H₂",
     "zahl": 2,
-    "klein": 1,
+    "klein": 0,
     "loesung": "2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O",
     "zaehlung": "C: 4 = 4, H: 4 = 4, O: 10 = 10",
   }
@@ -75,7 +75,7 @@
     "gleichung": "Al + HCl → AlCl₃ + H₂",
     "vor": "HCl",
     "zahl": 6,
-    "klein": 1,
+    "klein": 0,
     "loesung": "2 Al + 6 HCl → 2 AlCl₃ + 3 H₂",
     "zaehlung": "Al: 2 = 2, H: 6 = 6, Cl: 6 = 6",
   }
@@ -83,7 +83,7 @@
     "gleichung": "Al + HCl → AlCl₃ + H₂",
     "vor": "Al",
     "zahl": 2,
-    "klein": 1,
+    "klein": 0,
     "loesung": "2 Al + 6 HCl → 2 AlCl₃ + 3 H₂",
     "zaehlung": "Al: 2 = 2, H: 6 = 6, Cl: 6 = 6",
   }
@@ -107,7 +107,7 @@
     "gleichung": "Fe₂O₃ + CO → Fe + CO₂",
     "vor": "CO",
     "zahl": 3,
-    "klein": 1,
+    "klein": 0,
     "loesung": "Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂",
     "zaehlung": "Fe: 2 = 2, C: 3 = 3, O: 6 = 6",
   }

@@ -7,7 +7,7 @@ competencies: [stoffmenge-und-molare-masse]
 blocks:
   - type: section
     id: beobachtung
-    title: { de: Drei Gläser auf der Waage, en: Three glasses on the balance }
+    title: { de: Drei Gläser auf der Waage, en: Three jars on the balance }
     blocks:
       - type: text
         text:
@@ -18,10 +18,10 @@ blocks:
             **Das siehst du:** die Waage mit leerem Glas auf null gestellt, dann eine Portion nach der anderen. **Das
             bedienst du:** „Zurück“ und „Nächster Schritt“.
           en: |
-            In the storeroom of the lab there are glasses for the next experiment. The teacher weighs three portions. A
+            In the storeroom of the lab there are jars for the next experiment. The teacher weighs three portions. A
             portion is a certain quantity of a substance.
 
-            **What you see:** the balance set to zero with an empty glass, then one portion after another. **What you
+            **What you see:** the balance set to zero with an empty jar, then one portion after another. **What you
             do:** “Back” and “Next step”.
       - type: vue-component
         id: wiegen
@@ -55,14 +55,14 @@ blocks:
               stand: { waage: 24.3 }
         nojs:
           de: "Bild: Ein Glas auf der Waage. Nacheinander liegen darin 12,0 g Kohlenstoff, 55,8 g Eisen und 24,3 g Magnesium."
-          en: "Picture: a glass on a balance. It holds 12.0 g of carbon, 55.8 g of iron and 24.3 g of magnesium, one after another."
+          en: "Picture: a jar on a balance. It holds 12.0 g of carbon, 55.8 g of iron and 24.3 g of magnesium, one after another."
       - type: text
         text:
           de: |
             Drei ganz verschiedene Massen. Trotzdem stecken in jedem Glas gleich viele Atome. Wie kann man das wissen, wenn
             man Atome nicht zählen kann?
           en: |
-            Three very different masses. Still, each glass holds the same number of atoms. How can anyone know that if
+            Three very different masses. Still, each jar holds the same number of atoms. How can anyone know that if
             atoms cannot be counted?
   - type: section
     id: modell
@@ -92,8 +92,14 @@ blocks:
         explanation:
           de: Ein Mol sind genau 6,02214076 · 10²³ Teilchen. Die Zahl heißt Avogadro-Konstante. Du rechnest mit 6,02 · 10²³.
           en: One mole is exactly 6.02214076 × 10²³ particles. The number is called the Avogadro constant. You use 6.02 × 10²³.
+      - type: text
+        text:
+          de: "N ist die Zahl der Teilchen. Du bekommst sie aus der Stoffmenge n:"
+          en: "N is the number of particles. You get it from the amount of substance n:"
       - type: formula
-        formula: 'N = n \cdot 6{,}02 \cdot 10^{23}\,\frac{1}{\text{mol}}'
+        formula:
+          de: 'N = n \cdot 6{,}02 \cdot 10^{23}\,\frac{1}{\text{mol}}'
+          en: 'N = n \cdot 6.02 \cdot 10^{23}\,\frac{1}{\text{mol}}'
       - type: example
         title: { de: "Beispiel: 2 mol Wasser", en: "Example: 2 mol of water" }
         blocks:
@@ -209,9 +215,9 @@ blocks:
         id: gleiche-stoffmenge
         text:
           de: "In einem Glas liegen 2 mol Eisen, in einem anderen 2 mol Schwefel. Was stimmt?"
-          en: "One glass holds 2 mol of iron, another 2 mol of sulfur. What is right?"
+          en: "One jar holds 2 mol of iron, another 2 mol of sulfur. What is right?"
         options:
-          - text: { de: "Beide Gläser wiegen gleich viel.", en: "Both glasses weigh the same." }
+          - text: { de: "Beide Gläser wiegen gleich viel.", en: "Both jars weigh the same." }
             correct: false
             info:
               de: Gleich viele Teilchen heißt nicht gleiche Masse. Ein Eisen-Atom ist schwerer als ein Schwefel-Atom.
@@ -224,7 +230,7 @@ blocks:
           - text:
               {
                 de: "Das Eisen-Glas enthält mehr Teilchen, weil Eisen schwerer ist.",
-                en: "The iron glass holds more particles because iron is heavier.",
+                en: "The iron jar holds more particles because iron is heavier.",
               }
             correct: false
             info:

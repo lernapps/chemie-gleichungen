@@ -28,31 +28,38 @@ Regeln für den Inhalt in `.agents/skills/app-content/SKILL.md`.
   Nachkommastelle gerundet. Bei 360 px angesehen (hell, dunkel). Noch von keinem Lerner geprüft.
 - C-04 hat eine optionale Päckchen-Ansicht (Props `molar`, Texte `ansicht` … `komma`), auf `massen-berechnen`. Andere
   Repos holen die drei Dateien neu (Commit dieses Kapitels).
+- `selfAssessment` in beiden Kapiteln (je 6 Aufgaben).
 - C-02 (Waage) auf `stoffmenge` und `massen-berechnen`, C-03 (vorgaben 7766c0c) auf `molare-masse`.
 - Abweichung vom Plan: Die Waage auf `massen-berechnen` zeigt das Erhitzen von Natron (harmlos, ohne Zusatzteile
   darstellbar); Eisen und Schwefel steht als Text ohne Mengen und als Rechenbeispiel.
 
-## Belege (2026-12-23)
-- Selbst geöffnet: LehrplanPLUS Bayern, Gymnasium, Chemie 8 (NTG): einfache Reaktionsgleichung, Stoffmenge, molare Masse,
-  Stoffumsätze (deckt beide Kapitel, nur ein Land); CIAAW (abgekürzte Atommassen); NIST (Avogadro-Konstante);
-  Wikipedia Natriumhydrogencarbonat (Zerfall ab etwa 100 °C) und Eisen(II)-sulfid (Herstellung aus den Elementen);
-  SDB Wasserstoff (Carbo V4.2: H220, H280, explosionsfähig mit Luft); RiSU 2023 (Blendgefahr Magnesium, Knallgas nur in
-  kleinen Mengen).
-- Die GESTIS-Quelle zu Wasserstoff aus Kapitel 1 ist entfernt (Nachtrag 2), ersetzt durch SDB und RiSU.
-- Ungeprüft: Lehrpläne anderer Länder; Sicherheit zu Eisen+Schwefel (Abzug) und Natron (Schutzbrille): nur als
-  Vorsichtsangabe, nicht belegt; Farben und Aussehen aus `daten/stoffe.yaml` (Wikipedia, nicht erneut geprüft);
-  Wikipedia „Mol“ und „Molare Masse“ (HTTP 429); Beschlagen des Glases (Kapitel 1).
+## Schlussprüfungen (2026-12-23, Stand 08b4be8) und Folgen
+- Fach: alle mittleren Funde behoben (falschM-Meldung zusammengelegt; K/Na/Ag-Oxide ersetzt; Soda mit H319 und SDB);
+  niedrige: `klein`, Ionenverbindungen, Magnesium, Schutzbrille, KMK 2024, „jars“ behoben.
+- Kind: Tropfen (eigene Zeichnung `src/images/tropfen.svg`), Recap, Natron-Aufgabe (21,0 g), Zeichen N/u/Perioden,
+  EN-Formel, Gläser, Namen, Knallgasprobe, Zeichenliste, Periodensystem (C-03 neu kopiert) behoben.
+- Nicht behoben: „2 g/mol“ ohne Nachkommastelle (Zahl aus den Daten, Vorlage formatiert sie nicht); allgemeine
+  Rückfall-Meldung (Vorlage). Änderungen nach den Prüfungen hat kein neuer Lerner oder Fachprüfer gesehen.
 
-## Offen (laut Issue)
-- Lerner-Check aller Seiten, Fachprüfung, PR `work` → `main`. Kein Katalogeintrag (regeln.md §6).
-- `selfAssessment` je Kapitel fehlt (Commit-Phase des Prozessplans).
-- Hinweise des Checks (kein Fehler): je nur 3 Aufgaben auf `ausgleichen` und `aufstellen`, Musterseite textreich,
+## Belege (2026-12-23)
+- Selbst geöffnet: LehrplanPLUS Bayern, Gymnasium, Chemie 8 (NTG); KMK-Bildungsstandards Chemie MSA, Fassung
+  13.06.2024 (S 3.2, „Chemische Reaktion“); CIAAW; NIST; Wikipedia Natriumhydrogencarbonat und Eisen(II)-sulfid; SDB
+  Wasserstoff (Carbo V4.2); SDB Natriumcarbonat (ITW Reagents 18.04: H319); RiSU 2023 (Magnesium: Blendung durch
+  Abschirmung oder Filter verhindern; Knallgas nur kleine Mengen).
+- Ungeprüft: Lehrpläne anderer Länder; Abzug und Schutzbrille bei Eisen+Schwefel (Vorsichtsangabe, nicht belegt);
+  Gefahren von Eisenpulver, Schwefel, Magnesiumband (kein SDB); Farben und Aussehen aus `daten/stoffe.yaml`;
+  Wikipedia „Mol“ und „Molare Masse“; Beschlagen des Glases; die ersetzten Oxid-Beispiele (Schulbuchwissen).
+
+## Offen
+- PR `work` → `main`: Merge und Katalogeintrag machen Mensch und Orchestrator. Nicht veröffentlicht.
+- Hinweise des Checks (kein Fehler): je 3 Aufgaben auf `ausgleichen` und `aufstellen`, drei Seiten textreich,
   Übungsarten wiederholen sich.
+- Build-Warnung: `PeriodensystemAnzeige` deklariert `hauptgruppe` nicht im Prop-Typ, der Build schneidet das Feld ab.
 
 ## Fehlt in den Komponenten
-- C-02 hat keine Schale und keine Tropfen: Magnesium auf `aufstellen` steht als Text (nicht nachgebaut); auf der
-  Musterseite nennt nur der Satz die Tropfen. Kein gelber Feststoff (Schwefel), deshalb auf `molare-masse` nur Text.
-- C-03: Bis 44rem steht unter der Tafel die ganze Werteliste (lang); Test-Import auf `vite-plus/test` geändert.
+- C-02 hat keine Schale und keine Tropfen: Magnesium auf `aufstellen` steht als Text; die Tropfen zeichnet die Seite
+  selbst. Kein gelber Feststoff (Schwefel), deshalb auf `molare-masse` nur Text.
+- C-03: Bis 44rem steht unter der Tafel die ganze Werteliste (lang). Kopie jetzt Stand vorgaben 01b119b.
 
 ## Funde an der Vorlage (für den PR)
 - `generated`-Aufgaben haben bei unbekannter falscher Antwort nur „Lies dazu noch einmal …“ (kein `hint`-Rückfall).

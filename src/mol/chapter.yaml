@@ -4,3 +4,14 @@ summary:
   de: Du zählst Teilchen in Päckchen, liest molare Massen ab und berechnest, welche Massen reagieren.
   en: You count particles in packets, find molar masses and work out which masses react.
 pages: [das-brauchst-du, stoffmenge, molare-masse, massen-berechnen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /mol/stoffmenge/#mol-aus-teilchen
+        - /mol/stoffmenge/#atome-im-mol
+    - exercises:
+        - /mol/molare-masse/#molare-masse-bestimmen
+        - /mol/molare-masse/#mol-aus-masse
+    - exercises:
+        - /mol/massen-berechnen/#masse-berechnen
+        - /mol/massen-berechnen/#masse-berechnen

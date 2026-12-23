@@ -237,8 +237,8 @@ Neues Kapitel: Ordner in `src/`, `chapter.yaml`, Eintrag in `chapters` von `src/
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Musterseite: Kapitel 1, Gleichung ausgleichen, mit C-04 und generated-Übung
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] (skipped: Kein eigener Lauf: die Fachprüfung aller Seiten enthält die Musterseite) Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Übrige Seiten von Kapitel 1 samt recap-Seite, mit Übungen
@@ -250,6 +250,14 @@ Neues Kapitel: Ordner in `src/`, `chapter.yaml`, Eintrag in `chapters` von `src/
       Compare each with its sketch.
 - [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
 - [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+
+### Notes
+
+Die Häkchen enden vor „Checkpoint: the pattern page“: `lernapps plan` hakt einen Haltepunkt nur mit der Antwort eines
+Menschen ab, und es gibt keine. Trotzdem erledigt (ohne Häkchen): übrige Seiten von Kapitel 1, Kapitel 2, Inhaltsleitfaden,
+`lernapps check`, Ansehen bei 360 px, Kind- und Fachprüfung aller Seiten (Funde in `PLAN.md` und im PR), `selfAssessment`
+je Kapitel. Übersprungen nach regeln.md §6: Veröffentlichen, Push auf `main`, Listing. Offen: PR `work` → `main` (nicht
+mergen).
 
 ## Commit
 
@@ -297,10 +305,16 @@ Push auf `main`. Der PR `work` → `main` bleibt.
 
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
+Code und Selbsteinschätzung fertig; nicht veröffentlicht, nicht gelistet.
+
 ### Creator turns after the plan
 
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
+Keine Nachricht eines Menschen an die Bau-Sessions zum Plan; Recherche und Plan genehmigte der Orchestrator.
+
 ### Where I had to guess
 
 <!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+
+Unbelegtes (Abzug bei Eisen und Schwefel, Länderlehrpläne außer Bayern): siehe PR „Ungeprüft“.

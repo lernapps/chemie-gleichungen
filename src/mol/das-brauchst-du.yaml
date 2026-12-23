@@ -12,6 +12,8 @@ blocks:
 
         - Ich kann mit einem Versuch zeigen und erklären, dass bei einer Reaktion die Gesamtmasse gleich bleibt.
         - Ich kann die Formel einer Verbindung lesen und die Atome zählen.
+        - Ich kann eine einfache Reaktionsgleichung aufstellen und ausgleichen. Das lernst du im Kapitel davor:
+          [Reaktionsgleichungen](/reaktionen/reaktionsgleichungen/).
 
         Zur Erinnerung: Bei einer Reaktion verschwindet kein Atom, und keines kommt dazu. Deshalb wiegen die Produkte
         zusammen so viel wie die Ausgangsstoffe zusammen. Entweicht ein Gas, wiegt nur das, was noch auf der Waage
@@ -22,6 +24,8 @@ blocks:
 
         - I can show and explain with an experiment that the total mass stays the same in a reaction.
         - I can read the formula of a compound and count the atoms.
+        - I can write and balance a simple chemical equation. You learn this in the chapter before:
+          [Chemical equations](/reaktionen/reaktionsgleichungen/).
 
         As a reminder: in a reaction no atom disappears and none is added. So the products together weigh as much as the
         reactants together. If a gas escapes, only what is still on the balance weighs less. In a formula the small
@@ -48,21 +52,21 @@ blocks:
           en: The atoms only rearrange. Their masses together are conserved.
   - type: self-test
     question:
-      de: Wie viele O-Atome hat ein Teilchen der Formel Al₂O₃?
-      en: How many O atoms does a particle with the formula Al₂O₃ have?
+      de: Wasserstoff reagiert mit Sauerstoff zu Wasser. Welche Reaktionsgleichung ist ausgeglichen?
+      en: Hydrogen reacts with oxygen to form water. Which chemical equation is balanced?
     options:
-      - text: { de: "3", en: "3" }
+      - text: { de: "H₂ + O₂ → H₂O", en: "H₂ + O₂ → H₂O" }
+        correct: false
+        info:
+          de: Zähle die O-Atome links und rechts.
+          en: Count the O atoms on the left and on the right.
+      - text: { de: "2 H₂ + O₂ → 2 H₂O", en: "2 H₂ + O₂ → 2 H₂O" }
         correct: true
         info:
-          de: Die kleine Zahl 3 steht hinter dem O.
-          en: The small number 3 stands after the O.
-      - text: { de: "2", en: "2" }
+          de: Links und rechts stehen je 4 H-Atome und 2 O-Atome.
+          en: Both sides have 4 H atoms and 2 O atoms.
+      - text: { de: "H₂ + O → H₂O", en: "H₂ + O → H₂O" }
         correct: false
         info:
-          de: Diese kleine Zahl gehört zum Atom davor, also zu Al.
-          en: That small number belongs to the atom before it, Al.
-      - text: { de: "5", en: "5" }
-        correct: false
-        info:
-          de: Gefragt sind nur die O-Atome, nicht alle Atome.
-          en: Only the O atoms are asked, not all atoms.
+          de: Sauerstoff besteht aus Molekülen aus zwei Atomen. Prüfe die Formel.
+          en: Oxygen is made of molecules of two atoms. Check the formula.

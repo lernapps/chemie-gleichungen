@@ -12,11 +12,11 @@ blocks:
       - type: text
         text:
           de: |
-            Ali will die Verbrennung von Aluminium aufschreiben: Al + O₂ → Al₂O₃. Ali setzt Zahlen davor, streicht sie
+            Ali aus deiner Klasse will die Verbrennung von Aluminium aufschreiben: Al + O₂ → Al₂O₃. Ali setzt Zahlen davor, streicht sie
             durch und setzt neue. Rechts kommen immer 3 O-Atome pro Al₂O₃ dazu, links immer 2 pro O₂. Wie passt das
             zusammen?
           en: |
-            Ali wants to write down how aluminium burns: Al + O₂ → Al₂O₃. Ali puts numbers in front, crosses them out
+            Ali from your class wants to write down how aluminium burns: Al + O₂ → Al₂O₃. Ali puts numbers in front, crosses them out
             and tries new ones. On the right, O atoms always come in threes, one Al₂O₃ each. On the left, they come in
             twos, one O₂ each. How can this fit?
   - type: section
@@ -28,9 +28,11 @@ blocks:
           de: |
             **Das siehst du:** die Formeln, die Teilchen und die Zähltabelle. **Das bedienst du:** „−“ und „+“ (1 bis 6).
             Achte auf die O-Atome: Wann sind es links und rechts gleich viele?
+            Aluminiumoxid besteht nicht aus Molekülen. Ein „Teilchen“ Al₂O₃ steht hier für 2 Al und 3 O.
           en: |
             **What you see:** the formulas, the particles and the counting table. **What you do:** “−” and “+” (1 to 6).
             Watch the O atoms: when are there equally many on the left and on the right?
+            Aluminium oxide is not made of molecules. A “particle” Al₂O₃ stands for 2 Al and 3 O.
       - type: vue-component
         id: aluminium
         component: AtomBilanzAnzeige
@@ -171,8 +173,8 @@ blocks:
       - type: single-choice
         id: zettel-kuerzen
         text:
-          de: "Auf Noras Zettel steht: 4 Na + 2 Cl₂ → 4 NaCl. Was sagst du Nora?"
-          en: "Nora's slip says: 4 Na + 2 Cl₂ → 4 NaCl. What do you tell Nora?"
+          de: "Auf dem Zettel von Nora aus deiner Klasse steht: 4 Na + 2 Cl₂ → 4 NaCl. Was sagst du Nora?"
+          en: "The slip of Nora from your class says: 4 Na + 2 Cl₂ → 4 NaCl. What do you tell Nora?"
         options:
           - text:
               {

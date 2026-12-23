@@ -10,7 +10,8 @@ Seitenliste, Lernziele, Quellenstand: `.vibe/plans/01-chemie-gleichungen.md`, St
 
 ## Curriculum
 
-Lernlandkarte Chemie, Strang `chemie/chemische-reaktion`; Orientierung: KMK-Bildungsstandards Chemie (MSA, 2004), F 3.4.
+Lernlandkarte Chemie, Strang `chemie/chemische-reaktion`; Orientierung: KMK-Bildungsstandards Chemie (MSA, Fassung 2024),
+S 3.2 und Inhaltsbereich „Chemische Reaktion“.
 Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
 
 ## Competencies
@@ -21,7 +22,7 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
   Masse ineinander umzurechnen.“ Seiten `mol/{stoffmenge,molare-masse}`.
 - `stoechiometrische-berechnung`: „Ich kann mit einer Reaktionsgleichung berechnen, wie viel Masse eines Stoffes mit einer
   bestimmten Masse eines anderen reagiert.“ Seite `mol/massen-berechnen`.
-- Päckchen-Sicht der Atom-Bilanz (noch nicht gebaut): auf `mol/massen-berechnen`.
+- Päckchen-Sicht der Atom-Bilanz: auf `mol/massen-berechnen`.
 - Nur wiederholt (`recap`, Seite `das-brauchst-du` je Kapitel): `wortgleichung`, `formeln-von-verbindungen`, `massenerhaltung`.
 
 ## Content structure
@@ -72,20 +73,22 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
 ## Sources
 
 Stand und Ungeprüftes im Prozessplan unter „Recherche“. Fakten aus geöffneten Quellen, eigene Sätze. Stoffwerte aus
-`daten/stoffe.yaml` vor Nutzung an der Quelle prüfen, Gefahren aus GESTIS. Versuche für zu Hause nur harmlos;
+`daten/stoffe.yaml` vor Nutzung an der Quelle prüfen, Gefahren aus Sicherheitsdatenblättern, ECHA oder RiSU
+(`gestis-api.dguv.de` und fremde Zugangsdaten sind tabu, regeln.md Nachtrag 2). Versuche für zu Hause nur harmlos;
 gefährliche (Knallgas, Magnesium) ohne Mengen und ohne Anleitung.
 
 ## Before the PR
 
 Zwei Schlussprüfungen, je ein neuer Agent: einer als Kind der Zielstufe (de und en), einer für Chemie, Sicherheit und
-Bildrechte. Stoffwerte, GESTIS und Lehrpläne belegen oder im PR „ungeprüft“ nennen. Kein Veröffentlichen, kein Push auf
+Bildrechte. Stoffwerte, Gefahren und Lehrpläne belegen oder im PR „ungeprüft“ nennen. Kein Veröffentlichen, kein Push auf
 `main`, kein Listing (regeln.md §6).
 
 ## Adding a chapter or round
 
 Ordner `src/<kapitel>/` mit `chapter.yaml`, Seiten eintragen, Kapitel in `chapters` von `src/app.yaml`; dort
 `strand: chemie/chemische-reaktion`, jede Seite nennt `competencies` oder `recap`. `npx vp check --fix && npx vp build`,
-`npx --no -- lernapps check`, 360 px ansehen, committen.
+`npx --no -- lernapps check`, 360 px ansehen, committen. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill
+`lernapps-explainer-self-assessment` sagt.
 
 ## Rules learned from mistakes
 
