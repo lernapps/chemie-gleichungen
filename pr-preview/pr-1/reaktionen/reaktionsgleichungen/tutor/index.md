@@ -111,7 +111,7 @@ Magnesium ist ein Metall. Sein Zeichen ist Mg, ohne kleine Zahl.
 
 ### Selbst ausgleichen
 
-Zeichen: Cl Chlor, Cu Kupfer, Fe Eisen, H Wasserstoff, Li Lithium, Mg Magnesium, N Stickstoff, Na Natrium, O Sauerstoff.
+Zeichen: Al Aluminium, C Kohlenstoff, Cl Chlor, Cu Kupfer, F Fluor, Fe Eisen, H Wasserstoff, I Iod, Li Lithium, Mg Magnesium, N Stickstoff, Na Natrium, O Sauerstoff.
 
 - Aufgabe `koeffizient-finden` (unten)
 

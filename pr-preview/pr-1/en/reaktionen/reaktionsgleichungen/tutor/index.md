@@ -110,7 +110,7 @@ Magnesium is a metal. Its symbol is Mg, without a small number.
 
 ### Balance it yourself
 
-Symbols: Cl chlorine, Cu copper, Fe iron, H hydrogen, Li lithium, Mg magnesium, N nitrogen, Na sodium, O oxygen.
+Symbols: Al aluminium, C carbon, Cl chlorine, Cu copper, F fluorine, Fe iron, H hydrogen, I iodine, Li lithium, Mg magnesium, N nitrogen, Na sodium, O oxygen.
 
 - Exercise `koeffizient-finden` (below)
 

@@ -74,7 +74,7 @@ Ethan ist ein Gas mit der Formel C₂H₆.
 
 ### Von leicht bis schwer
 
-Zeichen: Al Aluminium, C Kohlenstoff, Cl Chlor, Cr Chrom, Fe Eisen, H Wasserstoff, N Stickstoff, O Sauerstoff, P Phosphor, Si Silicium. Zuerst prüfst du einen Zettel, dann gleichst du immer schwerere Gleichungen aus.
+Zeichen: Al Aluminium, C Kohlenstoff, Cl Chlor, Cr Chrom, Fe Eisen, H Wasserstoff, N Stickstoff, Na Natrium, Nb Niob, O Sauerstoff, P Phosphor, Si Silicium. Zuerst prüfst du einen Zettel, dann gleichst du immer schwerere Gleichungen aus.
 
 - Aufgabe `zettel-kuerzen` (unten)
 

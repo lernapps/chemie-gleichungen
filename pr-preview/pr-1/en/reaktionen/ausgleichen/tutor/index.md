@@ -74,7 +74,7 @@ Ethane is a gas with the formula C₂H₆.
 
 ### From easy to hard
 
-Symbols: Al aluminium, C carbon, Cl chlorine, Cr chromium, Fe iron, H hydrogen, N nitrogen, O oxygen, P phosphorus, Si silicon. First you check a slip, then you balance harder and harder equations.
+Symbols: Al aluminium, C carbon, Cl chlorine, Cr chromium, Fe iron, H hydrogen, N nitrogen, Na sodium, Nb niobium, O oxygen, P phosphorus, Si silicon. First you check a slip, then you balance harder and harder equations.
 
 - Exercise `zettel-kuerzen` (below)
 
