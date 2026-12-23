@@ -1,6 +1,9 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: Das brauchst du hier, en: What you need here }
 recap: [chemie/wortgleichung, chemie/formeln-von-verbindungen]
+recapTitles:
+  chemie/wortgleichung: { de: Wortgleichung, en: Word equation }
+  chemie/formeln-von-verbindungen: { de: Formeln von Verbindungen, en: Formulas of compounds }
 blocks:
   - type: text
     text:
@@ -24,15 +27,20 @@ blocks:
         belongs to: CO₂ means 1 C atom and 2 O atoms. No number means 1 atom.
   - type: self-test
     question:
-      de: Magnesium reagiert mit Sauerstoff zu Magnesiumoxid. Welche Wortgleichung passt?
-      en: Magnesium reacts with oxygen to form magnesium oxide. Which word equation fits?
+      de: Zink reagiert mit Schwefel zu Zinksulfid. Welche Wortgleichung passt?
+      en: Zinc reacts with sulfur to form zinc sulfide. Which word equation fits?
     options:
-      - text: { de: Magnesiumoxid → Magnesium + Sauerstoff, en: magnesium oxide → magnesium + oxygen }
+      - text: { de: Zinksulfid → Zink + Schwefel, en: zinc sulfide → zinc + sulfur }
         correct: false
         info:
-          de: Links stehen die Stoffe vor der Reaktion. Magnesiumoxid entsteht erst.
-          en: The left side shows the substances before the reaction. Magnesium oxide is only formed.
-      - text: { de: Magnesium + Sauerstoff → Magnesiumoxid, en: magnesium + oxygen → magnesium oxide }
+          de: Links stehen die Stoffe vor der Reaktion. Zinksulfid entsteht erst.
+          en: The left side shows the substances before the reaction. Zinc sulfide is only formed.
+      - text: { de: Zink + Zinksulfid → Schwefel, en: zinc + zinc sulfide → sulfur }
+        correct: false
+        info:
+          de: Frage dich, welcher Stoff neu ist. Er gehört auf die rechte Seite.
+          en: Ask yourself which substance is new. It belongs on the right side.
+      - text: { de: Zink + Schwefel → Zinksulfid, en: zinc + sulfur → zinc sulfide }
         correct: true
         info:
           de: Links stehen die Stoffe, die reagieren, rechts der neue Stoff.
@@ -42,13 +50,18 @@ blocks:
       de: Welche Atome enthält ein Teilchen mit der Formel H₂SO₄?
       en: Which atoms does a particle with the formula H₂SO₄ contain?
     options:
-      - text: { de: "2 H, 4 S und 1 O", en: "2 H, 4 S and 1 O" }
-        correct: false
-        info:
-          de: Die kleine Zahl gehört zu dem Atom davor, nicht zu dem danach.
-          en: The small number belongs to the atom before it, not to the one after it.
       - text: { de: "2 H, 1 S und 4 O", en: "2 H, 1 S and 4 O" }
         correct: true
         info:
           de: S hat keine kleine Zahl, also ist es 1 Atom.
           en: S has no small number, so it is 1 atom.
+      - text: { de: "2 H, 4 S und 1 O", en: "2 H, 4 S and 1 O" }
+        correct: false
+        info:
+          de: Die kleine Zahl gehört zu dem Atom davor, nicht zu dem danach.
+          en: The small number belongs to the atom before it, not to the one after it.
+      - text: { de: "1 H, 1 S und 1 O", en: "1 H, 1 S and 1 O" }
+        correct: false
+        info:
+          de: Die kleinen Zahlen zählen mit. Sie sagen, wie viele Atome dieser Art da sind.
+          en: The small numbers count. They say how many atoms of this kind there are.

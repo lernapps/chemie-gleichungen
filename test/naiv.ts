@@ -27,3 +27,10 @@ export function naivAtome(task: Task): number[] {
   const index = Number((task.values["g"] as Felder)["index"]);
   return [n, index, n + index];
 }
+
+/** gleichung-aufstellen: the largest and the first small number of the product, and 1. */
+export function naivAufstellen(task: Task): number[] {
+  const g = task.values["g"] as Felder;
+  const alle = indizes(String(g["produkt"]));
+  return [Math.max(1, ...alle), alle[0] ?? 1, 1];
+}

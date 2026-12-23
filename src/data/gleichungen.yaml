@@ -1,186 +1,66 @@
-# Balancing tasks of reaktionen/reaktionsgleichungen: one sought number each (smallest whole numbers).
+# Balancing tasks of reaktionen/reaktionsgleichungen: two substances on the left, one on the right, one sought number.
 # klein: the small number of the asked formula (1 if none), the typical mix-up; never equal to zahl.
 - {
-    gleichung: "Al + O₂ → Al₂O₃",
-    vor: "Al",
-    zahl: 4,
-    klein: 1,
-    loesung: "4 Al + 3 O₂ → 2 Al₂O₃",
-    zaehlung: "Al: 4 = 4, O: 6 = 6",
+    "gleichung": "Na + O₂ → Na₂O",
+    "vor": "Na",
+    "zahl": 4,
+    "klein": 1,
+    "loesung": "4 Na + O₂ → 2 Na₂O",
+    "zaehlung": "Na: 4 = 4, O: 2 = 2",
   }
 - {
-    gleichung: "Al + O₂ → Al₂O₃",
-    vor: "O₂",
-    zahl: 3,
-    klein: 2,
-    loesung: "4 Al + 3 O₂ → 2 Al₂O₃",
-    zaehlung: "Al: 4 = 4, O: 6 = 6",
+    "gleichung": "Li + N₂ → Li₃N",
+    "vor": "Li",
+    "zahl": 6,
+    "klein": 1,
+    "loesung": "6 Li + N₂ → 2 Li₃N",
+    "zaehlung": "Li: 6 = 6, N: 2 = 2",
   }
 - {
-    gleichung: "Fe + Cl₂ → FeCl₃",
-    vor: "Fe",
-    zahl: 2,
-    klein: 1,
-    loesung: "2 Fe + 3 Cl₂ → 2 FeCl₃",
-    zaehlung: "Fe: 2 = 2, Cl: 6 = 6",
+    "gleichung": "Li + N₂ → Li₃N",
+    "vor": "Li₃N",
+    "zahl": 2,
+    "klein": 3,
+    "loesung": "6 Li + N₂ → 2 Li₃N",
+    "zaehlung": "Li: 6 = 6, N: 2 = 2",
   }
 - {
-    gleichung: "Al + Cl₂ → AlCl₃",
-    vor: "Al",
-    zahl: 2,
-    klein: 1,
-    loesung: "2 Al + 3 Cl₂ → 2 AlCl₃",
-    zaehlung: "Al: 2 = 2, Cl: 6 = 6",
+    "gleichung": "Fe + O₂ → Fe₂O₃",
+    "vor": "Fe",
+    "zahl": 4,
+    "klein": 1,
+    "loesung": "4 Fe + 3 O₂ → 2 Fe₂O₃",
+    "zaehlung": "Fe: 4 = 4, O: 6 = 6",
   }
 - {
-    gleichung: "Al + Cl₂ → AlCl₃",
-    vor: "Cl₂",
-    zahl: 3,
-    klein: 2,
-    loesung: "2 Al + 3 Cl₂ → 2 AlCl₃",
-    zaehlung: "Al: 2 = 2, Cl: 6 = 6",
+    "gleichung": "Fe + O₂ → Fe₂O₃",
+    "vor": "O₂",
+    "zahl": 3,
+    "klein": 2,
+    "loesung": "4 Fe + 3 O₂ → 2 Fe₂O₃",
+    "zaehlung": "Fe: 4 = 4, O: 6 = 6",
   }
 - {
-    gleichung: "Al + Cl₂ → AlCl₃",
-    vor: "AlCl₃",
-    zahl: 2,
-    klein: 3,
-    loesung: "2 Al + 3 Cl₂ → 2 AlCl₃",
-    zaehlung: "Al: 2 = 2, Cl: 6 = 6",
+    "gleichung": "P + O₂ → P₂O₅",
+    "vor": "O₂",
+    "zahl": 5,
+    "klein": 2,
+    "loesung": "4 P + 5 O₂ → 2 P₂O₅",
+    "zaehlung": "P: 4 = 4, O: 10 = 10",
   }
 - {
-    gleichung: "Fe + O₂ → Fe₂O₃",
-    vor: "O₂",
-    zahl: 3,
-    klein: 2,
-    loesung: "4 Fe + 3 O₂ → 2 Fe₂O₃",
-    zaehlung: "Fe: 4 = 4, O: 6 = 6",
+    "gleichung": "Al + Cl₂ → AlCl₃",
+    "vor": "Al",
+    "zahl": 2,
+    "klein": 1,
+    "loesung": "2 Al + 3 Cl₂ → 2 AlCl₃",
+    "zaehlung": "Al: 2 = 2, Cl: 6 = 6",
   }
 - {
-    gleichung: "C₃H₈ + O₂ → CO₂ + H₂O",
-    vor: "O₂",
-    zahl: 5,
-    klein: 2,
-    loesung: "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O",
-    zaehlung: "C: 3 = 3, H: 8 = 8, O: 10 = 10",
-  }
-- {
-    gleichung: "C₃H₈ + O₂ → CO₂ + H₂O",
-    vor: "CO₂",
-    zahl: 3,
-    klein: 2,
-    loesung: "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O",
-    zaehlung: "C: 3 = 3, H: 8 = 8, O: 10 = 10",
-  }
-- {
-    gleichung: "C₃H₈ + O₂ → CO₂ + H₂O",
-    vor: "H₂O",
-    zahl: 4,
-    klein: 2,
-    loesung: "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O",
-    zaehlung: "C: 3 = 3, H: 8 = 8, O: 10 = 10",
-  }
-- {
-    gleichung: "C₂H₆ + O₂ → CO₂ + H₂O",
-    vor: "C₂H₆",
-    zahl: 2,
-    klein: 6,
-    loesung: "2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O",
-    zaehlung: "C: 4 = 4, H: 12 = 12, O: 14 = 14",
-  }
-- {
-    gleichung: "C₂H₆ + O₂ → CO₂ + H₂O",
-    vor: "O₂",
-    zahl: 7,
-    klein: 2,
-    loesung: "2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O",
-    zaehlung: "C: 4 = 4, H: 12 = 12, O: 14 = 14",
-  }
-- {
-    gleichung: "C₂H₆ + O₂ → CO₂ + H₂O",
-    vor: "CO₂",
-    zahl: 4,
-    klein: 2,
-    loesung: "2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O",
-    zaehlung: "C: 4 = 4, H: 12 = 12, O: 14 = 14",
-  }
-- {
-    gleichung: "C₂H₆ + O₂ → CO₂ + H₂O",
-    vor: "H₂O",
-    zahl: 6,
-    klein: 2,
-    loesung: "2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O",
-    zaehlung: "C: 4 = 4, H: 12 = 12, O: 14 = 14",
-  }
-- {
-    gleichung: "C₂H₄ + O₂ → CO₂ + H₂O",
-    vor: "O₂",
-    zahl: 3,
-    klein: 2,
-    loesung: "C₂H₄ + 3 O₂ → 2 CO₂ + 2 H₂O",
-    zaehlung: "C: 2 = 2, H: 4 = 4, O: 6 = 6",
-  }
-- {
-    gleichung: "P₄ + O₂ → P₄O₁₀",
-    vor: "O₂",
-    zahl: 5,
-    klein: 2,
-    loesung: "P₄ + 5 O₂ → P₄O₁₀",
-    zaehlung: "P: 4 = 4, O: 10 = 10",
-  }
-- {
-    gleichung: "P + O₂ → P₂O₅",
-    vor: "P",
-    zahl: 4,
-    klein: 1,
-    loesung: "4 P + 5 O₂ → 2 P₂O₅",
-    zaehlung: "P: 4 = 4, O: 10 = 10",
-  }
-- {
-    gleichung: "P + O₂ → P₂O₅",
-    vor: "O₂",
-    zahl: 5,
-    klein: 2,
-    loesung: "4 P + 5 O₂ → 2 P₂O₅",
-    zaehlung: "P: 4 = 4, O: 10 = 10",
-  }
-- {
-    gleichung: "Na + O₂ → Na₂O",
-    vor: "Na",
-    zahl: 4,
-    klein: 1,
-    loesung: "4 Na + O₂ → 2 Na₂O",
-    zaehlung: "Na: 4 = 4, O: 2 = 2",
-  }
-- {
-    gleichung: "NH₃ + O₂ → N₂ + H₂O",
-    vor: "NH₃",
-    zahl: 4,
-    klein: 3,
-    loesung: "4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O",
-    zaehlung: "N: 4 = 4, H: 12 = 12, O: 6 = 6",
-  }
-- {
-    gleichung: "NH₃ + O₂ → N₂ + H₂O",
-    vor: "H₂O",
-    zahl: 6,
-    klein: 2,
-    loesung: "4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O",
-    zaehlung: "N: 4 = 4, H: 12 = 12, O: 6 = 6",
-  }
-- {
-    gleichung: "Al + HCl → AlCl₃ + H₂",
-    vor: "Al",
-    zahl: 2,
-    klein: 1,
-    loesung: "2 Al + 6 HCl → 2 AlCl₃ + 3 H₂",
-    zaehlung: "Al: 2 = 2, H: 6 = 6, Cl: 6 = 6",
-  }
-- {
-    gleichung: "Al + HCl → AlCl₃ + H₂",
-    vor: "HCl",
-    zahl: 6,
-    klein: 1,
-    loesung: "2 Al + 6 HCl → 2 AlCl₃ + 3 H₂",
-    zaehlung: "Al: 2 = 2, H: 6 = 6, Cl: 6 = 6",
+    "gleichung": "Fe + O₂ → Fe₃O₄",
+    "vor": "Fe",
+    "zahl": 3,
+    "klein": 1,
+    "loesung": "3 Fe + 2 O₂ → Fe₃O₄",
+    "zaehlung": "Fe: 3 = 3, O: 4 = 4",
   }

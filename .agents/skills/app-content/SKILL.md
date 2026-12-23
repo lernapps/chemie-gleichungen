@@ -56,13 +56,14 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
 - Zahlenfelder lesen Komma, „+6“, „−2“ (U+2212) und Einheit dahinter. Rechnen mit `masse` aus `elemente.yaml`, Rundung
   nennen.
 - Keine eigene Übungskomponente: Komponenten zeigen, geübt wird mit Blöcken. Ausgleichen und Rechnen: `generated` mit
-  einer gesuchten Zahl, Daten in `src/data/` (`gleichungen.yaml`, `formeln.yaml`), an anderen Gleichungen als in Anzeige
+  einer gesuchten Zahl, Daten in `src/data/` (`gleichungen*.yaml`, `wortgleichungen.yaml`, `formeln.yaml`), an anderen Gleichungen als in Anzeige
   und Beispiel. Ihr `naiv(task)` in `test/naiv.ts`, Test `test/naiv.test.ts`; neue Generatoren dort eintragen.
 - Alte IDs behalten, wo die Aufgabe bleibt (`koeffizient-ammoniak`); triviale alte Aufgaben entfallen.
 
 ## Figures
 
 - `AtomBilanzAnzeige` (C-04, `src/components/`): Teilchen und Zählleiste; Aufruf und Texte: `src/reaktionen/reaktionsgleichungen.yaml`. Farben aus `elementfarben.yaml`; nie nur Farbe.
+- `VersuchAnzeige` (C-02, Kopie, Herkunft im Dateikopf): Versuch in Schritten; der Satz nennt nur, was man sieht.
 - Sonst selbst gezeichnete SVG oder frei lizenziert mit Nachweis; lesbar bei 360 px und im Dunkeln; `alt` und `caption`.
 
 ## Sources
@@ -84,5 +85,9 @@ Ordner `src/<kapitel>/` mit `chapter.yaml`, Seiten eintragen, Kapitel in `chapte
 `npx --no -- lernapps check`, 360 px ansehen, committen.
 
 ## Rules learned from mistakes
+
+- Aufgaben gehen nicht über das Vorgemachte hinaus (vier Stoffe und halbe Zahlen erst auf `ausgleichen`, mit Beispiel).
+- Die Lösung steht nie neben dem Modell oder der Aufgabe, die sie verlangt.
+- `vp check --fix` bricht Datensätze in `src/data/` auf mehrere Zeilen um: nur mit einem YAML-Parser umschreiben.
 
 - Haltepunkte nicht mit dem Issue-Wortlaut abhaken: Recherche und Plan genehmigt der Orchestrator.

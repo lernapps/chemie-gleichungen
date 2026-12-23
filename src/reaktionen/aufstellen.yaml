@@ -1,0 +1,154 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Gleichungen aufstellen, en: Writing equations }
+description:
+  de: Vom Versuch über die Wortgleichung zur Reaktionsgleichung, in drei Schritten.
+  en: From an experiment through a word equation to a chemical equation, in three steps.
+competencies: [reaktionsgleichung-aufstellen]
+blocks:
+  - type: section
+    id: beobachtung
+    title: { de: Ein heller Blitz, en: A bright flash }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Lehrkraft hält ein Stück graues Magnesiumband mit der Zange in eine Flamme. Es brennt mit grellem weißem
+            Licht. Zurück bleibt ein weißes, sprödes Pulver: Magnesiumoxid.
+
+            **Nur die Lehrkraft macht diesen Versuch.** Schau nie direkt in die Flamme.
+          en: |
+            The teacher holds a piece of grey magnesium ribbon with tongs in a flame. It burns with a glaring white
+            light. A white, brittle powder is left: magnesium oxide.
+
+            **Only the teacher does this experiment.** Never look straight into the flame.
+  - type: section
+    id: modell
+    title: { de: Vom Wort zur Formel, en: From word to formula }
+    blocks:
+      - type: table
+        caption: { de: Die drei Schritte, en: The three steps }
+        header:
+          - { de: Schritt, en: Step }
+          - { de: Magnesium verbrennt, en: Magnesium burns }
+        rows:
+          - - { de: 1 Wortgleichung, en: 1 Word equation }
+            - { de: "Magnesium + Sauerstoff → Magnesiumoxid", en: "magnesium + oxygen → magnesium oxide" }
+          - - { de: 2 Formeln, en: 2 Formulas }
+            - { de: "Mg + O₂ → MgO", en: "Mg + O₂ → MgO" }
+          - - { de: 3 Zahlen davor, en: 3 Numbers in front }
+            - { de: "2 Mg + O₂ → 2 MgO", en: "2 Mg + O₂ → 2 MgO" }
+  - type: section
+    id: regel
+    title: { de: Formeln richtig aufschreiben, en: Writing formulas correctly }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Sieben Elemente kommen als Moleküle aus zwei Atomen vor: H₂, N₂, O₂, F₂, Cl₂, Br₂ und I₂. So schreibst du
+            sie, wenn sie allein stehen. Metalle wie Magnesium und auch Schwefel und Phosphor schreibst du hier ohne
+            kleine Zahl: Mg, S, P. Die Formel einer Verbindung übernimmst du und änderst sie nicht. Erst danach setzt du
+            Zahlen davor.
+          en: |
+            Seven elements occur as molecules of two atoms: H₂, N₂, O₂, F₂, Cl₂, Br₂ and I₂. Write them like this
+            when they stand alone. Write metals such as magnesium, and also sulfur and phosphorus, without a small
+            number here: Mg, S, P. Take the formula of a compound as it is and do not change it. Only then put numbers
+            in front.
+  - type: section
+    id: uebung
+    title: { de: Vom Versuch zur Gleichung, en: From experiment to equation }
+    blocks:
+      - type: matching
+        id: formel-zum-stoff
+        text:
+          de: Die Stoffe stehen allein als Ausgangsstoff. Wie schreibst du sie in die Gleichung?
+          en: The substances stand alone as reactants. How do you write them in the equation?
+        pairs:
+          - { left: { de: Sauerstoff, en: oxygen }, right: { de: "O₂", en: "O₂" } }
+          - { left: { de: Stickstoff, en: nitrogen }, right: { de: "N₂", en: "N₂" } }
+          - { left: { de: Magnesium, en: magnesium }, right: { de: "Mg", en: "Mg" } }
+          - { left: { de: Schwefel, en: sulfur }, right: { de: "S", en: "S" } }
+        distractors: [{ de: "O", en: "O" }, { de: "Mg₂", en: "Mg₂" }, { de: "N", en: "N" }]
+        explanation:
+          de: Sauerstoff und Stickstoff bestehen aus Molekülen aus zwei Atomen. Magnesium und Schwefel stehen ohne kleine Zahl.
+          en: Oxygen and nitrogen are made of molecules of two atoms. Magnesium and sulfur are written without a small number.
+      - type: single-choice
+        id: gleichung-waehlen
+        text:
+          de: "Kalium reagiert mit Chlor zu Kaliumchlorid, KCl. Welche Reaktionsgleichung stimmt?"
+          en: "Potassium reacts with chlorine to form potassium chloride, KCl. Which equation is correct?"
+        options:
+          - text: { de: "K + Cl → KCl", en: "K + Cl → KCl" }
+            correct: false
+            info:
+              de: Chlor steht allein als Molekül aus zwei Atomen.
+              en: Chlorine on its own is a molecule of two atoms.
+          - text: { de: "K + Cl₂ → KCl₂", en: "K + Cl₂ → KCl₂" }
+            correct: false
+            info:
+              de: Die Formel der Verbindung ist vorgegeben. Ändere sie nicht.
+              en: The formula of the compound is given. Do not change it.
+          - text: { de: "2 K + Cl₂ → 2 KCl", en: "2 K + Cl₂ → 2 KCl" }
+            correct: true
+            info:
+              de: Die Formeln stimmen, und jede Atomart steht links so oft wie rechts.
+              en: The formulas are right, and each kind of atom appears as often on the left as on the right.
+          - text: { de: "K₂ + Cl₂ → 2 KCl", en: "K₂ + Cl₂ → 2 KCl" }
+            correct: false
+            info:
+              de: Kalium ist ein Metall. Es bildet keine Moleküle aus zwei Atomen.
+              en: Potassium is a metal. It does not form molecules of two atoms.
+        explanation:
+          de: Zuerst die richtigen Formeln, dann die Zahlen davor.
+          en: First the right formulas, then the numbers in front.
+      - type: generated
+        id: gleichung-aufstellen
+        given:
+          g: { pick: 1, from: { data: wortgleichungen } }
+        task:
+          text:
+            de: "{{g.wort}}. Die Formel des Produkts ist {{g.produkt}}. Stelle die Reaktionsgleichung mit den kleinsten ganzen Zahlen auf, am besten auf Papier. Welche Zahl steht vor der Formel von {{g.vor}}?"
+            en: "{{g.wort}}. The formula of the product is {{g.produkt}}. Write the equation with the smallest whole numbers, on paper if you like. Which number stands before the formula of {{g.vor}}?"
+        answer: { value: "g.zahl", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "g.klein"
+            message:
+              de: Das ist die kleine Zahl in einer Formel. Gesucht ist die Zahl davor. Prüfe, ob jede Atomart links und rechts gleich oft steht.
+              en: That is the small number inside a formula. We want the number in front. Check that each kind of atom appears equally often on both sides.
+          - value: "2 * g.zahl"
+            message:
+              de: Prüfe, ob du die kleinsten ganzen Zahlen genommen hast.
+              en: Check whether you used the smallest whole numbers.
+          - value: "1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?"
+              en: "Put your number in and count each kind of atom left and right. Is each element that stands alone written correctly?"
+          - value: "g.zahl + 1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?"
+              en: "Put your number in and count each kind of atom left and right. Is each element that stands alone written correctly?"
+          - value: "g.zahl - 1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?"
+              en: "Put your number in and count each kind of atom left and right. Is each element that stands alone written correctly?"
+          - value: "g.zahl + 2"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?"
+              en: "Put your number in and count each kind of atom left and right. Is each element that stands alone written correctly?"
+          - value: "g.zahl + 3"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Steht jedes Element, das allein vorkommt, richtig da?"
+              en: "Put your number in and count each kind of atom left and right. Is each element that stands alone written correctly?"
+        hint:
+          de: Schreibe zuerst alle Formeln auf. Gleiche dann die Atomart aus, die im Produkt die größte kleine Zahl hat.
+          en: Write all formulas first. Then balance the kind of atom with the largest small number in the product.
+        steps:
+          - de: "Ausgeglichen: {{g.loesung}}"
+            en: "Balanced: {{g.loesung}}"
+          - de: "Atome links = rechts: {{g.zaehlung}}"
+            en: "Atoms left = right: {{g.zaehlung}}"
+      - type: text
+        text:
+          de: |
+            Damit kannst du den Weg gehen: beobachten, in Worten aufschreiben, Formeln setzen, ausgleichen.
+          en: |
+            Now you can go the whole way: observe, write in words, put in formulas, balance.

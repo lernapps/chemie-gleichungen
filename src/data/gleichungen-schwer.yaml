@@ -1,0 +1,137 @@
+# Balancing tasks of reaktionen/ausgleichen: odd numbers, several products. Not the equations of its figure and example.
+- {
+    "gleichung": "C₃H₈ + O₂ → CO₂ + H₂O",
+    "vor": "O₂",
+    "zahl": 5,
+    "klein": 2,
+    "loesung": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O",
+    "zaehlung": "C: 3 = 3, H: 8 = 8, O: 10 = 10",
+  }
+- {
+    "gleichung": "C₃H₈ + O₂ → CO₂ + H₂O",
+    "vor": "CO₂",
+    "zahl": 3,
+    "klein": 2,
+    "loesung": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O",
+    "zaehlung": "C: 3 = 3, H: 8 = 8, O: 10 = 10",
+  }
+- {
+    "gleichung": "C₃H₈ + O₂ → CO₂ + H₂O",
+    "vor": "H₂O",
+    "zahl": 4,
+    "klein": 2,
+    "loesung": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O",
+    "zaehlung": "C: 3 = 3, H: 8 = 8, O: 10 = 10",
+  }
+- {
+    "gleichung": "C₂H₂ + O₂ → CO₂ + H₂O",
+    "vor": "C₂H₂",
+    "zahl": 2,
+    "klein": 1,
+    "loesung": "2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O",
+    "zaehlung": "C: 4 = 4, H: 4 = 4, O: 10 = 10",
+  }
+- {
+    "gleichung": "C₂H₂ + O₂ → CO₂ + H₂O",
+    "vor": "O₂",
+    "zahl": 5,
+    "klein": 2,
+    "loesung": "2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O",
+    "zaehlung": "C: 4 = 4, H: 4 = 4, O: 10 = 10",
+  }
+- {
+    "gleichung": "C₂H₂ + O₂ → CO₂ + H₂O",
+    "vor": "CO₂",
+    "zahl": 4,
+    "klein": 2,
+    "loesung": "2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O",
+    "zaehlung": "C: 4 = 4, H: 4 = 4, O: 10 = 10",
+  }
+- {
+    "gleichung": "NH₃ + O₂ → N₂ + H₂O",
+    "vor": "NH₃",
+    "zahl": 4,
+    "klein": 3,
+    "loesung": "4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O",
+    "zaehlung": "N: 4 = 4, H: 12 = 12, O: 6 = 6",
+  }
+- {
+    "gleichung": "NH₃ + O₂ → N₂ + H₂O",
+    "vor": "O₂",
+    "zahl": 3,
+    "klein": 2,
+    "loesung": "4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O",
+    "zaehlung": "N: 4 = 4, H: 12 = 12, O: 6 = 6",
+  }
+- {
+    "gleichung": "NH₃ + O₂ → N₂ + H₂O",
+    "vor": "H₂O",
+    "zahl": 6,
+    "klein": 2,
+    "loesung": "4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O",
+    "zaehlung": "N: 4 = 4, H: 12 = 12, O: 6 = 6",
+  }
+- {
+    "gleichung": "Al + HCl → AlCl₃ + H₂",
+    "vor": "HCl",
+    "zahl": 6,
+    "klein": 1,
+    "loesung": "2 Al + 6 HCl → 2 AlCl₃ + 3 H₂",
+    "zaehlung": "Al: 2 = 2, H: 6 = 6, Cl: 6 = 6",
+  }
+- {
+    "gleichung": "Al + HCl → AlCl₃ + H₂",
+    "vor": "Al",
+    "zahl": 2,
+    "klein": 1,
+    "loesung": "2 Al + 6 HCl → 2 AlCl₃ + 3 H₂",
+    "zaehlung": "Al: 2 = 2, H: 6 = 6, Cl: 6 = 6",
+  }
+- {
+    "gleichung": "CH₄O + O₂ → CO₂ + H₂O",
+    "vor": "H₂O",
+    "zahl": 4,
+    "klein": 2,
+    "loesung": "2 CH₄O + 3 O₂ → 2 CO₂ + 4 H₂O",
+    "zaehlung": "C: 2 = 2, H: 8 = 8, O: 8 = 8",
+  }
+- {
+    "gleichung": "CH₄O + O₂ → CO₂ + H₂O",
+    "vor": "O₂",
+    "zahl": 3,
+    "klein": 2,
+    "loesung": "2 CH₄O + 3 O₂ → 2 CO₂ + 4 H₂O",
+    "zaehlung": "C: 2 = 2, H: 8 = 8, O: 8 = 8",
+  }
+- {
+    "gleichung": "Fe₂O₃ + CO → Fe + CO₂",
+    "vor": "CO",
+    "zahl": 3,
+    "klein": 1,
+    "loesung": "Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂",
+    "zaehlung": "Fe: 2 = 2, C: 3 = 3, O: 6 = 6",
+  }
+- {
+    "gleichung": "C₄H₈ + O₂ → CO₂ + H₂O",
+    "vor": "O₂",
+    "zahl": 6,
+    "klein": 2,
+    "loesung": "C₄H₈ + 6 O₂ → 4 CO₂ + 4 H₂O",
+    "zaehlung": "C: 4 = 4, H: 8 = 8, O: 12 = 12",
+  }
+- {
+    "gleichung": "C₅H₁₂ + O₂ → CO₂ + H₂O",
+    "vor": "O₂",
+    "zahl": 8,
+    "klein": 2,
+    "loesung": "C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O",
+    "zaehlung": "C: 5 = 5, H: 12 = 12, O: 16 = 16",
+  }
+- {
+    "gleichung": "C₅H₁₂ + O₂ → CO₂ + H₂O",
+    "vor": "H₂O",
+    "zahl": 6,
+    "klein": 2,
+    "loesung": "C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O",
+    "zaehlung": "C: 5 = 5, H: 12 = 12, O: 16 = 16",
+  }
