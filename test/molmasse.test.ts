@@ -106,3 +106,13 @@ describe("mol data", () => {
     }
   });
 });
+
+describe("text to mass", () => {
+  test("diagnosis values never hit the answer or each other", () => {
+    for (const r of parse(texte) as Record<string, number | string>[]) {
+      const felder = ["m2", "m2Roh", "m2Ab", "massenVerh", "ohneVerh", "m2Gleich", "m2Kehr", "n2Statt"];
+      const werte = felder.map((feld) => Number(r[feld])).filter((wert) => wert !== -1);
+      expect(new Set(werte).size, String(r["gleichung"])).toBe(werte.length);
+    }
+  });
+});

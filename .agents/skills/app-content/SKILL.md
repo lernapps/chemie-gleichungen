@@ -74,6 +74,8 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
 - Die letzte Übung jedes Kapitels geht vom Text aus, mit neuen Stoffen: `aufstellen` endet mit `gleichung-aus-text`
   (`textgleichungen.yaml`), `massen-berechnen` mit `text-masse` (`mol-text.yaml`: Formeln, ausgleichen, molare Massen,
   drei Schritte).
+  Keine Gleichung dieser beiden Dateien steht in einer früheren Übung, Anzeige oder einem Beispiel, keine doppelt
+  (`test/schlussuebungen.test.ts`).
 - Fehlwerte in den Daten auf höchstens zwei Nachkommastellen runden und gegen den richtigen Wert prüfen.
 - Ein Versuchsbild zeigt keinen Wert, aus dem eine Aufgabe per Dreisatz lösbar ist (`natron`: Anzeige nachher leer).
 - P₂O₃, P₂O₅, AlBr₃ nicht verwenden: Die Moleküle sind P₄O₆, P₄O₁₀, Al₂Br₆.

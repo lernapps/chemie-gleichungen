@@ -54,8 +54,8 @@ blocks:
               stand: { waage: 8.4 }
             - satz:
                 {
-                  de: "Nach langem Erhitzen: immer noch ein weißes Pulver. Die Waage zeigt weniger als vorher. Wie viel, rechnest du unten selbst aus.",
-                  en: "After long heating: still a white powder. The balance shows less than before. How much, you work out below.",
+                  de: "Nach langem Erhitzen: immer noch ein weißes Pulver. Die Waage zeigt weniger als vorher. Wie man so etwas berechnet, lernst du auf dieser Seite.",
+                  en: "After long heating: still a white powder. The balance shows less than before. This page shows you how to calculate such amounts.",
                 }
               inhalt: { feststoff: weiss }
               stand: {}
@@ -201,9 +201,13 @@ blocks:
           de: |
             Übe erst Schritt 1, dann Schritt 2, dann den ganzen Weg. Die molaren Massen stehen dabei. Runde am Ende die Masse
             auf eine Nachkommastelle.
+
+            Zeichen: Al Aluminium, C Kohlenstoff, Ca Calcium, Cl Chlor, Cu Kupfer, Fe Eisen, H Wasserstoff, Mg Magnesium, N Stickstoff, Na Natrium, O Sauerstoff, Pb Blei, S Schwefel.
           en: |
             Practise step 1 first, then step 2, then the whole way. The molar masses are given. Round the final mass to one
             decimal place.
+
+            Symbols: Al aluminium, C carbon, Ca calcium, Cl chlorine, Cu copper, Fe iron, H hydrogen, Mg magnesium, N nitrogen, Na sodium, O oxygen, Pb lead, S sulfur.
       - type: generated
         id: schritt-stoffmenge
         given:
