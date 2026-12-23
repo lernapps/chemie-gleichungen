@@ -43,11 +43,10 @@ Atome sind zu klein zum Zählen. Deshalb zählst du sie in Päckchen, dem Mol.
 
 ### Drei Gläser auf der Waage
 
-Alle Stoffe bestehen aus winzigen Teilchen, die viel zu klein zum Zählen sind. Stell dir vor, du schaust im
-Vorratsraum eines Chemielabors zu, wie die Lehrkraft für den nächsten Versuch drei Gläser mit Stoffen wiegt: Wie
-viele Teilchen stecken wohl darin?
+Stoffe bestehen aus Teilchen, die zu klein zum Zählen sind. Im Vorratsraum eines Chemielabors wiegt die
+Lehrkraft drei Gläser mit Stoffen. Du schaust zu: Wie viele Teilchen stecken wohl darin?
 
-Jede abgewogene Menge ist eine Stoffportion, also eine bestimmte Menge eines Stoffes.
+Was in einem Glas liegt, ist eine Stoffportion. Das ist eine bestimmte Menge eines Stoffes.
 
 **Das siehst du:** die Waage mit leerem Glas auf null gestellt, dann eine Portion nach der anderen. **Das
 bedienst du:** „Zurück“ und „Nächster Schritt“.

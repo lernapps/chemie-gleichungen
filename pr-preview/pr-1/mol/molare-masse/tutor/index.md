@@ -43,8 +43,8 @@ Aus dem Periodensystem liest du, wie viel ein Mol wiegt. Damit rechnest du Masse
 
 ### Gleiche Masse, gleich viele Atome?
 
-Im Chemielabor wiegt man Stoffe in Gramm, ihre winzigen Teilchen zählt man aber in riesigen Päckchen, dem Mol.
-Auf deinem Labortisch liegen zwei Portionen, also abgewogene Mengen: 10 g Eisen (grau) und 10 g Schwefel (gelb).
+Im Chemielabor zählt man Teilchen in riesigen Päckchen. Ein solches Päckchen heißt Mol. Auf deinem Labortisch
+liegen 10 g Eisen und 10 g Schwefel. Das Eisen ist grau, der Schwefel gelb.
 
 Beide wiegen gleich viel. Wo stecken mehr Atome? Rate erst, dann rechne.
 

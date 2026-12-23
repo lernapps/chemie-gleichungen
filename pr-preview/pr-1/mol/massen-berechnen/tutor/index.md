@@ -43,9 +43,9 @@ Aus der Gleichung wird ein Rechenweg in drei Schritten. So berechnest du, welche
 
 ### Das Pulver wird leichter
 
-Im Chemielabor will man oft schon vor einem Versuch wissen, wie viel von einem Stoff dabei entsteht. Um das zu
-lernen, schaust du der Lehrkraft zu: Sie erhitzt Natron (Natriumhydrogencarbonat), ein weißes Pulver aus dem
-Küchenschrank, lange und kräftig.
+Im Chemielabor will man oft vorher wissen, wie viel Stoff entsteht. Dazu schaust du der Lehrkraft zu: Sie erhitzt
+Natron lange und kräftig. Natron ist ein weißes Pulver aus dem Küchenschrank. Chemisch heißt es
+Natriumhydrogencarbonat.
 
 **Das siehst du:** Natron auf der Waage, vorher und nachher. **Das bedienst du:** „Zurück“ und „Nächster
 Schritt“.

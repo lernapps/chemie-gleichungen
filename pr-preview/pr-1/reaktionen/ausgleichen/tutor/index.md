@@ -43,9 +43,8 @@ Wenn Probieren hakt. Du gleichst Gleichungen mit ungeraden Zahlen planvoll aus u
 
 ### Wo Probieren hakt
 
-Im Chemieunterricht schreibst du eine Reaktion als Reaktionsgleichung auf: mit Formeln und mit gleich vielen
-Atomen links und rechts vom Pfeil. Ali aus deiner Klasse will so die Verbrennung des Metalls Aluminium
-aufschreiben, und du hilfst dabei.
+Im Chemieunterricht schreibst du Reaktionen als Reaktionsgleichung auf. Links und rechts vom Pfeil stehen darin
+gleich viele Atome. Ali aus deiner Klasse will aufschreiben, wie das Metall Aluminium verbrennt. Du hilfst dabei.
 
 Der Anfang ist Al + O₂ → Al₂O₃. Ali setzt Zahlen davor, streicht sie durch und setzt neue. Rechts kommen immer
 3 O-Atome pro Al₂O₃ dazu, links immer 2 pro O₂. Wie passt das zusammen?

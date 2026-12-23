@@ -43,9 +43,8 @@ The periodic table tells you what one mole weighs. With it you convert mass, amo
 
 ### Same mass, same number of atoms?
 
-In a chemistry lab you weigh substances in grams, but you count their tiny particles in huge packets, the mole.
-On your lab bench there are two portions, that is, weighed amounts: 10 g of iron (grey) and 10 g of sulfur
-(yellow).
+In a chemistry lab you count particles in huge packets. Such a packet is called a mole. On your lab bench there
+are 10 g of iron and 10 g of sulfur. The iron is grey, the sulfur is yellow.
 
 Both weigh the same. Which one holds more atoms? Guess first, then work it out.
 

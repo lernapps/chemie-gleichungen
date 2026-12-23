@@ -43,12 +43,11 @@ Vom Versuch zur Reaktionsgleichung. Du änderst die Zahlen vor den Formeln, bis 
 
 ### Woraus kommen die Tropfen?
 
-Chemie findet oft in einem Labor statt, einem Raum für Versuche. Stell dir vor, du sitzt in so einem Raum und
-schaust der Lehrkraft zu. Sie hat ein Reagenzglas, ein schmales Glasröhrchen, mit dem Gas Wasserstoff darin. Was
-passiert, wenn sie es an eine Flamme hält, und wie schreibt man das kurz auf?
+Chemie findet oft in einem Labor statt. Stell dir vor, du schaust dort bei einem Versuch zu. Die Lehrkraft hält
+ein Glasröhrchen mit dem Gas Wasserstoff an eine Flamme. Was passiert dabei, und wie schreibt man das kurz auf?
 
-Der Versuch heißt Knallgasprobe, weil Wasserstoff mit Luft ein Gemisch bildet, das knallt: das Knallgas. Ein
-„Plopp“ ist ein kleiner Knall.
+Das Glasröhrchen heißt Reagenzglas. Der Versuch heißt Knallgasprobe. Wasserstoff und Luft bilden nämlich ein
+Gemisch, das knallt. Dieses Gemisch heißt Knallgas. Ein „Plopp“ ist ein kleiner Knall.
 
 **Das siehst du:** den Versuch in Schritten. **Das bedienst du:** „Zurück“ und „Nächster Schritt“.
 
