@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+# becomes chemie/chemische-reaktion with the first real page (PLAN.md)
+strand: none
+title:
+  de: Reaktionsgleichungen und Stoffmengen
+  en: Chemical equations and amounts of substance
+intro:
+  de: Gleiche Reaktionsgleichungen aus, indem du Atome zählst. Die Seiten dazu sind noch im Bau.
+  en: Balance chemical equations by counting atoms. The pages are still being built.
+languages: [de, en]
+chapters: [demo]
