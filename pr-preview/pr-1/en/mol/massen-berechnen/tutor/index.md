@@ -106,11 +106,11 @@ Now you can go the whole way: write the equation, turn mass into moles, use the 
 
 ### Exercise schritt-stoffmenge
 
-- Task: „Step 1. {g.gleichung}: {g.m1} g of {g.geg} react. M({g.geg}) = {g.molarGeg} g/mol. What is the amount of {g.geg} in mol? Check: n times M must give the mass again.“
+- Task: „Step 1. {g.gleichung}: {g.m1} g of {g.geg} react. M({g.geg}) = {g.mGeg} g/mol. What is the amount of {g.geg} in mol? Check: n times M must give the mass again.“
 - Answer format: type a number (mol)
 - The app's hint: „n = m ÷ M.“
 - Steps of the solution:
-  - n = {g.m1} g ÷ {g.molarGeg} g/mol = {answer} mol.
+  - n = {g.m1} g ÷ {g.mGeg} g/mol = {answer} mol.
 - Typical mistakes and what the app says:
   - F1: „You multiplied. Ask how often one mole fits into the mass.“
   - F2: „That is the mass. The amount in mol is wanted.“
@@ -119,34 +119,34 @@ Now you can go the whole way: write the equation, turn mass into moles, use the 
 - Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there. `{answer}` is the solution.
 
 ```
-No. | g.gleichung | g.m1 | g.geg | g.molarGeg | Solution | F1 | F2 | F3
-1 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 48 | CH₄ | 16 | 3 mol (allowed difference: 0.01 mol) | 768 | 48 | 0.333
-2 | N₂ + 3 H₂ → 2 NH₃ | 12 | H₂ | 2 | 6 mol (allowed difference: 0.01 mol) | 24 | 12 | 0.167
-3 | 2 H₂ + O₂ → 2 H₂O | 4 | H₂ | 2 | 2 mol (allowed difference: 0.01 mol) | 8 | 4 | 0.5
-4 | 4 Al + 3 O₂ → 2 Al₂O₃ | 81 | Al | 27 | 3 mol (allowed difference: 0.01 mol) | 2,187 | 81 | 0.333
-5 | 2 Na + Cl₂ → 2 NaCl | 106.5 | Cl₂ | 71 | 1.5 mol (allowed difference: 0.01 mol) | 7,561.5 | 106.5 | 0.667
-6 | 2 H₂ + O₂ → 2 H₂O | 10 | H₂ | 2 | 5 mol (allowed difference: 0.01 mol) | 20 | 10 | 0.2
-7 | 2 H₂ + O₂ → 2 H₂O | 16 | O₂ | 32 | 0.5 mol (allowed difference: 0.01 mol) | 512 | 16 | 2
-8 | 4 Al + 3 O₂ → 2 Al₂O₃ | 54 | Al | 27 | 2 mol (allowed difference: 0.01 mol) | 1,458 | 54 | 0.5
-9 | 2 Mg + O₂ → 2 MgO | 72.9 | Mg | 24.3 | 3 mol (allowed difference: 0.01 mol) | 1,771.5 | 72.9 | 0.333
-10 | 4 Al + 3 O₂ → 2 Al₂O₃ | 192 | O₂ | 32 | 6 mol (allowed difference: 0.01 mol) | 6,144 | 192 | 0.167
-11 | 4 Al + 3 O₂ → 2 Al₂O₃ | 48 | O₂ | 32 | 1.5 mol (allowed difference: 0.01 mol) | 1,536 | 48 | 0.667
-12 | 4 Al + 3 O₂ → 2 Al₂O₃ | 108 | Al | 27 | 4 mol (allowed difference: 0.01 mol) | 2,916 | 108 | 0.25
-13 | 2 H₂ + O₂ → 2 H₂O | 6 | H₂ | 2 | 3 mol (allowed difference: 0.01 mol) | 12 | 6 | 0.333
-14 | 2 H₂ + O₂ → 2 H₂O | 48 | O₂ | 32 | 1.5 mol (allowed difference: 0.01 mol) | 1,536 | 48 | 0.667
-15 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 24 | CH₄ | 16 | 1.5 mol (allowed difference: 0.01 mol) | 384 | 24 | 0.667
-16 | N₂ + 3 H₂ → 2 NH₃ | 56 | N₂ | 28 | 2 mol (allowed difference: 0.01 mol) | 1,568 | 56 | 0.5
-17 | Fe + S → FeS | 16.05 | S | 32.1 | 0.5 mol (allowed difference: 0.01 mol) | 515.2 | 16.05 | 2
-18 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 8 | CH₄ | 16 | 0.5 mol (allowed difference: 0.01 mol) | 128 | 8 | 2
-19 | 2 Mg + O₂ → 2 MgO | 80 | O₂ | 32 | 2.5 mol (allowed difference: 0.01 mol) | 2,560 | 80 | 0.4
-20 | 2 Na + Cl₂ → 2 NaCl | 11.5 | Na | 23 | 0.5 mol (allowed difference: 0.01 mol) | 264.5 | 11.5 | 2
-21 | N₂ + 3 H₂ → 2 NH₃ | 42 | N₂ | 28 | 1.5 mol (allowed difference: 0.01 mol) | 1,176 | 42 | 0.667
-22 | 2 H₂ + O₂ → 2 H₂O | 96 | O₂ | 32 | 3 mol (allowed difference: 0.01 mol) | 3,072 | 96 | 0.333
-23 | Fe + S → FeS | 11.16 | Fe | 55.8 | 0.2 mol (allowed difference: 0.01 mol) | 622.7 | 11.16 | 5
-24 | 2 Mg + O₂ → 2 MgO | 97.2 | Mg | 24.3 | 4 mol (allowed difference: 0.01 mol) | 2,362 | 97.2 | 0.25
-25 | N₂ + 3 H₂ → 2 NH₃ | 84 | N₂ | 28 | 3 mol (allowed difference: 0.01 mol) | 2,352 | 84 | 0.333
-26 | N₂ + 3 H₂ → 2 NH₃ | 14 | N₂ | 28 | 0.5 mol (allowed difference: 0.01 mol) | 392 | 14 | 2
-27 | N₂ + 3 H₂ → 2 NH₃ | 3 | H₂ | 2 | 1.5 mol (allowed difference: 0.01 mol) | 6 | 3 | 0.667
+No. | g.gleichung | g.m1 | g.geg | g.mGeg | Solution | F1 | F2 | F3
+1 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 48 | CH₄ | 16.0 | 3 mol | 768 | 48 | 0.333
+2 | N₂ + 3 H₂ → 2 NH₃ | 12 | H₂ | 2.0 | 6 mol | 24 | 12 | 0.167
+3 | 2 H₂ + O₂ → 2 H₂O | 4 | H₂ | 2.0 | 2 mol | 8 | 4 | 0.5
+4 | 4 Al + 3 O₂ → 2 Al₂O₃ | 81 | Al | 27.0 | 3 mol | 2,187 | 81 | 0.333
+5 | 2 Na + Cl₂ → 2 NaCl | 106.5 | Cl₂ | 71.0 | 1.5 mol | 7,561.5 | 106.5 | 0.667
+6 | 2 H₂ + O₂ → 2 H₂O | 10 | H₂ | 2.0 | 5 mol | 20 | 10 | 0.2
+7 | 2 H₂ + O₂ → 2 H₂O | 16 | O₂ | 32.0 | 0.5 mol | 512 | 16 | 2
+8 | 4 Al + 3 O₂ → 2 Al₂O₃ | 54 | Al | 27.0 | 2 mol | 1,458 | 54 | 0.5
+9 | 2 Mg + O₂ → 2 MgO | 72.9 | Mg | 24.3 | 3 mol | 1,771.5 | 72.9 | 0.333
+10 | 4 Al + 3 O₂ → 2 Al₂O₃ | 192 | O₂ | 32.0 | 6 mol | 6,144 | 192 | 0.167
+11 | 4 Al + 3 O₂ → 2 Al₂O₃ | 48 | O₂ | 32.0 | 1.5 mol | 1,536 | 48 | 0.667
+12 | 4 Al + 3 O₂ → 2 Al₂O₃ | 108 | Al | 27.0 | 4 mol | 2,916 | 108 | 0.25
+13 | 2 H₂ + O₂ → 2 H₂O | 6 | H₂ | 2.0 | 3 mol | 12 | 6 | 0.333
+14 | 2 H₂ + O₂ → 2 H₂O | 48 | O₂ | 32.0 | 1.5 mol | 1,536 | 48 | 0.667
+15 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 24 | CH₄ | 16.0 | 1.5 mol | 384 | 24 | 0.667
+16 | N₂ + 3 H₂ → 2 NH₃ | 56 | N₂ | 28.0 | 2 mol | 1,568 | 56 | 0.5
+17 | Fe + S → FeS | 16.05 | S | 32.1 | 0.5 mol | 515.2 | 16.05 | 2
+18 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 8 | CH₄ | 16.0 | 0.5 mol | 128 | 8 | 2
+19 | 2 Mg + O₂ → 2 MgO | 80 | O₂ | 32.0 | 2.5 mol | 2,560 | 80 | 0.4
+20 | 2 Na + Cl₂ → 2 NaCl | 11.5 | Na | 23.0 | 0.5 mol | 264.5 | 11.5 | 2
+21 | N₂ + 3 H₂ → 2 NH₃ | 42 | N₂ | 28.0 | 1.5 mol | 1,176 | 42 | 0.667
+22 | 2 H₂ + O₂ → 2 H₂O | 96 | O₂ | 32.0 | 3 mol | 3,072 | 96 | 0.333
+23 | Fe + S → FeS | 11.16 | Fe | 55.8 | 0.2 mol | 622.7 | 11.16 | 5
+24 | 2 Mg + O₂ → 2 MgO | 97.2 | Mg | 24.3 | 4 mol | 2,362 | 97.2 | 0.25
+25 | N₂ + 3 H₂ → 2 NH₃ | 84 | N₂ | 28.0 | 3 mol | 2,352 | 84 | 0.333
+26 | N₂ + 3 H₂ → 2 NH₃ | 14 | N₂ | 28.0 | 0.5 mol | 392 | 14 | 2
+27 | N₂ + 3 H₂ → 2 NH₃ | 3 | H₂ | 2.0 | 1.5 mol | 6 | 3 | 0.667
 ```
 
 ### Exercise schritt-verhaeltnis
@@ -165,42 +165,42 @@ No. | g.gleichung | g.m1 | g.geg | g.molarGeg | Solution | F1 | F2 | F3
 
 ```
 No. | g.gleichung | g.n1 | g.geg | g.ges | g.b | g.a | Solution | F1 | F2 | F3
-1 | 2 Na + Cl₂ → 2 NaCl | 1.5 | Cl₂ | NaCl | 2 | 1 | 3 mol (allowed difference: 0.01 mol) | 1.5 | 0.75 | 3.5
-2 | 4 Al + 3 O₂ → 2 Al₂O₃ | 1.5 | O₂ | Al₂O₃ | 2 | 3 | 1 mol (allowed difference: 0.01 mol) | 1.5 | 2.25 | 3.5
-3 | 4 Al + 3 O₂ → 2 Al₂O₃ | 4 | Al | O₂ | 3 | 4 | 3 mol (allowed difference: 0.01 mol) | 4 | 5.333 | 7
-4 | 2 H₂ + O₂ → 2 H₂O | 3 | O₂ | H₂O | 2 | 1 | 6 mol (allowed difference: 0.01 mol) | 3 | 1.5 | 5
-5 | 2 H₂ + O₂ → 2 H₂O | 1.5 | O₂ | H₂O | 2 | 1 | 3 mol (allowed difference: 0.01 mol) | 1.5 | 0.75 | 3.5
-6 | 2 H₂ + O₂ → 2 H₂O | 3 | H₂ | O₂ | 1 | 2 | 1.5 mol (allowed difference: 0.01 mol) | 3 | 6 | 4
-7 | 2 Na + Cl₂ → 2 NaCl | 0.5 | Na | Cl₂ | 1 | 2 | 0.25 mol (allowed difference: 0.01 mol) | 0.5 | 1 | 1.5
-8 | 4 Al + 3 O₂ → 2 Al₂O₃ | 2 | Al | O₂ | 3 | 4 | 1.5 mol (allowed difference: 0.01 mol) | 2 | 2.667 | 5
-9 | N₂ + 3 H₂ → 2 NH₃ | 0.5 | N₂ | H₂ | 3 | 1 | 1.5 mol (allowed difference: 0.01 mol) | 0.5 | 0.167 | 3.5
-10 | 2 H₂ + O₂ → 2 H₂O | 2 | H₂ | O₂ | 1 | 2 | 1 mol (allowed difference: 0.01 mol) | 2 | 4 | 3
-11 | N₂ + 3 H₂ → 2 NH₃ | 6 | H₂ | NH₃ | 2 | 3 | 4 mol (allowed difference: 0.01 mol) | 6 | 9 | 8
-12 | N₂ + 3 H₂ → 2 NH₃ | 1.5 | H₂ | NH₃ | 2 | 3 | 1 mol (allowed difference: 0.01 mol) | 1.5 | 2.25 | 3.5
-13 | N₂ + 3 H₂ → 2 NH₃ | 1.5 | N₂ | NH₃ | 2 | 1 | 3 mol (allowed difference: 0.01 mol) | 1.5 | 0.75 | 3.5
-14 | N₂ + 3 H₂ → 2 NH₃ | 3 | N₂ | NH₃ | 2 | 1 | 6 mol (allowed difference: 0.01 mol) | 3 | 1.5 | 5
-15 | 2 Mg + O₂ → 2 MgO | 3 | Mg | O₂ | 1 | 2 | 1.5 mol (allowed difference: 0.01 mol) | 3 | 6 | 4
-16 | 2 Mg + O₂ → 2 MgO | 4 | Mg | O₂ | 1 | 2 | 2 mol (allowed difference: 0.01 mol) | 4 | 8 | 5
-17 | 4 Al + 3 O₂ → 2 Al₂O₃ | 3 | Al | Al₂O₃ | 2 | 4 | 1.5 mol (allowed difference: 0.01 mol) | 3 | 6 | 5
-18 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 3 | CH₄ | H₂O | 2 | 1 | 6 mol (allowed difference: 0.01 mol) | 3 | 1.5 | 5
-19 | N₂ + 3 H₂ → 2 NH₃ | 2 | N₂ | H₂ | 3 | 1 | 6 mol (allowed difference: 0.01 mol) | 2 | 0.667 | 5
-20 | 2 H₂ + O₂ → 2 H₂O | 5 | H₂ | O₂ | 1 | 2 | 2.5 mol (allowed difference: 0.01 mol) | 5 | 10 | 6
-21 | 4 Al + 3 O₂ → 2 Al₂O₃ | 6 | O₂ | Al₂O₃ | 2 | 3 | 4 mol (allowed difference: 0.01 mol) | 6 | 9 | 8
-22 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 1.5 | CH₄ | H₂O | 2 | 1 | 3 mol (allowed difference: 0.01 mol) | 1.5 | 0.75 | 3.5
-23 | 2 Mg + O₂ → 2 MgO | 2.5 | O₂ | MgO | 2 | 1 | 5 mol (allowed difference: 0.01 mol) | 2.5 | 1.25 | 4.5
-24 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 0.5 | CH₄ | O₂ | 2 | 1 | 1 mol (allowed difference: 0.01 mol) | 0.5 | 0.25 | 2.5
-25 | 2 H₂ + O₂ → 2 H₂O | 0.5 | O₂ | H₂O | 2 | 1 | 1 mol (allowed difference: 0.01 mol) | 0.5 | 0.25 | 2.5
+1 | 2 Na + Cl₂ → 2 NaCl | 1.5 | Cl₂ | NaCl | 2 | 1 | 3 mol | 1.5 | 0.75 | 3.5
+2 | 4 Al + 3 O₂ → 2 Al₂O₃ | 1.5 | O₂ | Al₂O₃ | 2 | 3 | 1 mol | 1.5 | 2.25 | 3.5
+3 | 4 Al + 3 O₂ → 2 Al₂O₃ | 4 | Al | O₂ | 3 | 4 | 3 mol | 4 | 5.333 | 7
+4 | 2 H₂ + O₂ → 2 H₂O | 3 | O₂ | H₂O | 2 | 1 | 6 mol | 3 | 1.5 | 5
+5 | 2 H₂ + O₂ → 2 H₂O | 1.5 | O₂ | H₂O | 2 | 1 | 3 mol | 1.5 | 0.75 | 3.5
+6 | 2 H₂ + O₂ → 2 H₂O | 3 | H₂ | O₂ | 1 | 2 | 1.5 mol | 3 | 6 | 4
+7 | 2 Na + Cl₂ → 2 NaCl | 0.5 | Na | Cl₂ | 1 | 2 | 0.25 mol | 0.5 | 1 | 1.5
+8 | 4 Al + 3 O₂ → 2 Al₂O₃ | 2 | Al | O₂ | 3 | 4 | 1.5 mol | 2 | 2.667 | 5
+9 | N₂ + 3 H₂ → 2 NH₃ | 0.5 | N₂ | H₂ | 3 | 1 | 1.5 mol | 0.5 | 0.167 | 3.5
+10 | 2 H₂ + O₂ → 2 H₂O | 2 | H₂ | O₂ | 1 | 2 | 1 mol | 2 | 4 | 3
+11 | N₂ + 3 H₂ → 2 NH₃ | 6 | H₂ | NH₃ | 2 | 3 | 4 mol | 6 | 9 | 8
+12 | N₂ + 3 H₂ → 2 NH₃ | 1.5 | H₂ | NH₃ | 2 | 3 | 1 mol | 1.5 | 2.25 | 3.5
+13 | N₂ + 3 H₂ → 2 NH₃ | 1.5 | N₂ | NH₃ | 2 | 1 | 3 mol | 1.5 | 0.75 | 3.5
+14 | N₂ + 3 H₂ → 2 NH₃ | 3 | N₂ | NH₃ | 2 | 1 | 6 mol | 3 | 1.5 | 5
+15 | 2 Mg + O₂ → 2 MgO | 3 | Mg | O₂ | 1 | 2 | 1.5 mol | 3 | 6 | 4
+16 | 2 Mg + O₂ → 2 MgO | 4 | Mg | O₂ | 1 | 2 | 2 mol | 4 | 8 | 5
+17 | 4 Al + 3 O₂ → 2 Al₂O₃ | 3 | Al | Al₂O₃ | 2 | 4 | 1.5 mol | 3 | 6 | 5
+18 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 3 | CH₄ | H₂O | 2 | 1 | 6 mol | 3 | 1.5 | 5
+19 | N₂ + 3 H₂ → 2 NH₃ | 2 | N₂ | H₂ | 3 | 1 | 6 mol | 2 | 0.667 | 5
+20 | 2 H₂ + O₂ → 2 H₂O | 5 | H₂ | O₂ | 1 | 2 | 2.5 mol | 5 | 10 | 6
+21 | 4 Al + 3 O₂ → 2 Al₂O₃ | 6 | O₂ | Al₂O₃ | 2 | 3 | 4 mol | 6 | 9 | 8
+22 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 1.5 | CH₄ | H₂O | 2 | 1 | 3 mol | 1.5 | 0.75 | 3.5
+23 | 2 Mg + O₂ → 2 MgO | 2.5 | O₂ | MgO | 2 | 1 | 5 mol | 2.5 | 1.25 | 4.5
+24 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 0.5 | CH₄ | O₂ | 2 | 1 | 1 mol | 0.5 | 0.25 | 2.5
+25 | 2 H₂ + O₂ → 2 H₂O | 0.5 | O₂ | H₂O | 2 | 1 | 1 mol | 0.5 | 0.25 | 2.5
 ```
 
 ### Exercise masse-berechnen
 
-- Task: „All three steps. {g.gleichung}: {g.m1} g of {g.geg} react. M({g.geg}) = {g.molarGeg} g/mol, M({g.ges}) = {g.molarGes} g/mol. Which mass of {g.ges} in g goes with it? Write down all three steps and check the units.“
+- Task: „All three steps. {g.gleichung}: {g.m1} g of {g.geg} react. M({g.geg}) = {g.mGeg} g/mol, M({g.ges}) = {g.mGes} g/mol. Which mass of {g.ges} in g goes with it? Write down all three steps and check the units.“
 - Answer format: type a number (g)
 - The app's hint: „Steps: n1 = m ÷ M, then use the numbers before the formulas for n2, then m2 = n2 × M.“
 - Steps of the solution:
-  - n({g.geg}) = {g.m1} g ÷ {g.molarGeg} g/mol = {g.n1} mol.
+  - n({g.geg}) = {g.m1} g ÷ {g.mGeg} g/mol = {g.n1} mol.
   - n({g.ges}) = {g.n1} mol × {g.b} ÷ {g.a} = {g.n2} mol.
-  - m({g.ges}) = {g.n2} mol × {g.molarGes} g/mol ≈ {answer} g.
+  - m({g.ges}) = {g.n2} mol × {g.mGes} g/mol ≈ {answer} g.
 - Typical mistakes and what the app says:
   - F1: „Check two things. The numbers before the formulas apply to moles, not to grams. And step 3 needs the molar mass of the wanted substance.“
   - F2: „You forgot the numbers before the formulas. How many mol of the wanted substance go with it?“
@@ -208,38 +208,38 @@ No. | g.gleichung | g.n1 | g.geg | g.ges | g.b | g.a | Solution | F1 | F2 | F3
 - Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there. `{answer}` is the solution.
 
 ```
-No. | g.gleichung | g.m1 | g.geg | g.molarGeg | g.ges | g.molarGes | g.n1 | g.b | g.a | g.n2 | Solution | F1 | F2
-1 | 2 Na + Cl₂ → 2 NaCl | 11.5 | Na | 23 | Cl₂ | 71 | 0.5 | 1 | 2 | 0.25 | 17.8 g (allowed difference: 0.15 g) | 5.8 | 35.5
-2 | 2 H₂ + O₂ → 2 H₂O | 16 | O₂ | 32 | H₂O | 18 | 0.5 | 2 | 1 | 1 | 18 g (allowed difference: 0.15 g) | 32 | 9
-3 | 4 Al + 3 O₂ → 2 Al₂O₃ | 54 | Al | 27 | O₂ | 32 | 2 | 3 | 4 | 1.5 | 48 g (allowed difference: 0.15 g) | 40.5 | 64
-4 | 2 H₂ + O₂ → 2 H₂O | 4 | H₂ | 2 | O₂ | 32 | 2 | 1 | 2 | 1 | 32 g (allowed difference: 0.15 g) | 2 | 64
-5 | 2 Mg + O₂ → 2 MgO | 97.2 | Mg | 24.3 | O₂ | 32 | 4 | 1 | 2 | 2 | 64 g (allowed difference: 0.15 g) | 48.6 | 128
-6 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 24 | CH₄ | 16 | H₂O | 18 | 1.5 | 2 | 1 | 3 | 54 g (allowed difference: 0.15 g) | 48 | 27
-7 | 4 Al + 3 O₂ → 2 Al₂O₃ | 108 | Al | 27 | O₂ | 32 | 4 | 3 | 4 | 3 | 96 g (allowed difference: 0.15 g) | 81 | 128
-8 | N₂ + 3 H₂ → 2 NH₃ | 14 | N₂ | 28 | H₂ | 2 | 0.5 | 3 | 1 | 1.5 | 3 g (allowed difference: 0.15 g) | 42 | 1
-9 | 2 H₂ + O₂ → 2 H₂O | 6 | H₂ | 2 | O₂ | 32 | 3 | 1 | 2 | 1.5 | 48 g (allowed difference: 0.15 g) | 3 | 96
-10 | N₂ + 3 H₂ → 2 NH₃ | 12 | H₂ | 2 | NH₃ | 17 | 6 | 2 | 3 | 4 | 68 g (allowed difference: 0.15 g) | 8 | 102
-11 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 48 | CH₄ | 16 | H₂O | 18 | 3 | 2 | 1 | 6 | 108 g (allowed difference: 0.15 g) | 96 | 54
-12 | 2 Na + Cl₂ → 2 NaCl | 106.5 | Cl₂ | 71 | NaCl | 58.5 | 1.5 | 2 | 1 | 3 | 175.5 g (allowed difference: 0.15 g) | 213 | 87.8
-13 | N₂ + 3 H₂ → 2 NH₃ | 3 | H₂ | 2 | NH₃ | 17 | 1.5 | 2 | 3 | 1 | 17 g (allowed difference: 0.15 g) | 2 | 25.5
-14 | 4 Al + 3 O₂ → 2 Al₂O₃ | 48 | O₂ | 32 | Al₂O₃ | 102 | 1.5 | 2 | 3 | 1 | 102 g (allowed difference: 0.15 g) | 32 | 153
-15 | N₂ + 3 H₂ → 2 NH₃ | 56 | N₂ | 28 | H₂ | 2 | 2 | 3 | 1 | 6 | 12 g (allowed difference: 0.15 g) | 168 | 4
-16 | N₂ + 3 H₂ → 2 NH₃ | 42 | N₂ | 28 | NH₃ | 17 | 1.5 | 2 | 1 | 3 | 51 g (allowed difference: 0.15 g) | 84 | 25.5
-17 | 4 Al + 3 O₂ → 2 Al₂O₃ | 192 | O₂ | 32 | Al₂O₃ | 102 | 6 | 2 | 3 | 4 | 408 g (allowed difference: 0.15 g) | 128 | 612
-18 | 2 Mg + O₂ → 2 MgO | 80 | O₂ | 32 | MgO | 40.3 | 2.5 | 2 | 1 | 5 | 201.5 g (allowed difference: 0.15 g) | 160 | 100.8
-19 | 2 H₂ + O₂ → 2 H₂O | 10 | H₂ | 2 | O₂ | 32 | 5 | 1 | 2 | 2.5 | 80 g (allowed difference: 0.15 g) | 5 | 160
-20 | 2 H₂ + O₂ → 2 H₂O | 96 | O₂ | 32 | H₂O | 18 | 3 | 2 | 1 | 6 | 108 g (allowed difference: 0.15 g) | 192 | 54
-21 | 2 Mg + O₂ → 2 MgO | 72.9 | Mg | 24.3 | O₂ | 32 | 3 | 1 | 2 | 1.5 | 48 g (allowed difference: 0.15 g) | 36.5 | 96
-22 | 4 Al + 3 O₂ → 2 Al₂O₃ | 81 | Al | 27 | Al₂O₃ | 102 | 3 | 2 | 4 | 1.5 | 153 g (allowed difference: 0.15 g) | 40.5 | 306
-23 | N₂ + 3 H₂ → 2 NH₃ | 84 | N₂ | 28 | NH₃ | 17 | 3 | 2 | 1 | 6 | 102 g (allowed difference: 0.15 g) | 168 | 51
-24 | 2 H₂ + O₂ → 2 H₂O | 48 | O₂ | 32 | H₂O | 18 | 1.5 | 2 | 1 | 3 | 54 g (allowed difference: 0.15 g) | 96 | 27
+No. | g.gleichung | g.m1 | g.geg | g.mGeg | g.ges | g.mGes | g.n1 | g.b | g.a | g.n2 | Solution | F1 | F2
+1 | 2 Na + Cl₂ → 2 NaCl | 11.5 | Na | 23.0 | Cl₂ | 71.0 | 0.5 | 1 | 2 | 0.25 | 17.8 g | 5.8 | 35.5
+2 | 2 H₂ + O₂ → 2 H₂O | 16 | O₂ | 32.0 | H₂O | 18.0 | 0.5 | 2 | 1 | 1 | 18 g | 32 | 9
+3 | 4 Al + 3 O₂ → 2 Al₂O₃ | 54 | Al | 27.0 | O₂ | 32.0 | 2 | 3 | 4 | 1.5 | 48 g | 40.5 | 64
+4 | 2 H₂ + O₂ → 2 H₂O | 4 | H₂ | 2.0 | O₂ | 32.0 | 2 | 1 | 2 | 1 | 32 g | 2 | 64
+5 | 2 Mg + O₂ → 2 MgO | 97.2 | Mg | 24.3 | O₂ | 32.0 | 4 | 1 | 2 | 2 | 64 g | 48.6 | 128
+6 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 24 | CH₄ | 16.0 | H₂O | 18.0 | 1.5 | 2 | 1 | 3 | 54 g | 48 | 27
+7 | 4 Al + 3 O₂ → 2 Al₂O₃ | 108 | Al | 27.0 | O₂ | 32.0 | 4 | 3 | 4 | 3 | 96 g | 81 | 128
+8 | N₂ + 3 H₂ → 2 NH₃ | 14 | N₂ | 28.0 | H₂ | 2.0 | 0.5 | 3 | 1 | 1.5 | 3 g | 42 | 1
+9 | 2 H₂ + O₂ → 2 H₂O | 6 | H₂ | 2.0 | O₂ | 32.0 | 3 | 1 | 2 | 1.5 | 48 g | 3 | 96
+10 | N₂ + 3 H₂ → 2 NH₃ | 12 | H₂ | 2.0 | NH₃ | 17.0 | 6 | 2 | 3 | 4 | 68 g | 8 | 102
+11 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 48 | CH₄ | 16.0 | H₂O | 18.0 | 3 | 2 | 1 | 6 | 108 g | 96 | 54
+12 | 2 Na + Cl₂ → 2 NaCl | 106.5 | Cl₂ | 71.0 | NaCl | 58.5 | 1.5 | 2 | 1 | 3 | 175.5 g | 213 | 87.8
+13 | N₂ + 3 H₂ → 2 NH₃ | 3 | H₂ | 2.0 | NH₃ | 17.0 | 1.5 | 2 | 3 | 1 | 17 g | 2 | 25.5
+14 | 4 Al + 3 O₂ → 2 Al₂O₃ | 48 | O₂ | 32.0 | Al₂O₃ | 102.0 | 1.5 | 2 | 3 | 1 | 102 g | 32 | 153
+15 | N₂ + 3 H₂ → 2 NH₃ | 56 | N₂ | 28.0 | H₂ | 2.0 | 2 | 3 | 1 | 6 | 12 g | 168 | 4
+16 | N₂ + 3 H₂ → 2 NH₃ | 42 | N₂ | 28.0 | NH₃ | 17.0 | 1.5 | 2 | 1 | 3 | 51 g | 84 | 25.5
+17 | 4 Al + 3 O₂ → 2 Al₂O₃ | 192 | O₂ | 32.0 | Al₂O₃ | 102.0 | 6 | 2 | 3 | 4 | 408 g | 128 | 612
+18 | 2 Mg + O₂ → 2 MgO | 80 | O₂ | 32.0 | MgO | 40.3 | 2.5 | 2 | 1 | 5 | 201.5 g | 160 | 100.8
+19 | 2 H₂ + O₂ → 2 H₂O | 10 | H₂ | 2.0 | O₂ | 32.0 | 5 | 1 | 2 | 2.5 | 80 g | 5 | 160
+20 | 2 H₂ + O₂ → 2 H₂O | 96 | O₂ | 32.0 | H₂O | 18.0 | 3 | 2 | 1 | 6 | 108 g | 192 | 54
+21 | 2 Mg + O₂ → 2 MgO | 72.9 | Mg | 24.3 | O₂ | 32.0 | 3 | 1 | 2 | 1.5 | 48 g | 36.5 | 96
+22 | 4 Al + 3 O₂ → 2 Al₂O₃ | 81 | Al | 27.0 | Al₂O₃ | 102.0 | 3 | 2 | 4 | 1.5 | 153 g | 40.5 | 306
+23 | N₂ + 3 H₂ → 2 NH₃ | 84 | N₂ | 28.0 | NH₃ | 17.0 | 3 | 2 | 1 | 6 | 102 g | 168 | 51
+24 | 2 H₂ + O₂ → 2 H₂O | 48 | O₂ | 32.0 | H₂O | 18.0 | 1.5 | 2 | 1 | 3 | 54 g | 96 | 27
 ```
 
 ### Exercise natron-soda
 
 - Task: Back to the baking soda: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂. M(NaHCO₃) = 84.0 g/mol, M(Na₂CO₃) = 106.0 g/mol. Now there are 21.0 g of baking soda in the dish. How many g of soda remain? Round to one decimal place.
 - Answer format: type a number (g)
-- Solution: 13.25 g (allowed difference: 0.06 g)
+- Solution: 13.3 g
 - Explanation: n = 0.25 mol of baking soda, 0.125 mol of soda, m = 0.125 mol × 106.0 g/mol = 13.25 g ≈ 13.3 g. The same way gives the 5.3 g that the balance showed for 8.4 g of baking soda.
 - The app's hint: n(baking soda) = 21.0 g ÷ 84.0 g/mol. Halve it because of 2 : 1, then times 106.0.
 - Typical mistakes and what the app says:

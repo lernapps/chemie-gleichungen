@@ -104,48 +104,48 @@ Use 6.02 × 10²³ particles per mole. Round only if more than two decimal place
 
 ```
 No. | s.n | s.formel | Solution | F1 | F2 | F3
-1 | 6 | SO₂ | 36.12 (allowed difference: 0.02) | 6 | 1 | 12.02
-2 | 4 | NH₃ | 24.08 (allowed difference: 0.02) | 4 | 1.5 | 10.02
-3 | 10 | Al₂O₃ | 60.2 (allowed difference: 0.02) | 10 | 0.6 | 16.02
-4 | 6 | C | 36.12 (allowed difference: 0.02) | 6 | 1 | 12.02
-5 | 0.5 | H₂O | 3.01 (allowed difference: 0.02) | 0.5 | 12.04 | 6.52
-6 | 5 | H₂O | 30.1 (allowed difference: 0.02) | 5 | 1.2 | 11.02
-7 | 2 | Al₂O₃ | 12.04 (allowed difference: 0.02) | 2 | 3.01 | 8.02
-8 | 10 | Fe | 60.2 (allowed difference: 0.02) | 10 | 0.6 | 16.02
-9 | 10 | CO₂ | 60.2 (allowed difference: 0.02) | 10 | 0.6 | 16.02
-10 | 4 | S | 24.08 (allowed difference: 0.02) | 4 | 1.5 | 10.02
-11 | 4 | Cl₂ | 24.08 (allowed difference: 0.02) | 4 | 1.5 | 10.02
-12 | 10 | Cl₂ | 60.2 (allowed difference: 0.02) | 10 | 0.6 | 16.02
-13 | 5 | CaCO₃ | 30.1 (allowed difference: 0.02) | 5 | 1.2 | 11.02
-14 | 1.5 | NH₃ | 9.03 (allowed difference: 0.02) | 1.5 | 4.01 | 7.52
-15 | 4 | O₂ | 24.08 (allowed difference: 0.02) | 4 | 1.5 | 10.02
-16 | 2.5 | CaCO₃ | 15.05 (allowed difference: 0.02) | 2.5 | 2.41 | 8.52
-17 | 2 | O₂ | 12.04 (allowed difference: 0.02) | 2 | 3.01 | 8.02
-18 | 2 | Cl₂ | 12.04 (allowed difference: 0.02) | 2 | 3.01 | 8.02
-19 | 5 | N₂ | 30.1 (allowed difference: 0.02) | 5 | 1.2 | 11.02
-20 | 6 | CH₄ | 36.12 (allowed difference: 0.02) | 6 | 1 | 12.02
-21 | 5 | CO₂ | 30.1 (allowed difference: 0.02) | 5 | 1.2 | 11.02
-22 | 10 | S | 60.2 (allowed difference: 0.02) | 10 | 0.6 | 16.02
-23 | 8 | Mg | 48.16 (allowed difference: 0.02) | 8 | 0.75 | 14.02
-24 | 2.5 | N₂ | 15.05 (allowed difference: 0.02) | 2.5 | 2.41 | 8.52
-25 | 2 | Fe | 12.04 (allowed difference: 0.02) | 2 | 3.01 | 8.02
-26 | 2.5 | CO₂ | 15.05 (allowed difference: 0.02) | 2.5 | 2.41 | 8.52
-27 | 0.5 | N₂ | 3.01 (allowed difference: 0.02) | 0.5 | 12.04 | 6.52
-28 | 0.5 | SO₂ | 3.01 (allowed difference: 0.02) | 0.5 | 12.04 | 6.52
-29 | 0.5 | C | 3.01 (allowed difference: 0.02) | 0.5 | 12.04 | 6.52
-30 | 5 | Fe | 30.1 (allowed difference: 0.02) | 5 | 1.2 | 11.02
-31 | 2 | S | 12.04 (allowed difference: 0.02) | 2 | 3.01 | 8.02
-32 | 2.5 | H₂O | 15.05 (allowed difference: 0.02) | 2.5 | 2.41 | 8.52
-33 | 3 | CH₄ | 18.06 (allowed difference: 0.02) | 3 | 2.01 | 9.02
-34 | 2.5 | SO₂ | 15.05 (allowed difference: 0.02) | 2.5 | 2.41 | 8.52
-35 | 1.5 | Mg | 9.03 (allowed difference: 0.02) | 1.5 | 4.01 | 7.52
-36 | 1.5 | CH₄ | 9.03 (allowed difference: 0.02) | 1.5 | 4.01 | 7.52
-37 | 3 | Mg | 18.06 (allowed difference: 0.02) | 3 | 2.01 | 9.02
-38 | 8 | O₂ | 48.16 (allowed difference: 0.02) | 8 | 0.75 | 14.02
-39 | 8 | NH₃ | 48.16 (allowed difference: 0.02) | 8 | 0.75 | 14.02
-40 | 5 | Al₂O₃ | 30.1 (allowed difference: 0.02) | 5 | 1.2 | 11.02
-41 | 3 | C | 18.06 (allowed difference: 0.02) | 3 | 2.01 | 9.02
-42 | 10 | CaCO₃ | 60.2 (allowed difference: 0.02) | 10 | 0.6 | 16.02
+1 | 6 | SO₂ | 36.12 | 6 | 1 | 12.02
+2 | 4 | NH₃ | 24.08 | 4 | 1.5 | 10.02
+3 | 10 | Al₂O₃ | 60.2 | 10 | 0.6 | 16.02
+4 | 6 | C | 36.12 | 6 | 1 | 12.02
+5 | 0.5 | H₂O | 3.01 | 0.5 | 12.04 | 6.52
+6 | 5 | H₂O | 30.1 | 5 | 1.2 | 11.02
+7 | 2 | Al₂O₃ | 12.04 | 2 | 3.01 | 8.02
+8 | 10 | Fe | 60.2 | 10 | 0.6 | 16.02
+9 | 10 | CO₂ | 60.2 | 10 | 0.6 | 16.02
+10 | 4 | S | 24.08 | 4 | 1.5 | 10.02
+11 | 4 | Cl₂ | 24.08 | 4 | 1.5 | 10.02
+12 | 10 | Cl₂ | 60.2 | 10 | 0.6 | 16.02
+13 | 5 | CaCO₃ | 30.1 | 5 | 1.2 | 11.02
+14 | 1.5 | NH₃ | 9.03 | 1.5 | 4.01 | 7.52
+15 | 4 | O₂ | 24.08 | 4 | 1.5 | 10.02
+16 | 2.5 | CaCO₃ | 15.05 | 2.5 | 2.41 | 8.52
+17 | 2 | O₂ | 12.04 | 2 | 3.01 | 8.02
+18 | 2 | Cl₂ | 12.04 | 2 | 3.01 | 8.02
+19 | 5 | N₂ | 30.1 | 5 | 1.2 | 11.02
+20 | 6 | CH₄ | 36.12 | 6 | 1 | 12.02
+21 | 5 | CO₂ | 30.1 | 5 | 1.2 | 11.02
+22 | 10 | S | 60.2 | 10 | 0.6 | 16.02
+23 | 8 | Mg | 48.16 | 8 | 0.75 | 14.02
+24 | 2.5 | N₂ | 15.05 | 2.5 | 2.41 | 8.52
+25 | 2 | Fe | 12.04 | 2 | 3.01 | 8.02
+26 | 2.5 | CO₂ | 15.05 | 2.5 | 2.41 | 8.52
+27 | 0.5 | N₂ | 3.01 | 0.5 | 12.04 | 6.52
+28 | 0.5 | SO₂ | 3.01 | 0.5 | 12.04 | 6.52
+29 | 0.5 | C | 3.01 | 0.5 | 12.04 | 6.52
+30 | 5 | Fe | 30.1 | 5 | 1.2 | 11.02
+31 | 2 | S | 12.04 | 2 | 3.01 | 8.02
+32 | 2.5 | H₂O | 15.05 | 2.5 | 2.41 | 8.52
+33 | 3 | CH₄ | 18.06 | 3 | 2.01 | 9.02
+34 | 2.5 | SO₂ | 15.05 | 2.5 | 2.41 | 8.52
+35 | 1.5 | Mg | 9.03 | 1.5 | 4.01 | 7.52
+36 | 1.5 | CH₄ | 9.03 | 1.5 | 4.01 | 7.52
+37 | 3 | Mg | 18.06 | 3 | 2.01 | 9.02
+38 | 8 | O₂ | 48.16 | 8 | 0.75 | 14.02
+39 | 8 | NH₃ | 48.16 | 8 | 0.75 | 14.02
+40 | 5 | Al₂O₃ | 30.1 | 5 | 1.2 | 11.02
+41 | 3 | C | 18.06 | 3 | 2.01 | 9.02
+42 | 10 | CaCO₃ | 60.2 | 10 | 0.6 | 16.02
 ```
 
 ### Exercise mol-aus-teilchen
@@ -163,48 +163,48 @@ No. | s.n | s.formel | Solution | F1 | F2 | F3
 
 ```
 No. | s.formel | s.teilchen | Solution | F1 | F2
-1 | H₂O | 3.01 | 0.5 mol (allowed difference: 0.02 mol) | 3.01 | 18.12
-2 | CO₂ | 60.2 | 10 mol (allowed difference: 0.02 mol) | 60.2 | 362.4
-3 | Fe | 60.2 | 10 mol (allowed difference: 0.02 mol) | 60.2 | 362.4
-4 | Cl₂ | 60.2 | 10 mol (allowed difference: 0.02 mol) | 60.2 | 362.4
-5 | O₂ | 12.04 | 2 mol (allowed difference: 0.02 mol) | 12.04 | 72.48
-6 | SO₂ | 36.12 | 6 mol (allowed difference: 0.02 mol) | 36.12 | 217.44
-7 | H₂O | 30.1 | 5 mol (allowed difference: 0.02 mol) | 30.1 | 181.2
-8 | Mg | 9.03 | 1.5 mol (allowed difference: 0.02 mol) | 9.03 | 54.36
-9 | CO₂ | 15.05 | 2.5 mol (allowed difference: 0.02 mol) | 15.05 | 90.6
-10 | CH₄ | 9.03 | 1.5 mol (allowed difference: 0.02 mol) | 9.03 | 54.36
-11 | S | 24.08 | 4 mol (allowed difference: 0.02 mol) | 24.08 | 144.96
-12 | CO₂ | 30.1 | 5 mol (allowed difference: 0.02 mol) | 30.1 | 181.2
-13 | C | 3.01 | 0.5 mol (allowed difference: 0.02 mol) | 3.01 | 18.12
-14 | O₂ | 24.08 | 4 mol (allowed difference: 0.02 mol) | 24.08 | 144.96
-15 | N₂ | 15.05 | 2.5 mol (allowed difference: 0.02 mol) | 15.05 | 90.6
-16 | N₂ | 3.01 | 0.5 mol (allowed difference: 0.02 mol) | 3.01 | 18.12
-17 | CH₄ | 36.12 | 6 mol (allowed difference: 0.02 mol) | 36.12 | 217.44
-18 | CaCO₃ | 60.2 | 10 mol (allowed difference: 0.02 mol) | 60.2 | 362.4
-19 | O₂ | 48.16 | 8 mol (allowed difference: 0.02 mol) | 48.16 | 289.92
-20 | S | 12.04 | 2 mol (allowed difference: 0.02 mol) | 12.04 | 72.48
-21 | CH₄ | 18.06 | 3 mol (allowed difference: 0.02 mol) | 18.06 | 108.72
-22 | CaCO₃ | 30.1 | 5 mol (allowed difference: 0.02 mol) | 30.1 | 181.2
-23 | SO₂ | 3.01 | 0.5 mol (allowed difference: 0.02 mol) | 3.01 | 18.12
-24 | Cl₂ | 24.08 | 4 mol (allowed difference: 0.02 mol) | 24.08 | 144.96
-25 | Mg | 18.06 | 3 mol (allowed difference: 0.02 mol) | 18.06 | 108.72
-26 | CaCO₃ | 15.05 | 2.5 mol (allowed difference: 0.02 mol) | 15.05 | 90.6
-27 | NH₃ | 48.16 | 8 mol (allowed difference: 0.02 mol) | 48.16 | 289.92
-28 | C | 18.06 | 3 mol (allowed difference: 0.02 mol) | 18.06 | 108.72
-29 | N₂ | 30.1 | 5 mol (allowed difference: 0.02 mol) | 30.1 | 181.2
-30 | NH₃ | 24.08 | 4 mol (allowed difference: 0.02 mol) | 24.08 | 144.96
-31 | Al₂O₃ | 30.1 | 5 mol (allowed difference: 0.02 mol) | 30.1 | 181.2
-32 | Cl₂ | 12.04 | 2 mol (allowed difference: 0.02 mol) | 12.04 | 72.48
-33 | SO₂ | 15.05 | 2.5 mol (allowed difference: 0.02 mol) | 15.05 | 90.6
-34 | NH₃ | 9.03 | 1.5 mol (allowed difference: 0.02 mol) | 9.03 | 54.36
-35 | Fe | 30.1 | 5 mol (allowed difference: 0.02 mol) | 30.1 | 181.2
-36 | Al₂O₃ | 12.04 | 2 mol (allowed difference: 0.02 mol) | 12.04 | 72.48
-37 | H₂O | 15.05 | 2.5 mol (allowed difference: 0.02 mol) | 15.05 | 90.6
-38 | Mg | 48.16 | 8 mol (allowed difference: 0.02 mol) | 48.16 | 289.92
-39 | S | 60.2 | 10 mol (allowed difference: 0.02 mol) | 60.2 | 362.4
-40 | Fe | 12.04 | 2 mol (allowed difference: 0.02 mol) | 12.04 | 72.48
-41 | C | 36.12 | 6 mol (allowed difference: 0.02 mol) | 36.12 | 217.44
-42 | Al₂O₃ | 60.2 | 10 mol (allowed difference: 0.02 mol) | 60.2 | 362.4
+1 | H₂O | 3.01 | 0.5 mol | 3.01 | 18.12
+2 | CO₂ | 60.2 | 10 mol | 60.2 | 362.4
+3 | Fe | 60.2 | 10 mol | 60.2 | 362.4
+4 | Cl₂ | 60.2 | 10 mol | 60.2 | 362.4
+5 | O₂ | 12.04 | 2 mol | 12.04 | 72.48
+6 | SO₂ | 36.12 | 6 mol | 36.12 | 217.44
+7 | H₂O | 30.1 | 5 mol | 30.1 | 181.2
+8 | Mg | 9.03 | 1.5 mol | 9.03 | 54.36
+9 | CO₂ | 15.05 | 2.5 mol | 15.05 | 90.6
+10 | CH₄ | 9.03 | 1.5 mol | 9.03 | 54.36
+11 | S | 24.08 | 4 mol | 24.08 | 144.96
+12 | CO₂ | 30.1 | 5 mol | 30.1 | 181.2
+13 | C | 3.01 | 0.5 mol | 3.01 | 18.12
+14 | O₂ | 24.08 | 4 mol | 24.08 | 144.96
+15 | N₂ | 15.05 | 2.5 mol | 15.05 | 90.6
+16 | N₂ | 3.01 | 0.5 mol | 3.01 | 18.12
+17 | CH₄ | 36.12 | 6 mol | 36.12 | 217.44
+18 | CaCO₃ | 60.2 | 10 mol | 60.2 | 362.4
+19 | O₂ | 48.16 | 8 mol | 48.16 | 289.92
+20 | S | 12.04 | 2 mol | 12.04 | 72.48
+21 | CH₄ | 18.06 | 3 mol | 18.06 | 108.72
+22 | CaCO₃ | 30.1 | 5 mol | 30.1 | 181.2
+23 | SO₂ | 3.01 | 0.5 mol | 3.01 | 18.12
+24 | Cl₂ | 24.08 | 4 mol | 24.08 | 144.96
+25 | Mg | 18.06 | 3 mol | 18.06 | 108.72
+26 | CaCO₃ | 15.05 | 2.5 mol | 15.05 | 90.6
+27 | NH₃ | 48.16 | 8 mol | 48.16 | 289.92
+28 | C | 18.06 | 3 mol | 18.06 | 108.72
+29 | N₂ | 30.1 | 5 mol | 30.1 | 181.2
+30 | NH₃ | 24.08 | 4 mol | 24.08 | 144.96
+31 | Al₂O₃ | 30.1 | 5 mol | 30.1 | 181.2
+32 | Cl₂ | 12.04 | 2 mol | 12.04 | 72.48
+33 | SO₂ | 15.05 | 2.5 mol | 15.05 | 90.6
+34 | NH₃ | 9.03 | 1.5 mol | 9.03 | 54.36
+35 | Fe | 30.1 | 5 mol | 30.1 | 181.2
+36 | Al₂O₃ | 12.04 | 2 mol | 12.04 | 72.48
+37 | H₂O | 15.05 | 2.5 mol | 15.05 | 90.6
+38 | Mg | 48.16 | 8 mol | 48.16 | 289.92
+39 | S | 60.2 | 10 mol | 60.2 | 362.4
+40 | Fe | 12.04 | 2 mol | 12.04 | 72.48
+41 | C | 36.12 | 6 mol | 36.12 | 217.44
+42 | Al₂O₃ | 60.2 | 10 mol | 60.2 | 362.4
 ```
 
 ### Exercise atome-im-mol
@@ -223,41 +223,41 @@ No. | s.formel | s.teilchen | Solution | F1 | F2
 
 ```
 No. | a.n | a.formel | a.element | a.index | Solution | F1 | F2 | F3
-1 | 4 | H₂SO₄ | O | 4 | 16 mol (allowed difference: 0.001 mol) | 4 | 4 | 8
-2 | 3 | CH₄ | H | 4 | 12 mol (allowed difference: 0.001 mol) | 3 | 4 | 7
-3 | 4 | H₂O | H | 2 | 8 mol (allowed difference: 0.001 mol) | 4 | 2 | 6
-4 | 4 | Na₂O | Na | 2 | 8 mol (allowed difference: 0.001 mol) | 4 | 2 | 6
-5 | 1.5 | H₂S | H | 2 | 3 mol (allowed difference: 0.001 mol) | 1.5 | 2 | 3.5
-6 | 2 | CaCO₃ | O | 3 | 6 mol (allowed difference: 0.001 mol) | 2 | 3 | 5
-7 | 1.5 | Al₂O₃ | Al | 2 | 3 mol (allowed difference: 0.001 mol) | 1.5 | 2 | 3.5
-8 | 5 | N₂ | N | 2 | 10 mol (allowed difference: 0.001 mol) | 5 | 2 | 7
-9 | 5 | Al₂O₃ | Al | 2 | 10 mol (allowed difference: 0.001 mol) | 5 | 2 | 7
-10 | 3 | Al₂O₃ | O | 3 | 9 mol (allowed difference: 0.001 mol) | 3 | 3 | 6
-11 | 3 | CaCl₂ | Cl | 2 | 6 mol (allowed difference: 0.001 mol) | 3 | 2 | 5
-12 | 4 | Fe₂O₃ | Fe | 2 | 8 mol (allowed difference: 0.001 mol) | 4 | 2 | 6
-13 | 3 | C₃H₈ | C | 3 | 9 mol (allowed difference: 0.001 mol) | 3 | 3 | 6
-14 | 0.5 | H₂SO₄ | H | 2 | 1 mol (allowed difference: 0.001 mol) | 0.5 | 2 | 2.5
-15 | 2 | Fe₂O₃ | O | 3 | 6 mol (allowed difference: 0.001 mol) | 2 | 3 | 5
-16 | 5 | H₂S | H | 2 | 10 mol (allowed difference: 0.001 mol) | 5 | 2 | 7
-17 | 4 | SO₂ | O | 2 | 8 mol (allowed difference: 0.001 mol) | 4 | 2 | 6
-18 | 0.5 | H₂O | H | 2 | 1 mol (allowed difference: 0.001 mol) | 0.5 | 2 | 2.5
-19 | 1.5 | CO₂ | O | 2 | 3 mol (allowed difference: 0.001 mol) | 1.5 | 2 | 3.5
-20 | 4 | H₂SO₄ | H | 2 | 8 mol (allowed difference: 0.001 mol) | 4 | 2 | 6
-21 | 0.5 | Na₂O | Na | 2 | 1 mol (allowed difference: 0.001 mol) | 0.5 | 2 | 2.5
-22 | 5 | CO₂ | O | 2 | 10 mol (allowed difference: 0.001 mol) | 5 | 2 | 7
-23 | 4 | O₂ | O | 2 | 8 mol (allowed difference: 0.001 mol) | 4 | 2 | 6
-24 | 0.5 | Fe₂O₃ | Fe | 2 | 1 mol (allowed difference: 0.001 mol) | 0.5 | 2 | 2.5
-25 | 5 | Fe₂O₃ | O | 3 | 15 mol (allowed difference: 0.001 mol) | 5 | 3 | 8
-26 | 3 | Cl₂ | Cl | 2 | 6 mol (allowed difference: 0.001 mol) | 3 | 2 | 5
-27 | 0.5 | C₃H₈ | H | 8 | 4 mol (allowed difference: 0.001 mol) | 0.5 | 8 | 8.5
-28 | 3 | C₃H₈ | H | 8 | 24 mol (allowed difference: 0.001 mol) | 3 | 8 | 11
-29 | 5 | CaCO₃ | O | 3 | 15 mol (allowed difference: 0.001 mol) | 5 | 3 | 8
-30 | 0.5 | O₂ | O | 2 | 1 mol (allowed difference: 0.001 mol) | 0.5 | 2 | 2.5
-31 | 1.5 | H₂SO₄ | O | 4 | 6 mol (allowed difference: 0.001 mol) | 1.5 | 4 | 5.5
-32 | 0.5 | CH₄ | H | 4 | 2 mol (allowed difference: 0.001 mol) | 0.5 | 4 | 4.5
-33 | 3 | NH₃ | H | 3 | 9 mol (allowed difference: 0.001 mol) | 3 | 3 | 6
-34 | 1.5 | N₂ | N | 2 | 3 mol (allowed difference: 0.001 mol) | 1.5 | 2 | 3.5
-35 | 0.5 | SO₂ | O | 2 | 1 mol (allowed difference: 0.001 mol) | 0.5 | 2 | 2.5
+1 | 4 | H₂SO₄ | O | 4 | 16 mol | 4 | 4 | 8
+2 | 3 | CH₄ | H | 4 | 12 mol | 3 | 4 | 7
+3 | 4 | H₂O | H | 2 | 8 mol | 4 | 2 | 6
+4 | 4 | Na₂O | Na | 2 | 8 mol | 4 | 2 | 6
+5 | 1.5 | H₂S | H | 2 | 3 mol | 1.5 | 2 | 3.5
+6 | 2 | CaCO₃ | O | 3 | 6 mol | 2 | 3 | 5
+7 | 1.5 | Al₂O₃ | Al | 2 | 3 mol | 1.5 | 2 | 3.5
+8 | 5 | N₂ | N | 2 | 10 mol | 5 | 2 | 7
+9 | 5 | Al₂O₃ | Al | 2 | 10 mol | 5 | 2 | 7
+10 | 3 | Al₂O₃ | O | 3 | 9 mol | 3 | 3 | 6
+11 | 3 | CaCl₂ | Cl | 2 | 6 mol | 3 | 2 | 5
+12 | 4 | Fe₂O₃ | Fe | 2 | 8 mol | 4 | 2 | 6
+13 | 3 | C₃H₈ | C | 3 | 9 mol | 3 | 3 | 6
+14 | 0.5 | H₂SO₄ | H | 2 | 1 mol | 0.5 | 2 | 2.5
+15 | 2 | Fe₂O₃ | O | 3 | 6 mol | 2 | 3 | 5
+16 | 5 | H₂S | H | 2 | 10 mol | 5 | 2 | 7
+17 | 4 | SO₂ | O | 2 | 8 mol | 4 | 2 | 6
+18 | 0.5 | H₂O | H | 2 | 1 mol | 0.5 | 2 | 2.5
+19 | 1.5 | CO₂ | O | 2 | 3 mol | 1.5 | 2 | 3.5
+20 | 4 | H₂SO₄ | H | 2 | 8 mol | 4 | 2 | 6
+21 | 0.5 | Na₂O | Na | 2 | 1 mol | 0.5 | 2 | 2.5
+22 | 5 | CO₂ | O | 2 | 10 mol | 5 | 2 | 7
+23 | 4 | O₂ | O | 2 | 8 mol | 4 | 2 | 6
+24 | 0.5 | Fe₂O₃ | Fe | 2 | 1 mol | 0.5 | 2 | 2.5
+25 | 5 | Fe₂O₃ | O | 3 | 15 mol | 5 | 3 | 8
+26 | 3 | Cl₂ | Cl | 2 | 6 mol | 3 | 2 | 5
+27 | 0.5 | C₃H₈ | H | 8 | 4 mol | 0.5 | 8 | 8.5
+28 | 3 | C₃H₈ | H | 8 | 24 mol | 3 | 8 | 11
+29 | 5 | CaCO₃ | O | 3 | 15 mol | 5 | 3 | 8
+30 | 0.5 | O₂ | O | 2 | 1 mol | 0.5 | 2 | 2.5
+31 | 1.5 | H₂SO₄ | O | 4 | 6 mol | 1.5 | 4 | 5.5
+32 | 0.5 | CH₄ | H | 4 | 2 mol | 0.5 | 4 | 4.5
+33 | 3 | NH₃ | H | 3 | 9 mol | 3 | 3 | 6
+34 | 1.5 | N₂ | N | 2 | 3 mol | 1.5 | 2 | 3.5
+35 | 0.5 | SO₂ | O | 2 | 1 mol | 0.5 | 2 | 2.5
 ```
 
 ### Exercise gleiche-stoffmenge

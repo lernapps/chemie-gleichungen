@@ -59,10 +59,10 @@ The three steps:
 
 ### Writing formulas correctly
 
-Seven elements occur as molecules of two atoms: H₂, N₂, O₂, F₂, Cl₂, Br₂ and I₂. Write them like this
-when they stand alone. Write metals such as magnesium, and also sulfur and phosphorus, without a small
-number here: Mg, S, P. Take the formula of a compound as it is and do not change it. Only then put numbers
-in front.
+Seven elements occur as molecules of two atoms: hydrogen, nitrogen, oxygen, fluorine, chlorine, bromine and
+iodine. When they stand alone, their symbol gets a small 2. Write metals such as magnesium, and also sulfur
+and phosphorus, without a small number here. Take the formula of a compound as it is and do not change it.
+Only then put numbers in front.
 
 ### From experiment to equation
 
@@ -80,8 +80,8 @@ Now you can go the whole way: observe, write in words, put in formulas, balance.
 
 - Task: The substances stand alone as reactants. How do you write them in the equation?
 - Answer format: match each item on the left with one on the right
-- Solution: oxygen – O₂; nitrogen – N₂; magnesium – Mg; sulfur – S
-- Explanation: Oxygen and nitrogen are made of molecules of two atoms. Magnesium and sulfur are written without a small number.
+- Solution: nitrogen – N₂; bromine – Br₂; lithium – Li; phosphorus – P
+- Explanation: Nitrogen and bromine are made of molecules of two atoms. Lithium and phosphorus are written without a small number.
 - Link: [../?via=tutor#formel-zum-stoff](../?via=tutor#formel-zum-stoff)
 
 ### Exercise gleichung-waehlen

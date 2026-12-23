@@ -59,10 +59,10 @@ Die drei Schritte:
 
 ### Formeln richtig aufschreiben
 
-Sieben Elemente kommen als Moleküle aus zwei Atomen vor: H₂, N₂, O₂, F₂, Cl₂, Br₂ und I₂. So schreibst du
-sie, wenn sie allein stehen. Metalle wie Magnesium und auch Schwefel und Phosphor schreibst du hier ohne
-kleine Zahl: Mg, S, P. Die Formel einer Verbindung übernimmst du und änderst sie nicht. Erst danach setzt du
-Zahlen davor.
+Sieben Elemente kommen als Moleküle aus zwei Atomen vor: Wasserstoff, Stickstoff, Sauerstoff, Fluor, Chlor,
+Brom und Iod. Stehen sie allein, bekommt ihr Zeichen eine kleine 2. Metalle wie Magnesium und auch Schwefel
+und Phosphor schreibst du hier ohne kleine Zahl. Die Formel einer Verbindung übernimmst du und änderst sie
+nicht. Erst danach setzt du Zahlen davor.
 
 ### Vom Versuch zur Gleichung
 
@@ -80,8 +80,8 @@ Damit kannst du den Weg gehen: beobachten, in Worten aufschreiben, Formeln setze
 
 - Aufgabe: Die Stoffe stehen allein als Ausgangsstoff. Wie schreibst du sie in die Gleichung?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Sauerstoff – O₂; Stickstoff – N₂; Magnesium – Mg; Schwefel – S
-- Erklärung: Sauerstoff und Stickstoff bestehen aus Molekülen aus zwei Atomen. Magnesium und Schwefel stehen ohne kleine Zahl.
+- Lösung: Stickstoff – N₂; Brom – Br₂; Lithium – Li; Phosphor – P
+- Erklärung: Stickstoff und Brom bestehen aus Molekülen aus zwei Atomen. Lithium und Phosphor stehen ohne kleine Zahl.
 - Link: [../?via=tutor#formel-zum-stoff](../?via=tutor#formel-zum-stoff)
 
 ### Aufgabe gleichung-waehlen

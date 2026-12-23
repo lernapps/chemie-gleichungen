@@ -73,7 +73,7 @@ both 2 and 3 fit into, which is 6.</li>
 <li>Double everything: 2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O.</li>
 </ol>
 <h3>Hard cases</h3>
-<p>Symbols: Al aluminium, C carbon, Cl chlorine, Fe iron, H hydrogen, N nitrogen, O oxygen.</p>
+<p>Symbols: Al aluminium, C carbon, Cl chlorine, Fe iron, H hydrogen, N nitrogen, O oxygen, P phosphorus.</p>
 <ul>
 <li><p>Exercise <code>koeffizient-methan</code> (below)</p>
 </li>
@@ -106,22 +106,25 @@ both 2 and 3 fit into, which is 6.</li>
 </ul>
 <pre><code>No. | g.gleichung | g.vor | g.loesung | g.zaehlung | Solution | F1 | F2 | F3 | F4 | F5 | F6 | F7 | F8
 1 | C₃H₈ + O₂ → CO₂ + H₂O | CO₂ | C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O | C: 3 = 3, H: 8 = 8, O: 10 = 10 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6 | 7
-2 | Al + HCl → AlCl₃ + H₂ | HCl | 2 Al + 6 HCl → 2 AlCl₃ + 3 H₂ | Al: 2 = 2, H: 6 = 6, Cl: 6 = 6 | 6 | 0 | 12 | 1 | 7 | 5 | 8 | 9 | 10
-3 | NH₃ + O₂ → N₂ + H₂O | O₂ | 4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O | N: 4 = 4, H: 12 = 12, O: 6 = 6 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6 | 7
-4 | CH₄O + O₂ → CO₂ + H₂O | O₂ | 2 CH₄O + 3 O₂ → 2 CO₂ + 4 H₂O | C: 2 = 2, H: 8 = 8, O: 8 = 8 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6 | 7
-5 | C₃H₈ + O₂ → CO₂ + H₂O | H₂O | C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O | C: 3 = 3, H: 8 = 8, O: 10 = 10 | 4 | 2 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+2 | C₃H₈ + O₂ → CO₂ + H₂O | H₂O | C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O | C: 3 = 3, H: 8 = 8, O: 10 = 10 | 4 | 2 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+3 | Al + HCl → AlCl₃ + H₂ | Al | 2 Al + 6 HCl → 2 AlCl₃ + 3 H₂ | Al: 2 = 2, H: 6 = 6, Cl: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
+4 | NH₃ + O₂ → N₂ + H₂O | H₂O | 4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O | N: 4 = 4, H: 12 = 12, O: 6 = 6 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9 | 10
+5 | C₅H₁₂ + O₂ → CO₂ + H₂O | O₂ | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C: 5 = 5, H: 12 = 12, O: 16 = 16 | 8 | 2 | 16 | 1 | 9 | 7 | 10 | 11 | 12
 6 | C₂H₂ + O₂ → CO₂ + H₂O | C₂H₂ | 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O | C: 4 = 4, H: 4 = 4, O: 10 = 10 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
-7 | C₄H₈ + O₂ → CO₂ + H₂O | O₂ | C₄H₈ + 6 O₂ → 4 CO₂ + 4 H₂O | C: 4 = 4, H: 8 = 8, O: 12 = 12 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9 | 10
-8 | C₂H₂ + O₂ → CO₂ + H₂O | O₂ | 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O | C: 4 = 4, H: 4 = 4, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
-9 | C₂H₂ + O₂ → CO₂ + H₂O | CO₂ | 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O | C: 4 = 4, H: 4 = 4, O: 10 = 10 | 4 | 2 | 8 | 1 | 5 | 3 | 6 | 7 | 8
-10 | C₅H₁₂ + O₂ → CO₂ + H₂O | O₂ | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C: 5 = 5, H: 12 = 12, O: 16 = 16 | 8 | 2 | 16 | 1 | 9 | 7 | 10 | 11 | 12
-11 | Al + HCl → AlCl₃ + H₂ | Al | 2 Al + 6 HCl → 2 AlCl₃ + 3 H₂ | Al: 2 = 2, H: 6 = 6, Cl: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
-12 | NH₃ + O₂ → N₂ + H₂O | H₂O | 4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O | N: 4 = 4, H: 12 = 12, O: 6 = 6 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9 | 10
-13 | C₅H₁₂ + O₂ → CO₂ + H₂O | H₂O | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C: 5 = 5, H: 12 = 12, O: 16 = 16 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9 | 10
-14 | C₃H₈ + O₂ → CO₂ + H₂O | O₂ | C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O | C: 3 = 3, H: 8 = 8, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
-15 | Fe₂O₃ + CO → Fe + CO₂ | CO | Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂ | Fe: 2 = 2, C: 3 = 3, O: 6 = 6 | 3 | 0 | 6 | 1 | 4 | 2 | 5 | 6 | 7
-16 | CH₄O + O₂ → CO₂ + H₂O | H₂O | 2 CH₄O + 3 O₂ → 2 CO₂ + 4 H₂O | C: 2 = 2, H: 8 = 8, O: 8 = 8 | 4 | 2 | 8 | 1 | 5 | 3 | 6 | 7 | 8
-17 | NH₃ + O₂ → N₂ + H₂O | NH₃ | 4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O | N: 4 = 4, H: 12 = 12, O: 6 = 6 | 4 | 3 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+7 | C₂H₂ + O₂ → CO₂ + H₂O | O₂ | 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O | C: 4 = 4, H: 4 = 4, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
+8 | Fe + O₂ → Fe₂O₃ | Fe₂O₃ | 4 Fe + 3 O₂ → 2 Fe₂O₃ | Fe: 4 = 4, O: 6 = 6 | 2 | 3 | 4 | 1 | 3 | 1 | 4 | 5 | 6
+9 | Al + HCl → AlCl₃ + H₂ | HCl | 2 Al + 6 HCl → 2 AlCl₃ + 3 H₂ | Al: 2 = 2, H: 6 = 6, Cl: 6 = 6 | 6 | 0 | 12 | 1 | 7 | 5 | 8 | 9 | 10
+10 | NH₃ + O₂ → N₂ + H₂O | NH₃ | 4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O | N: 4 = 4, H: 12 = 12, O: 6 = 6 | 4 | 3 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+11 | P + O₂ → P₂O₅ | P | 4 P + 5 O₂ → 2 P₂O₅ | P: 4 = 4, O: 10 = 10 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+12 | CH₄O + O₂ → CO₂ + H₂O | O₂ | 2 CH₄O + 3 O₂ → 2 CO₂ + 4 H₂O | C: 2 = 2, H: 8 = 8, O: 8 = 8 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6 | 7
+13 | C₄H₈ + O₂ → CO₂ + H₂O | O₂ | C₄H₈ + 6 O₂ → 4 CO₂ + 4 H₂O | C: 4 = 4, H: 8 = 8, O: 12 = 12 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9 | 10
+14 | C₂H₂ + O₂ → CO₂ + H₂O | CO₂ | 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O | C: 4 = 4, H: 4 = 4, O: 10 = 10 | 4 | 2 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+15 | Al + Cl₂ → AlCl₃ | Al | 2 Al + 3 Cl₂ → 2 AlCl₃ | Al: 2 = 2, Cl: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
+16 | C₃H₈ + O₂ → CO₂ + H₂O | O₂ | C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O | C: 3 = 3, H: 8 = 8, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
+17 | C₅H₁₂ + O₂ → CO₂ + H₂O | H₂O | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C: 5 = 5, H: 12 = 12, O: 16 = 16 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9 | 10
+18 | NH₃ + O₂ → N₂ + H₂O | O₂ | 4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O | N: 4 = 4, H: 12 = 12, O: 6 = 6 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6 | 7
+19 | CH₄O + O₂ → CO₂ + H₂O | H₂O | 2 CH₄O + 3 O₂ → 2 CO₂ + 4 H₂O | C: 2 = 2, H: 8 = 8, O: 8 = 8 | 4 | 2 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+20 | Fe₂O₃ + CO → Fe + CO₂ | CO | Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂ | Fe: 2 = 2, C: 3 = 3, O: 6 = 6 | 3 | 0 | 6 | 1 | 4 | 2 | 5 | 6 | 7
 </code></pre>
 <h3>Exercise zettel-kuerzen</h3>
 <ul>

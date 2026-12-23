@@ -111,7 +111,7 @@ Magnesium ist ein Metall. Sein Zeichen ist Mg, ohne kleine Zahl.
 
 ### Selbst ausgleichen
 
-Zeichen: Al Aluminium, Cl Chlor, Fe Eisen, Li Lithium, N Stickstoff, Na Natrium, O Sauerstoff, P Phosphor.
+Zeichen: Cl Chlor, Cu Kupfer, Fe Eisen, H Wasserstoff, Li Lithium, Mg Magnesium, N Stickstoff, Na Natrium, O Sauerstoff.
 
 - Aufgabe `koeffizient-finden` (unten)
 
@@ -192,14 +192,13 @@ Nr. | n | g.formel | g.element | g.index | Lösung | F1 | F2 | F3
 
 ```
 Nr. | g.gleichung | g.vor | g.loesung | g.zaehlung | Lösung | F1 | F2 | F3 | F4 | F5 | F6 | F7 | F8
-1 | Al + Cl₂ → AlCl₃ | Al | 2 Al + 3 Cl₂ → 2 AlCl₃ | Al: 2 = 2, Cl: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
-2 | Fe + O₂ → Fe₃O₄ | Fe | 3 Fe + 2 O₂ → Fe₃O₄ | Fe: 3 = 3, O: 4 = 4 | 3 | 0 | 6 | 1 | 4 | 2 | 5 | 6 | 7
-3 | P + O₂ → P₂O₅ | O₂ | 4 P + 5 O₂ → 2 P₂O₅ | P: 4 = 4, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
-4 | Li + N₂ → Li₃N | Li₃N | 6 Li + N₂ → 2 Li₃N | Li: 6 = 6, N: 2 = 2 | 2 | 3 | 4 | 1 | 3 | 1 | 4 | 5 | 6
-5 | Li + O₂ → Li₂O | Li | 4 Li + O₂ → 2 Li₂O | Li: 4 = 4, O: 2 = 2 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
-6 | Fe + O₂ → Fe₂O₃ | Fe | 4 Fe + 3 O₂ → 2 Fe₂O₃ | Fe: 4 = 4, O: 6 = 6 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
-7 | Fe + O₂ → Fe₂O₃ | O₂ | 4 Fe + 3 O₂ → 2 Fe₂O₃ | Fe: 4 = 4, O: 6 = 6 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6 | 7
-8 | Li + N₂ → Li₃N | Li | 6 Li + N₂ → 2 Li₃N | Li: 6 = 6, N: 2 = 2 | 6 | 0 | 12 | 1 | 7 | 5 | 8 | 9 | 10
+1 | Fe + O₂ → Fe₃O₄ | O₂ | 3 Fe + 2 O₂ → Fe₃O₄ | Fe: 3 = 3, O: 4 = 4 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
+2 | Mg + N₂ → Mg₃N₂ | Mg | 3 Mg + N₂ → Mg₃N₂ | Mg: 3 = 3, N: 2 = 2 | 3 | 0 | 6 | 1 | 4 | 2 | 5 | 6 | 7
+3 | Fe + O₂ → Fe₃O₄ | Fe | 3 Fe + 2 O₂ → Fe₃O₄ | Fe: 3 = 3, O: 4 = 4 | 3 | 0 | 6 | 1 | 4 | 2 | 5 | 6 | 7
+4 | Li + O₂ → Li₂O | Li | 4 Li + O₂ → 2 Li₂O | Li: 4 = 4, O: 2 = 2 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+5 | Cu + O₂ → Cu₂O | Cu | 4 Cu + O₂ → 2 Cu₂O | Cu: 4 = 4, O: 2 = 2 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+6 | Li + N₂ → Li₃N | Li₃N | 6 Li + N₂ → 2 Li₃N | Li: 6 = 6, N: 2 = 2 | 2 | 3 | 4 | 1 | 3 | 1 | 4 | 5 | 6
+7 | Li + N₂ → Li₃N | Li | 6 Li + N₂ → 2 Li₃N | Li: 6 = 6, N: 2 = 2 | 6 | 0 | 12 | 1 | 7 | 5 | 8 | 9 | 10
 ```
 
 ### Aufgabe koeffizient-ammoniak
