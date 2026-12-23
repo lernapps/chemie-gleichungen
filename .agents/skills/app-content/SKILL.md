@@ -39,6 +39,13 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
 - Kapitel `mol`: Daten in `src/data/mol-*.yaml`; Atommassen zuerst auf eine Nachkommastelle runden, 6,02 · 10²³ je mol;
   Übungen gestuft (erst ein Schritt, dann der ganze Weg), jede Zahlenaufgabe mit `unit` und Prüfsatz.
 
+- Einstiege holen ab (regeln.md Nachtrag 4; `git show origin/vorgaben:konzepte/epic/einstieg.md`), de und en: Welt →
+  Rolle → Ding → Frage, jeder Satz baut auf dem davor auf, Neues erst einführen. Erste Lernseite
+  (`reaktionsgleichungen`): alle Schritte, drei bis fünf kurze Sätze; Kapitelanfang und Folgeseite: ein bis zwei Sätze,
+  die ans Bekannte anknüpfen und auch ohne Vorseite Ort und Rolle nennen. Welt der App: Chemielabor oder Chemieraum,
+  du schaust der Lehrkraft zu. `recap` ohne Welt und Rolle; Gefahrenhinweise bleiben beim Versuch; kein Ergebnis einer
+  Vermutung verraten.
+
 ## Terminology
 
 - de und en vollständig; „du“/„you“. Kurze Sätze, starke Verben, ein Gedanke je Absatz; weil, deshalb, trotzdem.

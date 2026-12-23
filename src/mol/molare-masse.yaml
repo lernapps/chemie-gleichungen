@@ -12,11 +12,16 @@ blocks:
       - type: text
         text:
           de: |
-            Auf dem Tisch liegen zwei Portionen: 10 g Eisen (grau) und 10 g Schwefel (gelb). Beide wiegen gleich viel.
-            Wo stecken mehr Atome? Rate erst, dann rechne.
+            Im Chemielabor wiegt man Stoffe in Gramm, ihre winzigen Teilchen zählt man aber in riesigen Päckchen, dem Mol.
+            Auf deinem Labortisch liegen zwei Portionen, also abgewogene Mengen: 10 g Eisen (grau) und 10 g Schwefel (gelb).
+
+            Beide wiegen gleich viel. Wo stecken mehr Atome? Rate erst, dann rechne.
           en: |
-            There are two portions on the table: 10 g of iron (grey) and 10 g of sulfur (yellow). Both weigh the same.
-            Which one holds more atoms? Guess first, then work it out.
+            In a chemistry lab you weigh substances in grams, but you count their tiny particles in huge packets, the mole.
+            On your lab bench there are two portions, that is, weighed amounts: 10 g of iron (grey) and 10 g of sulfur
+            (yellow).
+
+            Both weigh the same. Which one holds more atoms? Guess first, then work it out.
   - type: section
     id: modell
     title: { de: Die Masse eines Mols, en: The mass of one mole }
