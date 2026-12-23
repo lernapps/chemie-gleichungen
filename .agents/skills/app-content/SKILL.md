@@ -35,6 +35,8 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
   Ungenutztes. Fremde Komponenten (C-01, C-02, C-03) nicht nachbauen: Stelle offen lassen, in `PLAN.md` notieren.
 - `recap`-Seite: kurz, `self-test`, höchstens zwei Aufgaben, nennt jeden Baustein beim Namen.
 - Kein `scope`, keine `open-task`.
+- Kapitel `mol`: Daten in `src/data/mol-*.yaml`; Atommassen zuerst auf eine Nachkommastelle runden, 6,02 · 10²³ je mol;
+  Übungen gestuft (erst ein Schritt, dann der ganze Weg), jede Zahlenaufgabe mit `unit` und Prüfsatz.
 
 ## Terminology
 
@@ -53,7 +55,7 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
 - Fehlvorstellungen sind die Ablenker (Index geändert, Index mit Zahl davor verwechselt, Stoff verschwindet beim
   Verbrennen, Teilchen wachsen, Luft zwischen Teilchen).
 - Richtige Option an wechselnden Stellen; `ordering` ohne Zahlen. Rückmeldung nennt Fehler und Weg, nie das Ergebnis.
-- Zahlenfelder lesen Komma, „+6“, „−2“ (U+2212) und Einheit dahinter. Rechnen mit `masse` aus `elemente.yaml`, Rundung
+- Zahlenfelder lesen Komma, „+6“, „−2“ (U+2212) und die Einheit dahinter (nur mit `unit: { de, en }`). Rechnen mit `masse` aus `elemente.yaml`, Rundung
   nennen.
 - Keine eigene Übungskomponente: Komponenten zeigen, geübt wird mit Blöcken. Ausgleichen und Rechnen: `generated` mit
   einer gesuchten Zahl, Daten in `src/data/` (`gleichungen*.yaml`, `wortgleichungen.yaml`, `formeln.yaml`), an anderen Gleichungen als in Anzeige
@@ -63,6 +65,7 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
 ## Figures
 
 - `AtomBilanzAnzeige` (C-04, `src/components/`): Teilchen und Zählleiste; Aufruf und Texte: `src/reaktionen/reaktionsgleichungen.yaml`. Farben aus `elementfarben.yaml`; nie nur Farbe.
+  Mit `molar` gibt es die Päckchen-Ansicht (`src/mol/massen-berechnen.yaml`).
 - `VersuchAnzeige` (C-02, Kopie, Herkunft im Dateikopf): Versuch in Schritten; der Satz nennt nur, was man sieht.
 - Sonst selbst gezeichnete SVG oder frei lizenziert mit Nachweis; lesbar bei 360 px und im Dunkeln; `alt` und `caption`.
 

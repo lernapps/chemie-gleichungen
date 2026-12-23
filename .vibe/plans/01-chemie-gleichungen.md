@@ -65,8 +65,10 @@ Selbst geöffnet:
 - Serlo Chemie (https://de.serlo.org/chemie): Übersicht erreichbar, keine Artikel gelesen.
 
 Nachtrag Musterseite (2026-12-23): Wikipedia „Wasserstoff“ (Verbrennung liefert Wasser) und „Knallgasprobe“ (Anfang);
-GESTIS 007010 Wasserstoff (H220, H280, Explosionsgrenzen). Das Beschlagen des Glases steht in keiner dieser Stellen
-wörtlich: ungeprüft. Sicherheit zu Magnesium: ungeprüft (die Seite gibt keine Versuchsanleitung).
+
+Wasserstoff-Gefahren belegt mit dem Sicherheitsdatenblatt (Carbo, V4.2), Blendgefahr beim Magnesium mit RiSU 2023
+(II – 2.4.2, II – 4.3). Das Beschlagen des Glases steht in keiner dieser Stellen
+wörtlich: ungeprüft. Die Seite gibt keine Versuchsanleitung.
 
 Nicht geprüft: Wikipedia „Molare Masse“ und „Magnesiumoxid“ (HTTP 429), Lehrpläne der Länder (nur die Vermerke der
 Karte), GESTIS (vor jedem Sicherheitshinweis zu öffnen), Stoffwerte aus `daten/stoffe.yaml` (vor Nutzung zu prüfen).

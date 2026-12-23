@@ -1,0 +1,263 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Molare Masse, en: Molar mass }
+description:
+  de: Aus dem Periodensystem liest du, wie viel ein Mol wiegt. Damit rechnest du Masse, Stoffmenge und Teilchenzahl um.
+  en: The periodic table tells you what one mole weighs. With it you convert mass, amount and number of particles.
+competencies: [stoffmenge-und-molare-masse]
+blocks:
+  - type: section
+    id: beobachtung
+    title: { de: "Gleiche Masse, gleich viele Atome?", en: "Same mass, same number of atoms?" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf dem Tisch liegen zwei Portionen: 10 g Eisen (grau) und 10 g Schwefel (gelb). Beide wiegen gleich viel.
+            Wo stecken mehr Atome? Rate erst, dann rechne.
+          en: |
+            There are two portions on the table: 10 g of iron (grey) and 10 g of sulfur (yellow). Both weigh the same.
+            Which one holds more atoms? Guess first, then work it out.
+  - type: section
+    id: modell
+    title: { de: Die Masse eines Mols, en: The mass of one mole }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Jedes Element hat eine Atommasse in u. Wiegt ein Atom 12 u, dann wiegt ein Mol davon 12 g. Die Zahl bleibt, nur
+            die Einheit wechselt. Das ist die molare Masse M in g/mol.
+
+            **Das siehst du:** ein Periodensystem mit den Atommassen in u. **Das bedienst du:** Tippe auf ein Element und
+            lies unten seine Masse. Eisen und Kupfer findest du, wenn du „Mit Nebengruppen“ wählst.
+          en: |
+            Every element has an atomic mass in u. If one atom weighs 12 u, one mole of them weighs 12 g. The number stays,
+            only the unit changes. That is the molar mass M in g/mol.
+
+            **What you see:** a periodic table with the atomic masses in u. **What you do:** tap an element and read its
+            mass below. You find iron and copper if you choose “With transition groups”.
+      - type: vue-component
+        id: periodensystem
+        component: PeriodensystemAnzeige
+        props:
+          elemente: { data: elemente }
+          sichten: [masse]
+          nebengruppen: zuschaltbar
+          auswahl: C
+          texte:
+            tafel: { de: Periodensystem, en: Periodic table }
+            hinweis: { de: Wähle ein Element., en: Choose an element. }
+            nummer: { de: Nummer, en: Number }
+            periode: { de: "Periode {n}", en: "Period {n}" }
+            hauptgruppe: { de: "Hauptgruppe {n}", en: "Main group {n}" }
+            nebengruppe: { de: Nebengruppe, en: Transition group }
+            ohne: { de: ohne Wert, en: no value }
+            komma: { de: ",", en: "." }
+            metall: { de: Metall, en: Metal }
+            nichtmetall: { de: Nichtmetall, en: Non-metal }
+            grenzfall: { de: Halbmetall, en: Metalloid }
+            unbekannt: { de: unbekannt, en: unknown }
+            gruppenFrage: { de: Welche Elemente?, en: Which elements? }
+            nurHaupt: { de: Hauptgruppen, en: Main groups }
+            mitNeben: { de: Mit Nebengruppen, en: With transition groups }
+            waehlen: { de: Element wählen, en: Choose an element }
+            masseName: { de: "Atommasse", en: "Atomic mass" }
+        nojs:
+          de: "Periodensystem mit Atommassen in u, zum Beispiel: H 1,0; C 12,0; N 14,0; O 16,0; Na 23,0; Mg 24,3; Al 27,0; S 32,1; Cl 35,5; Ca 40,1; Fe 55,8 (gerundet auf eine Nachkommastelle)."
+          en: "Periodic table with atomic masses in u, for example: H 1.0; C 12.0; N 14.0; O 16.0; Na 23.0; Mg 24.3; Al 27.0; S 32.1; Cl 35.5; Ca 40.1; Fe 55.8 (rounded to one decimal place)."
+      - type: definition
+        term: { de: Molare Masse, en: Molar mass }
+        explanation:
+          de: Die molare Masse M sagt, wie viele Gramm ein Mol eines Stoffes wiegt. Einheit g/mol. Bei Elementen hat sie denselben Zahlenwert wie die Atommasse in u.
+          en: The molar mass M says how many grams one mole of a substance weighs. Unit g/mol. For elements it has the same number as the atomic mass in u.
+      - type: example
+        title: { de: "Beispiel: Wasser", en: "Example: water" }
+        blocks:
+          - type: text
+            text:
+              de: |
+                H₂O hat 2 H-Atome und 1 O-Atom. Jede Atommasse rundest du zuerst auf eine Nachkommastelle und zählst dann so
+                oft, wie die kleine Zahl sagt: M = 2 · 1,0 g/mol + 16,0 g/mol = 18,0 g/mol.
+              en: |
+                H₂O has 2 H atoms and 1 O atom. First round each atomic mass to one decimal, then count it as often as the
+                small number says: M = 2 × 1.0 g/mol + 16.0 g/mol = 18.0 g/mol.
+  - type: section
+    id: regel
+    title: { de: Die Brücke zwischen Masse und Stoffmenge, en: The bridge between mass and amount }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Ein Mol wiegt M Gramm. Deshalb wiegen n Mol n-mal so viel:
+          en: |
+            One mole weighs M grams. So n moles weigh n times as much:
+      - type: formula
+        formula: 'm = n \cdot M'
+      - type: text
+        text:
+          de: |
+            Hier ist m die Masse in g. Suchst du die Stoffmenge, stellst du um: n = m : M.
+          en: |
+            Here m is the mass in g. If you want the amount, rearrange: n = m ÷ M.
+  - type: section
+    id: uebung
+    title: { de: Selbst umrechnen, en: Convert it yourself }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Runde jede Atommasse zuerst auf eine Nachkommastelle. Das Ergebnis rundest du auf höchstens zwei
+            Nachkommastellen. Fang oben an: erst M, dann m, dann n, zuletzt die Teilchen.
+          en: |
+            First round each atomic mass to one decimal place. Round your result to at most two decimal places. Start at
+            the top: first M, then m, then n, last the particles.
+      - type: generated
+        id: molare-masse-bestimmen
+        given:
+          s: { pick: 1, from: { data: mol-formeln } }
+        task:
+          text:
+            de: "Wie groß ist die molare Masse M von {{s.formel}} in g/mol? Prüfe: Hast du jedes Atom gezählt?"
+            en: "What is the molar mass M of {{s.formel}} in g/mol? Check: did you count every atom?"
+        answer:
+          {
+            value: "s.molar",
+            compare: { number: { unit: { de: "g/mol", en: "g/mol" }, format: decimal, decimals: 1, tolerance: 0.15 } },
+          }
+        mistakes:
+          - value: "s.ohneIndex"
+            message:
+              de: Du hast jede Atomart nur einmal gezählt. Die kleine Zahl sagt, wie oft sie vorkommt.
+              en: You counted each kind of atom only once. The small number says how often it occurs.
+          - value: "s.atome"
+            message:
+              de: Das ist die Zahl der Atome. Gefragt sind ihre Massen aus dem Periodensystem.
+              en: That is the number of atoms. The question is about their masses from the periodic table.
+        hint:
+          de: Schreibe jede Atomart auf, ihre Masse daneben und wie oft sie vorkommt. Addiere dann.
+          en: Write down each kind of atom, its mass next to it and how often it occurs. Then add.
+        steps:
+          - de: "M({{s.formel}}) = {{answer}} g/mol."
+            en: "M({{s.formel}}) = {{answer}} g/mol."
+      - type: generated
+        id: masse-aus-mol
+        given:
+          p: { pick: 1, from: { data: mol-portionen } }
+        task:
+          text:
+            de: "Wie viel Gramm wiegen {{p.n}} mol {{p.formel}}? M = {{p.molar}} g/mol. Prüfe: Mehr Mol wiegen mehr."
+            en: "How many grams do {{p.n}} mol of {{p.formel}} weigh? M = {{p.molar}} g/mol. Check: more moles weigh more."
+        answer:
+          {
+            value: "p.m",
+            compare: { number: { unit: { de: "g", en: "g" }, format: decimal, decimals: 2, tolerance: 0.05 } },
+          }
+        mistakes:
+          - value: "p.molarDurchN"
+            message:
+              de: Du hast geteilt. Mehr Mol wiegen mehr, nicht weniger.
+              en: You divided. More moles weigh more, not less.
+          - value: "p.nPlusM"
+            message:
+              de: Jedes Mol wiegt M Gramm. Deshalb wird nicht addiert.
+              en: Every mole weighs M grams. So you do not add.
+          - value: "p.molar"
+            message:
+              de: Das ist die Masse von 1 mol. Du hast eine andere Stoffmenge.
+              en: That is the mass of 1 mol. You have a different amount.
+        hint:
+          de: "Nutze m = n · M."
+          en: "Use m = n × M."
+        steps:
+          - de: "m = {{p.n}} mol · {{p.molar}} g/mol = {{answer}} g."
+            en: "m = {{p.n}} mol × {{p.molar}} g/mol = {{answer}} g."
+      - type: generated
+        id: mol-aus-masse
+        given:
+          p: { pick: 1, from: { data: mol-portionen } }
+        task:
+          text:
+            de: "{{p.m}} g {{p.formel}} mit M = {{p.molar}} g/mol: Wie groß ist die Stoffmenge in mol? Prüfe: Deine Zahl mal M muss die Masse ergeben."
+            en: "{{p.m}} g of {{p.formel}} with M = {{p.molar}} g/mol: what is the amount of substance in mol? Check: your number times M must give the mass."
+        answer:
+          {
+            value: "p.n",
+            compare: { number: { unit: { de: "mol", en: "mol" }, format: decimal, decimals: 2, tolerance: 0.01 } },
+          }
+        mistakes:
+          - value: "p.mMalM"
+            message:
+              de: Du hast malgenommen. Frage dich, wie oft ein Mol in die Masse passt.
+              en: You multiplied. Ask how often one mole fits into the mass.
+          - value: "p.m"
+            message:
+              de: Das ist die Masse in g. Gefragt ist die Stoffmenge in mol.
+              en: That is the mass in g. The question is the amount in mol.
+          - value: "p.molarDurchM"
+            message:
+              de: Du hast die Brüche vertauscht. Teile die Masse durch die molare Masse, nicht umgekehrt.
+              en: You swapped the fraction. Divide the mass by the molar mass, not the other way round.
+        hint:
+          de: "n = m : M. Die Einheit g kürzt sich weg."
+          en: "n = m ÷ M. The unit g cancels."
+        steps:
+          - de: "n = {{p.m}} g : {{p.molar}} g/mol = {{answer}} mol."
+            en: "n = {{p.m}} g ÷ {{p.molar}} g/mol = {{answer}} mol."
+      - type: generated
+        id: teilchen-aus-masse
+        given:
+          p: { pick: 1, from: { data: mol-portionen } }
+        task:
+          text:
+            de: "Zwei Schritte: Wie viele Teilchen stecken in {{p.m}} g {{p.formel}} (M = {{p.molar}} g/mol)? Gib die Zahl vor · 10²³ an und rechne mit 6,02 · 10²³ je mol. Rechne in zwei Zeilen: erst Mol, dann Teilchen."
+            en: "Two steps: how many particles are in {{p.m}} g of {{p.formel}} (M = {{p.molar}} g/mol)? Give the number in front of × 10²³ and use 6.02 × 10²³ per mol. Work in two lines: moles first, then particles."
+        answer: { value: "p.teilchen", compare: { number: { format: decimal, decimals: 2, tolerance: 0.02 } } }
+        mistakes:
+          - value: "p.n"
+            message:
+              de: Das ist die Stoffmenge, der erste Schritt. Jetzt fehlt der Weg zu den Teilchen.
+              en: That is the amount, the first step. The step to the particles is still missing.
+          - value: "p.mMalNA"
+            message:
+              de: Du hast die Masse direkt mit 6,02 multipliziert. Rechne zuerst in Mol um.
+              en: You multiplied the mass directly by 6.02. Convert to moles first.
+        hint:
+          de: "Erst n = m : M, dann Teilchen = n · 6,02 · 10²³."
+          en: "First n = m ÷ M, then particles = n × 6.02 × 10²³."
+        steps:
+          - de: "n = {{p.m}} g : {{p.molar}} g/mol = {{p.n}} mol."
+            en: "n = {{p.m}} g ÷ {{p.molar}} g/mol = {{p.n}} mol."
+          - de: "{{p.n}} · 6,02 · 10²³ = {{answer}} · 10²³ Teilchen."
+            en: "{{p.n}} × 6.02 × 10²³ = {{answer}} × 10²³ particles."
+      - type: single-choice
+        id: gleiche-masse
+        text:
+          de: "10 g Eisen und 10 g Schwefel: Wo stecken mehr Atome?"
+          en: "10 g of iron and 10 g of sulfur: which holds more atoms?"
+        options:
+          - text:
+              { de: "Im Eisen, weil Eisen-Atome schwerer sind.", en: "In the iron, because iron atoms are heavier." }
+            correct: false
+            info:
+              de: Schwerere Atome bedeuten bei gleicher Masse weniger Atome. Vergleiche die molaren Massen.
+              en: Heavier atoms mean fewer atoms for the same mass. Compare the molar masses.
+          - text:
+              {
+                de: "In beiden gleich viele, weil die Masse gleich ist.",
+                en: "Both the same, because the mass is equal.",
+              }
+            correct: false
+            info:
+              de: "Gleiche Masse heißt nicht gleich viele Teilchen. Rechne n = m : M."
+              en: "Equal mass does not mean equally many particles. Work out n = m ÷ M."
+          - text:
+              {
+                de: "Im Schwefel, weil ein Schwefel-Atom leichter ist.",
+                en: "In the sulfur, because a sulfur atom is lighter.",
+              }
+            correct: true
+            info:
+              de: Die kleinere molare Masse ergibt bei gleicher Masse mehr Mol.
+              en: The smaller molar mass gives more moles for the same mass.
+        explanation:
+          de: "Eisen: 10 g : 55,8 g/mol ≈ 0,18 mol. Schwefel: 10 g : 32,1 g/mol ≈ 0,31 mol. Im Schwefel sind also mehr Atome."
+          en: "Iron: 10 g ÷ 55.8 g/mol ≈ 0.18 mol. Sulfur: 10 g ÷ 32.1 g/mol ≈ 0.31 mol. So the sulfur holds more atoms."

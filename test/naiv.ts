@@ -34,3 +34,20 @@ export function naivAufstellen(task: Task): number[] {
   const alle = indizes(String(g["produkt"]));
   return [Math.max(1, ...alle), alle[0] ?? 1, 1];
 }
+
+// Chapter mol. The naive answers: numbers that stand in the task, their sum, or a fixed number.
+const zahlen = (task: Task, name: string, felder: string[]): number[] =>
+  felder.map((feld) => Number((task.values[name] as Felder)[feld]));
+
+export const naivMol: Record<string, (task: Task) => number[]> = {
+  "teilchen-aus-mol": (t) => [...zahlen(t, "s", ["n", "plusNA"]), 6.02],
+  "mol-aus-teilchen": (t) => [...zahlen(t, "s", ["teilchen"]), 6.02, 1],
+  "atome-im-mol": (t) => zahlen(t, "a", ["n", "index", "summe"]),
+  "molare-masse-bestimmen": (t) => zahlen(t, "s", ["atome", "ohneIndex"]),
+  "masse-aus-mol": (t) => zahlen(t, "p", ["n", "molar", "nPlusM"]),
+  "mol-aus-masse": (t) => [...zahlen(t, "p", ["m", "molar"]), 1],
+  "teilchen-aus-masse": (t) => [...zahlen(t, "p", ["m", "mMalNA"]), 6.02],
+  "schritt-stoffmenge": (t) => [...zahlen(t, "g", ["m1", "molarGeg"]), 1],
+  "schritt-verhaeltnis": (t) => zahlen(t, "g", ["n1", "a", "b"]),
+  "masse-berechnen": (t) => zahlen(t, "g", ["m1", "massenVerh", "molarGes"]),
+};

@@ -1,0 +1,17 @@
+# Formulas of molare-masse: M from atomic masses rounded to one decimal; ohneIndex: small numbers ignored (mistake).
+- { "formel": "H₂O", "molar": 18, "ohneIndex": 17, "atome": 3 }
+- { "formel": "CO₂", "molar": 44, "ohneIndex": 28, "atome": 3 }
+- { "formel": "NH₃", "molar": 17, "ohneIndex": 15, "atome": 4 }
+- { "formel": "CH₄", "molar": 16, "ohneIndex": 13, "atome": 5 }
+- { "formel": "O₂", "molar": 32, "ohneIndex": 16, "atome": 2 }
+- { "formel": "N₂", "molar": 28, "ohneIndex": 14, "atome": 2 }
+- { "formel": "Cl₂", "molar": 71, "ohneIndex": 35.5, "atome": 2 }
+- { "formel": "SO₂", "molar": 64.1, "ohneIndex": 48.1, "atome": 3 }
+- { "formel": "Al₂O₃", "molar": 102, "ohneIndex": 43, "atome": 5 }
+- { "formel": "Fe₂O₃", "molar": 159.6, "ohneIndex": 71.8, "atome": 5 }
+- { "formel": "CaCl₂", "molar": 111.1, "ohneIndex": 75.6, "atome": 3 }
+- { "formel": "Na₂O", "molar": 62, "ohneIndex": 39, "atome": 3 }
+- { "formel": "H₂S", "molar": 34.1, "ohneIndex": 33.1, "atome": 3 }
+- { "formel": "C₃H₈", "molar": 44, "ohneIndex": 13, "atome": 11 }
+- { "formel": "H₂SO₄", "molar": 98.1, "ohneIndex": 49.1, "atome": 7 }
+- { "formel": "CaCO₃", "molar": 100.1, "ohneIndex": 68.1, "atome": 5 }

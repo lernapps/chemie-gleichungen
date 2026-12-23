@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Das brauchst du hier, en: What you need here }
+recap: [chemie/massenerhaltung, chemie/formeln-von-verbindungen]
+recapTitles:
+  chemie/massenerhaltung: { de: Massenerhaltung, en: Conservation of mass }
+  chemie/formeln-von-verbindungen: { de: Formeln von Verbindungen, en: Formulas of compounds }
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon?
+
+        - Ich kann mit einem Versuch zeigen und erklären, dass bei einer Reaktion die Gesamtmasse gleich bleibt.
+        - Ich kann die Formel einer Verbindung lesen und die Atome zählen.
+
+        Zur Erinnerung: Bei einer Reaktion verschwindet kein Atom, und keines kommt dazu. Deshalb wiegen die Produkte
+        zusammen so viel wie die Ausgangsstoffe zusammen. Entweicht ein Gas, wiegt nur das, was noch auf der Waage
+        liegt, weniger. In einer Formel zeigt die kleine Zahl, wie viele Atome dieser Art dazugehören: CO₂ hat 1 C-Atom
+        und 2 O-Atome.
+      en: |
+        Can you do this already?
+
+        - I can show and explain with an experiment that the total mass stays the same in a reaction.
+        - I can read the formula of a compound and count the atoms.
+
+        As a reminder: in a reaction no atom disappears and none is added. So the products together weigh as much as the
+        reactants together. If a gas escapes, only what is still on the balance weighs less. In a formula the small
+        number shows how many atoms of this kind belong to it: CO₂ has 1 C atom and 2 O atoms.
+  - type: self-test
+    question:
+      de: Eisen reagiert mit Schwefel zu Eisensulfid. Nichts entweicht. Aus 56 g Eisen und 32 g Schwefel entsteht wie viel Eisensulfid?
+      en: Iron reacts with sulfur to form iron sulfide. Nothing escapes. How much iron sulfide forms from 56 g of iron and 32 g of sulfur?
+    options:
+      - text: { de: "24 g, weil sich die Stoffe verbrauchen", en: "24 g, because the substances are used up" }
+        correct: false
+        info:
+          de: Verbrauchen heißt nicht verschwinden. Die Atome sind alle noch da.
+          en: Used up does not mean gone. All atoms are still there.
+      - text: { de: "56 g, weil das Eisen mehr wiegt", en: "56 g, because the iron weighs more" }
+        correct: false
+        info:
+          de: Auch der Schwefel steckt im Produkt. Seine Masse zählt mit.
+          en: The sulfur is in the product too. Its mass counts.
+      - text: { de: "88 g, weil alle Atome im Produkt stecken", en: "88 g, because all atoms are in the product" }
+        correct: true
+        info:
+          de: Die Atome ordnen sich nur neu. Ihre Massen bleiben zusammen erhalten.
+          en: The atoms only rearrange. Their masses together are conserved.
+  - type: self-test
+    question:
+      de: Wie viele O-Atome hat ein Teilchen der Formel Al₂O₃?
+      en: How many O atoms does a particle with the formula Al₂O₃ have?
+    options:
+      - text: { de: "3", en: "3" }
+        correct: true
+        info:
+          de: Die kleine Zahl 3 steht hinter dem O.
+          en: The small number 3 stands after the O.
+      - text: { de: "2", en: "2" }
+        correct: false
+        info:
+          de: Diese kleine Zahl gehört zum Atom davor, also zu Al.
+          en: That small number belongs to the atom before it, Al.
+      - text: { de: "5", en: "5" }
+        correct: false
+        info:
+          de: Gefragt sind nur die O-Atome, nicht alle Atome.
+          en: Only the O atoms are asked, not all atoms.

@@ -1,0 +1,337 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Massen berechnen, en: Calculating masses }
+description:
+  de: Aus der Gleichung wird ein Rechenweg in drei Schritten. So berechnest du, welche Massen reagieren.
+  en: The equation becomes a calculation in three steps. This is how you work out which masses react.
+competencies: [stoechiometrische-berechnung]
+blocks:
+  - type: section
+    id: beobachtung
+    title: { de: Das Pulver wird leichter, en: The powder gets lighter }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Lehrkraft erhitzt Natron (Natriumhydrogencarbonat), ein weißes Pulver aus dem Küchenschrank, lange und
+            kräftig. Wohin die Masse geht, siehst du nicht.
+
+            **Das siehst du:** Natron auf der Waage, vorher und nachher. **Das bedienst du:** „Zurück“ und „Nächster
+            Schritt“.
+
+            **Diesen Versuch macht die Lehrkraft**, mit Schutzbrille.
+          en: |
+            The teacher heats baking soda (sodium hydrogencarbonate), a white powder from the baking shelf, long and
+            strongly. Where the mass goes you cannot see.
+
+            **What you see:** baking soda on the balance, before and after. **What you do:** “Back” and “Next step”.
+
+            **The teacher does this experiment**, wearing safety goggles.
+      - type: vue-component
+        id: natron
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: [waage]
+          sicherheit: [schutzbrille]
+          texte:
+            bild:
+              {
+                de: "Aufbau des Versuchs. Was man sieht, steht im Satz darunter.",
+                en: "Set-up of the experiment. The sentence below says what you see.",
+              }
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } }
+            waage: { de: "Die Waage zeigt {m} g", en: "The balance shows {m} g" }
+            dezimal: { de: ",", en: "." }
+          schritte:
+            - satz: { de: "Vorher: weißes Natron.", en: "Before: white baking soda." }
+              inhalt: { feststoff: weiss }
+              stand: { waage: 8.4 }
+            - satz:
+                {
+                  de: "Nach langem Erhitzen: immer noch ein weißes Pulver.",
+                  en: "After long heating: still a white powder.",
+                }
+              inhalt: { feststoff: weiss }
+              stand: { waage: 5.3 }
+        nojs:
+          de: "Bild: 8,4 g Natron auf der Waage. Nach dem Erhitzen liegt dort ein weißes Pulver mit 5,3 g."
+          en: "Picture: 8.4 g of baking soda on a balance. After heating there is a white powder of 5.3 g."
+      - type: text
+        text:
+          de: |
+            Beim Erhitzen zerfällt Natron. Es entstehen Soda (Natriumcarbonat, Na₂CO₃), Wasser und Kohlenstoffdioxid. Wasser
+            und Gas entweichen, deshalb zeigt die Waage weniger. Die Masse ist nicht verschwunden. Wie viel Soda **muss** übrig
+            bleiben? Das kannst du gleich berechnen.
+          en: |
+            When heated, baking soda breaks down. It forms soda (sodium carbonate, Na₂CO₃), water and carbon dioxide. Water
+            and gas escape, so the balance shows less. The mass has not disappeared. How much soda **must** be left? You will
+            work it out in a moment.
+      - type: text
+        text:
+          de: |
+            Ein zweiter Versuch: Die Lehrkraft erhitzt Eisenpulver mit Schwefelpulver (nur unter dem Abzug). Es glüht auf,
+            und ein dunkelgrauer Feststoff entsteht, das Eisensulfid. Hat man zu wenig Eisen, bleibt Schwefel übrig. **Wie
+            viel Eisen braucht man für allen Schwefel?**
+          en: |
+            A second experiment: the teacher heats iron powder with sulfur powder (only in a fume hood). It glows and a
+            dark grey solid forms, iron sulfide. With too little iron some sulfur is left over. **How much iron do you
+            need for all the sulfur?**
+  - type: section
+    id: modell
+    title: { de: Päckchen in der Gleichung, en: Packets in the equation }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Zahlen vor den Formeln zählen Teilchen. Sie zählen genauso gut Päckchen: 2 Mg + O₂ → 2 MgO heißt auch 2 mol
+            Magnesium und 1 mol Sauerstoff ergeben 2 mol Magnesiumoxid. Magnesiumoxid besteht aus Ionen. Ein „Teilchen“ MgO
+            steht hier für ein Mg und ein O.
+
+            **Das siehst du:** die Atom-Bilanz von vorhin, jetzt mit zwei Ansichten. **Das bedienst du:** „−“ und „+“, und
+            du wechselst zwischen „Teilchen“ und „Päckchen“. Gleiche zuerst aus, dann schau auf die Massen.
+          en: |
+            The numbers before the formulas count particles. They count packets just as well: 2 Mg + O₂ → 2 MgO also means
+            2 mol of magnesium and 1 mol of oxygen give 2 mol of magnesium oxide. Magnesium oxide is made of ions. A
+            “particle” MgO stands for one Mg and one O.
+
+            **What you see:** the atom balance from before, now with two views. **What you do:** “−” and “+”, and you switch
+            between “Particles” and “Packets”. Balance first, then look at the masses.
+      - type: vue-component
+        id: paeckchen
+        component: AtomBilanzAnzeige
+        props:
+          links:
+            - formel: { de: Mg, en: Mg }
+              atome: [{ symbol: { de: Mg, en: Mg }, anzahl: 1 }]
+            - formel: { de: O2, en: O2 }
+              atome: [{ symbol: { de: O, en: O }, anzahl: 2 }]
+          rechts:
+            - formel: { de: MgO, en: MgO }
+              atome: [{ symbol: { de: Mg, en: Mg }, anzahl: 1 }, { symbol: { de: O, en: O }, anzahl: 1 }]
+          start: [1, 1, 1]
+          molar: [24.3, 32.0, 40.3]
+          texte:
+            formel: { de: Formel, en: Formula }
+            teilchen: { de: Teilchen, en: Particles }
+            pfeil: { de: reagiert zu, en: reacts to form }
+            weniger: { de: "weniger {formel}", en: "fewer {formel}" }
+            mehr: { de: "mehr {formel}", en: "more {formel}" }
+            atomart: { de: Atomart, en: Atom }
+            links: { de: links, en: left }
+            rechts: { de: rechts, en: right }
+            vergleich: { de: Vergleich, en: Comparison }
+            gleich: { de: gleich viele, en: equal }
+            linksFehlen: { de: "links fehlen {n}", en: "left is short {n}" }
+            rechtsFehlen: { de: "rechts fehlen {n}", en: "right is short {n}" }
+            ausgeglichen:
+              de: "Ausgeglichen: Links und rechts stehen gleich viele Atome jeder Art."
+              en: "Balanced: there are equally many atoms of each kind left and right."
+            unausgeglichen:
+              de: Noch nicht ausgeglichen. Kein Atom darf verschwinden oder dazukommen.
+              en: Not balanced yet. No atom may disappear or appear.
+            kuerzbar:
+              de: "Du kannst alle Zahlen noch durch {n} teilen."
+              en: "You can still divide all numbers by {n}."
+            ansicht: { de: Ansicht, en: View }
+            alsTeilchen: { de: Teilchen, en: Particles }
+            alsPaeckchen: { de: Päckchen, en: Packets }
+            paeckchen: { de: "Päckchen: jedes Bild steht für 1 mol", en: "Packets: each picture stands for 1 mol" }
+            masse: { de: "{formel}: {n} mol · {M} g/mol = {m} g", en: "{formel}: {n} mol × {M} g/mol = {m} g" }
+            summe: { de: "Masse links: {links} g, rechts: {rechts} g.", en: "Mass left: {links} g, right: {rechts} g." }
+            komma: { de: ",", en: "." }
+        nojs:
+          de: |
+            Die Atom-Bilanz für 2 Mg + O₂ → 2 MgO. In der Päckchen-Ansicht steht jedes Bild für 1 mol: 2 mol Mg wiegen 48,6 g,
+            1 mol O₂ wiegt 32,0 g, 2 mol MgO wiegen 80,6 g. Links und rechts sind die Massen gleich.
+          en: |
+            The atom balance for 2 Mg + O₂ → 2 MgO. In the packet view each picture stands for 1 mol: 2 mol of Mg weigh
+            48.6 g, 1 mol of O₂ weighs 32.0 g, 2 mol of MgO weigh 80.6 g. The masses on both sides are equal.
+  - type: section
+    id: regel
+    title: { de: Drei Schritte von Masse zu Masse, en: Three steps from mass to mass }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Zahlen vor den Formeln gelten für Teilchen und Mol, **nicht** für Gramm. Deshalb gehst du immer den Weg über die
+            Stoffmenge: Gleichung, Stoffmengen, Massen.
+          en: |
+            The numbers before the formulas are for particles and moles, **not** for grams. That is why you always go through
+            the amount of substance: equation, amounts, masses.
+      - type: example
+        title: { de: "Beispiel: Wie viel Eisen für 3,2 g Schwefel?", en: "Example: how much iron for 3.2 g of sulfur?" }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Gleichung: Fe + S → FeS.
+
+                1. Stoffmenge des Gegebenen: n(S) = 3,2 g : 32,1 g/mol ≈ 0,1 mol.
+                2. Verhältnis aus der Gleichung: 1 S zu 1 Fe, also n(Fe) = 0,1 mol.
+                3. Masse des Gesuchten: m(Fe) = 0,1 mol · 55,8 g/mol ≈ 5,6 g.
+
+                Nicht 3,2 g Eisen, obwohl 1 : 1 dasteht: Ein Eisen-Atom ist schwerer.
+              en: |
+                Equation: Fe + S → FeS.
+
+                1. Amount of the given substance: n(S) = 3.2 g ÷ 32.1 g/mol ≈ 0.1 mol.
+                2. Ratio from the equation: 1 S to 1 Fe, so n(Fe) = 0.1 mol.
+                3. Mass of the wanted substance: m(Fe) = 0.1 mol × 55.8 g/mol ≈ 5.6 g.
+
+                Not 3.2 g of iron, although the ratio is 1 : 1: an iron atom is heavier.
+      - type: definition
+        term: { de: Stöchiometrische Berechnung, en: Stoichiometric calculation }
+        explanation:
+          de: Eine Berechnung mit einer Reaktionsgleichung, wie viel von einem Stoff mit wie viel von einem anderen reagiert.
+          en: A calculation with a chemical equation of how much of one substance reacts with how much of another.
+  - type: section
+    id: uebung
+    title: { de: Schritt für Schritt, en: Step by step }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Übe erst Schritt 1, dann Schritt 2, dann den ganzen Weg. Die molaren Massen stehen dabei. Runde am Ende die Masse
+            auf eine Nachkommastelle.
+          en: |
+            Practise step 1 first, then step 2, then the whole way. The molar masses are given. Round the final mass to one
+            decimal place.
+      - type: generated
+        id: schritt-stoffmenge
+        given:
+          g: { pick: 1, from: { data: mol-reaktionen } }
+        task:
+          text:
+            de: "Schritt 1. {{g.gleichung}}: {{g.m1}} g {{g.geg}} reagieren. M({{g.geg}}) = {{g.molarGeg}} g/mol. Wie groß ist die Stoffmenge von {{g.geg}} in mol? Prüfe: n mal M muss wieder die Masse ergeben."
+            en: "Step 1. {{g.gleichung}}: {{g.m1}} g of {{g.geg}} react. M({{g.geg}}) = {{g.molarGeg}} g/mol. What is the amount of {{g.geg}} in mol? Check: n times M must give the mass again."
+        answer:
+          {
+            value: "g.n1",
+            compare: { number: { unit: { de: "mol", en: "mol" }, format: decimal, decimals: 2, tolerance: 0.01 } },
+          }
+        mistakes:
+          - value: "g.n1Mal"
+            message:
+              de: Du hast malgenommen. Frage, wie oft ein Mol in die Masse passt.
+              en: You multiplied. Ask how often one mole fits into the mass.
+          - value: "g.m1"
+            message:
+              de: Das ist die Masse. Gesucht ist die Stoffmenge in mol.
+              en: That is the mass. The amount in mol is wanted.
+          - value: "g.n1Kehr"
+            message:
+              de: Du hast die Brüche vertauscht. Teile die Masse durch die molare Masse.
+              en: You swapped the fraction. Divide the mass by the molar mass.
+        hint:
+          de: "n = m : M."
+          en: "n = m ÷ M."
+        steps:
+          - de: "n = {{g.m1}} g : {{g.molarGeg}} g/mol = {{answer}} mol."
+            en: "n = {{g.m1}} g ÷ {{g.molarGeg}} g/mol = {{answer}} mol."
+      - type: generated
+        id: schritt-verhaeltnis
+        given:
+          g: { pick: 1, from: { data: mol-reaktionen } }
+        where: ["g.a != g.b"]
+        task:
+          text:
+            de: "Schritt 2. {{g.gleichung}}: Von {{g.geg}} sind {{g.n1}} mol da. Wie viel mol {{g.ges}} gehören laut Gleichung dazu? Prüfe: Wer die größere Zahl vor sich hat, hat mehr mol."
+            en: "Step 2. {{g.gleichung}}: there are {{g.n1}} mol of {{g.geg}}. According to the equation, how many mol of {{g.ges}} go with them? Check: the substance with the larger number before it has more mol."
+        answer:
+          {
+            value: "g.n2",
+            compare: { number: { unit: { de: "mol", en: "mol" }, format: decimal, decimals: 2, tolerance: 0.01 } },
+          }
+        mistakes:
+          - value: "g.n1"
+            message:
+              de: Die Stoffmengen stehen nicht immer 1 zu 1. Schau auf die Zahlen vor beiden Formeln.
+              en: The amounts are not always 1 to 1. Look at the numbers before both formulas.
+          - value: "g.n2Kehr"
+            message:
+              de: Du hast das Verhältnis vertauscht. Die Zahl vor dem Gesuchten steht oben im Bruch.
+              en: You swapped the ratio. The number before the wanted substance goes on top of the fraction.
+          - value: "g.nSumme"
+            message:
+              de: Die Zahlen geben ein Verhältnis an. Man addiert sie nicht.
+              en: The numbers give a ratio. You do not add them.
+        hint:
+          de: Wie viele mol des Gesuchten kommen auf 1 mol des Gegebenen? Das zeigen die Zahlen vor den Formeln.
+          en: How many mol of the wanted substance go with 1 mol of the given one? The numbers before the formulas show it.
+        steps:
+          - de: "Verhältnis {{g.ges}} : {{g.geg}} = {{g.b}} : {{g.a}}, also {{answer}} mol."
+            en: "Ratio {{g.ges}} : {{g.geg}} = {{g.b}} : {{g.a}}, so {{answer}} mol."
+      - type: generated
+        id: masse-berechnen
+        given:
+          g: { pick: 1, from: { data: mol-reaktionen } }
+        where: ["g.a != g.b"]
+        task:
+          text:
+            de: "Alle drei Schritte. {{g.gleichung}}: {{g.m1}} g {{g.geg}} reagieren. M({{g.geg}}) = {{g.molarGeg}} g/mol, M({{g.ges}}) = {{g.molarGes}} g/mol. Welche Masse {{g.ges}} in g gehört dazu? Schreibe alle drei Schritte auf und prüfe die Einheiten."
+            en: "All three steps. {{g.gleichung}}: {{g.m1}} g of {{g.geg}} react. M({{g.geg}}) = {{g.molarGeg}} g/mol, M({{g.ges}}) = {{g.molarGes}} g/mol. Which mass of {{g.ges}} in g goes with it? Write down all three steps and check the units."
+        answer:
+          {
+            value: "g.m2",
+            compare: { number: { unit: { de: "g", en: "g" }, format: decimal, decimals: 1, tolerance: 0.15 } },
+          }
+        mistakes:
+          - value: "g.massenVerh"
+            message:
+              de: Du hast die Zahlen vor den Formeln auf die Gramm angewendet. Sie gelten nur für Mol. Gehe zuerst zur Stoffmenge.
+              en: You applied the numbers before the formulas to grams. They apply to moles only. Go to the amount first.
+          - value: "g.ohneVerh"
+            message:
+              de: Du hast die Zahlen vor den Formeln vergessen. Wie viel mol des Gesuchten gehören dazu?
+              en: You forgot the numbers before the formulas. How many mol of the wanted substance go with it?
+          - value: "g.falschM"
+            message:
+              de: Du hast die falsche molare Masse benutzt. Am Ende zählt der gesuchte Stoff.
+              en: You used the wrong molar mass. At the end the wanted substance counts.
+        hint:
+          de: "Schritte: n1 = m : M, dann mit den Zahlen vor den Formeln zu n2, dann m2 = n2 · M."
+          en: "Steps: n1 = m ÷ M, then use the numbers before the formulas for n2, then m2 = n2 × M."
+        steps:
+          - de: "n({{g.geg}}) = {{g.m1}} g : {{g.molarGeg}} g/mol = {{g.n1}} mol."
+            en: "n({{g.geg}}) = {{g.m1}} g ÷ {{g.molarGeg}} g/mol = {{g.n1}} mol."
+          - de: "n({{g.ges}}) = {{g.n1}} mol · {{g.b}} : {{g.a}} = {{g.n2}} mol."
+            en: "n({{g.ges}}) = {{g.n1}} mol × {{g.b}} ÷ {{g.a}} = {{g.n2}} mol."
+          - de: "m({{g.ges}}) = {{g.n2}} mol · {{g.molarGes}} g/mol ≈ {{answer}} g."
+            en: "m({{g.ges}}) = {{g.n2}} mol × {{g.molarGes}} g/mol ≈ {{answer}} g."
+      - type: number
+        id: natron-soda
+        text:
+          de: "Zurück zum Natron: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂. M(NaHCO₃) = 84,0 g/mol, M(Na₂CO₃) = 106,0 g/mol. Wie viel g Soda bleiben aus 8,4 g Natron?"
+          en: "Back to the baking soda: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂. M(NaHCO₃) = 84.0 g/mol, M(Na₂CO₃) = 106.0 g/mol. How many g of soda remain from 8.4 g?"
+        answer: 5.3
+        unit: { de: g, en: g }
+        tolerance: 0.05
+        mistakes:
+          - answer: 10.6
+            message:
+              de: Du hast die 2 vor NaHCO₃ vergessen. Aus 2 mol Natron entsteht nur 1 mol Soda.
+              en: You forgot the 2 before NaHCO₃. 2 mol of baking soda give only 1 mol of soda.
+          - answer: 4.2
+            message:
+              de: Du hast die Gramm halbiert. Das Verhältnis 2 zu 1 gilt für Mol, nicht für Gramm.
+              en: You halved the grams. The ratio 2 to 1 is for moles, not grams.
+          - answer: 8.4
+            message:
+              de: Beim Erhitzen entweichen Wasser und Gas. Das Produkt allein wiegt weniger.
+              en: On heating water and gas escape. The product alone weighs less.
+        hint:
+          de: "n(Natron) = 8,4 g : 84,0 g/mol. Dann halbieren wegen 2 : 1, dann mal 106,0."
+          en: "n(baking soda) = 8.4 g ÷ 84.0 g/mol. Halve it because of 2 : 1, then times 106.0."
+        explanation:
+          de: "n = 0,1 mol Natron, 0,05 mol Soda, m = 0,05 mol · 106,0 g/mol = 5,3 g. Genau so viel zeigte die Waage."
+          en: "n = 0.1 mol of baking soda, 0.05 mol of soda, m = 0.05 mol × 106.0 g/mol = 5.3 g. That is what the balance showed."
+      - type: text
+        text:
+          de: |
+            Jetzt kannst du den Weg gehen: Gleichung aufstellen, Masse in Mol umrechnen, Verhältnis nutzen, wieder in Gramm.
+          en: |
+            Now you can go the whole way: write the equation, turn mass into moles, use the ratio, turn back into grams.

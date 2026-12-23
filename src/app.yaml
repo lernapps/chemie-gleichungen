@@ -8,7 +8,7 @@ intro:
   de: Wie schreibst du eine Reaktion mit Formeln auf? Du beobachtest, zählst Atome und gleichst aus, bis nichts fehlt.
   en: How do you write a reaction with formulas? You observe, count atoms and balance until nothing is missing.
 languages: [de, en]
-chapters: [reaktionen]
+chapters: [reaktionen, mol]
 sources:
   - title:
       de: Bildungsstandards im Fach Chemie für den Mittleren Schulabschluss (KMK, 2004)
@@ -18,5 +18,25 @@ sources:
     url: https://de.wikipedia.org/wiki/Reaktionsgleichung
   - title: { de: Wasserstoff (Wikipedia), en: "Hydrogen (Wikipedia, German)" }
     url: https://de.wikipedia.org/wiki/Wasserstoff
-  - title: { de: Wasserstoff (GESTIS-Stoffdatenbank), en: "Hydrogen (GESTIS substance database, German)" }
-    url: https://gestis.dguv.de/data?name=007010
+  - title:
+      de: Sicherheitsdatenblatt Wasserstoff (Carbo Kohlensäurewerke, Version 4.2, 2019)
+      en: Safety data sheet for hydrogen (Carbo, version 4.2, 2019, German)
+    url: https://www.carbo.de/sites/default/files/downloads/SDB-13-Wasserstoff-verd.REACH_V4.2.pdf
+  - title:
+      de: Richtlinie zur Sicherheit im Unterricht (RiSU, KMK, Stand 2023)
+      en: Guideline on safety in lessons (RiSU, KMK, 2023, German)
+    url: https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/1994/1994_09_09-Sicherheit-im-Unterricht.pdf
+  - title:
+      de: LehrplanPLUS Bayern, Gymnasium, Chemie 8 (NTG)
+      en: Bavarian curriculum LehrplanPLUS, Gymnasium, chemistry 8 (German)
+    url: https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/chemie
+  - title:
+      de: Abridged Standard Atomic Weights (CIAAW)
+      en: Abridged Standard Atomic Weights (CIAAW)
+    url: https://www.ciaaw.org/abridged-atomic-weights.htm
+  - title: { de: "Avogadro-Konstante (NIST)", en: "Avogadro constant (NIST)" }
+    url: https://physics.nist.gov/cgi-bin/cuu/Value?na
+  - title: { de: Natriumhydrogencarbonat (Wikipedia), en: "Sodium hydrogencarbonate (Wikipedia, German)" }
+    url: https://de.wikipedia.org/wiki/Natriumhydrogencarbonat
+  - title: { de: Eisen(II)-sulfid (Wikipedia), en: "Iron(II) sulfide (Wikipedia, German)" }
+    url: https://de.wikipedia.org/wiki/Eisen(II)-sulfid

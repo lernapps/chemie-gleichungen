@@ -3,7 +3,14 @@ import { describe, expect, test } from "vite-plus/test";
 import { parse } from "yaml";
 import type { Generated, Task } from "../node_modules/@lernapps/app-templates/runtime/explainer/generated/types.ts";
 import { generate } from "../node_modules/@lernapps/app-templates/runtime/explainer/generated/values.ts";
-import { naivAtome, naivAufstellen, naivKoeffizient } from "./naiv.ts";
+import { naivAtome, naivAufstellen, naivKoeffizient, naivMol } from "./naiv.ts";
+import molFormeln from "../src/data/mol-formeln.yaml?raw";
+import molPortionen from "../src/data/mol-portionen.yaml?raw";
+import molAtome from "../src/data/mol-atome.yaml?raw";
+import molReaktionen from "../src/data/mol-reaktionen.yaml?raw";
+import stoffmengeText from "../src/mol/stoffmenge.yaml?raw";
+import molareMasseText from "../src/mol/molare-masse.yaml?raw";
+import massenText from "../src/mol/massen-berechnen.yaml?raw";
 
 import formeln from "../src/data/formeln.yaml?raw";
 import gleichungen from "../src/data/gleichungen.yaml?raw";
@@ -18,6 +25,10 @@ const data = {
   "gleichungen-schwer": parse(schwer),
   wortgleichungen: parse(woerter),
   formeln: parse(formeln),
+  "mol-formeln": parse(molFormeln),
+  "mol-portionen": parse(molPortionen),
+  "mol-atome": parse(molAtome),
+  "mol-reaktionen": parse(molReaktionen),
 };
 const finde = (block: unknown, id: string): Generated | undefined => {
   if (typeof block !== "object" || block === null) return undefined;
@@ -26,13 +37,16 @@ const finde = (block: unknown, id: string): Generated | undefined => {
     .map((kind) => finde(kind, id))
     .find(Boolean);
 };
-const seite: unknown = [parse(seitenText), parse(ausgleichenText), parse(aufstellenText)];
+const seite: unknown = [seitenText, ausgleichenText, aufstellenText, stoffmengeText, molareMasseText, massenText].map(
+  (text) => parse(text),
+);
 
 describe.each([
   ["koeffizient-finden", naivKoeffizient],
   ["atome-zaehlen", naivAtome],
   ["koeffizient-methan", naivKoeffizient],
   ["gleichung-aufstellen", naivAufstellen],
+  ...Object.entries(naivMol),
 ] as [string, (task: Task) => number[]][])("%s", (id, naiv) => {
   const tasks = Array.from({ length: 67 }, (_, i) => generate(finde(seite, id) as Generated, i + 1, data));
   const loesungen = tasks.map((task) => Number(task.answer));
@@ -40,7 +54,7 @@ describe.each([
   test("every naive solver is wrong in at least 70 %", () => {
     naiv(tasks[0] as Task).forEach((_, k) => {
       const falsch = tasks.filter((task, i) => naiv(task)[k] !== loesungen[i]).length;
-      expect(falsch / tasks.length).toBeGreaterThanOrEqual(0.7);
+      expect(falsch / tasks.length, `naive ${k}`).toBeGreaterThanOrEqual(0.7);
     });
   });
 

@@ -1,0 +1,235 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Stoffmenge und Mol, en: Amount of substance and the mole }
+description:
+  de: Atome sind zu klein zum Zählen. Deshalb zählst du sie in Päckchen, dem Mol.
+  en: Atoms are too small to count. So you count them in packets, the mole.
+competencies: [stoffmenge-und-molare-masse]
+blocks:
+  - type: section
+    id: beobachtung
+    title: { de: Drei Gläser auf der Waage, en: Three glasses on the balance }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Im Vorratsraum des Labors stehen Gläser für den nächsten Versuch. Die Lehrkraft wiegt drei Portionen ab. Eine
+            Stoffportion ist eine bestimmte Menge eines Stoffes.
+
+            **Das siehst du:** die Waage mit leerem Glas auf null gestellt, dann eine Portion nach der anderen. **Das
+            bedienst du:** „Zurück“ und „Nächster Schritt“.
+          en: |
+            In the storeroom of the lab there are glasses for the next experiment. The teacher weighs three portions. A
+            portion is a certain quantity of a substance.
+
+            **What you see:** the balance set to zero with an empty glass, then one portion after another. **What you
+            do:** “Back” and “Next step”.
+      - type: vue-component
+        id: wiegen
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: [waage]
+          sicherheit: []
+          texte:
+            bild:
+              {
+                de: "Aufbau des Versuchs. Was man sieht, steht im Satz darunter.",
+                en: "Set-up of the experiment. The sentence below says what you see.",
+              }
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit: {}
+            waage: { de: "Die Waage zeigt {m} g", en: "The balance shows {m} g" }
+            dezimal: { de: ",", en: "." }
+          schritte:
+            - satz: { de: "Kohlenstoff, schwarzes Pulver.", en: "Carbon, a black powder." }
+              inhalt: { feststoff: schwarz }
+              stand: { waage: 12.0 }
+            - satz: { de: "Eisen, grau.", en: "Iron, grey." }
+              inhalt: { feststoff: grau }
+              stand: { waage: 55.8 }
+            - satz: { de: "Magnesium, silbrig grau.", en: "Magnesium, silvery grey." }
+              inhalt: { feststoff: grau }
+              stand: { waage: 24.3 }
+        nojs:
+          de: "Bild: Ein Glas auf der Waage. Nacheinander liegen darin 12,0 g Kohlenstoff, 55,8 g Eisen und 24,3 g Magnesium."
+          en: "Picture: a glass on a balance. It holds 12.0 g of carbon, 55.8 g of iron and 24.3 g of magnesium, one after another."
+      - type: text
+        text:
+          de: |
+            Drei ganz verschiedene Massen. Trotzdem stecken in jedem Glas gleich viele Atome. Wie kann man das wissen, wenn
+            man Atome nicht zählen kann?
+          en: |
+            Three very different masses. Still, each glass holds the same number of atoms. How can anyone know that if
+            atoms cannot be counted?
+  - type: section
+    id: modell
+    title: { de: In Päckchen zählen, en: Counting in packets }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Eier zählt man im Dutzend. Atome, Moleküle und andere Teilchen sind viel zu klein und viel zu viele. Deshalb
+            hat die Chemie ein riesiges Päckchen: das **Mol**. Ein Mol sind rund 6,02 · 10²³ Teilchen. Die Zahl 10²³ ist
+            eine 1 mit 23 Nullen.
+
+            Ein Kohlenstoff-Atom ist leichter als ein Eisen-Atom. Gleich viele davon wiegen deshalb verschieden viel.
+          en: |
+            Eggs are counted in dozens. Atoms, molecules and other particles are far too small and far too many. So
+            chemistry has a huge packet: the **mole**. One mole is about 6.02 × 10²³ particles. The number 10²³ is a 1
+            with 23 zeros.
+
+            A carbon atom is lighter than an iron atom. That is why equally many of them weigh differently.
+      - type: definition
+        term: { de: Stoffmenge, en: Amount of substance }
+        explanation:
+          de: "Die Stoffmenge n sagt, wie viele Päckchen (Mol) Teilchen in einer Stoffportion stecken. Ihre Einheit ist das Mol (mol)."
+          en: "The amount of substance n says how many packets (moles) of particles a portion holds. Its unit is the mole (mol)."
+      - type: definition
+        term: { de: Mol, en: Mole }
+        explanation:
+          de: Ein Mol sind genau 6,02214076 · 10²³ Teilchen. Die Zahl heißt Avogadro-Konstante. Du rechnest mit 6,02 · 10²³.
+          en: One mole is exactly 6.02214076 × 10²³ particles. The number is called the Avogadro constant. You use 6.02 × 10²³.
+      - type: formula
+        formula: 'N = n \cdot 6{,}02 \cdot 10^{23}\,\frac{1}{\text{mol}}'
+      - type: example
+        title: { de: "Beispiel: 2 mol Wasser", en: "Example: 2 mol of water" }
+        blocks:
+          - type: text
+            text:
+              de: |
+                2 mol Wasser sind 2 Päckchen Wasser-Moleküle: 2 · 6,02 · 10²³ = 12,04 · 10²³ Moleküle.
+
+                Jedes Molekül H₂O hat 2 H-Atome. Deshalb stecken darin 2 · 2 = 4 mol H-Atome und 2 mol O-Atome.
+              en: |
+                2 mol of water are 2 packets of water molecules: 2 × 6.02 × 10²³ = 12.04 × 10²³ molecules.
+
+                Each H₂O molecule has 2 H atoms. So it holds 2 × 2 = 4 mol of H atoms and 2 mol of O atoms.
+  - type: section
+    id: uebung
+    title: { de: Mit Päckchen rechnen, en: Calculating with packets }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Rechne mit 6,02 · 10²³ Teilchen je Mol. Runde nur, wenn mehr als zwei Nachkommastellen herauskommen.
+          en: |
+            Use 6.02 × 10²³ particles per mole. Round only if more than two decimal places come out.
+      - type: generated
+        id: teilchen-aus-mol
+        given:
+          s: { pick: 1, from: { data: mol-portionen } }
+        task:
+          text:
+            de: "{{s.n}} mol {{s.formel}}: Wie viele Teilchen sind das? Gib die Zahl vor · 10²³ an. Prüfe: Mehr als 1 mol heißt mehr als 6,02 · 10²³."
+            en: "{{s.n}} mol of {{s.formel}}: how many particles is that? Give the number in front of × 10²³. Check: more than 1 mol means more than 6.02 × 10²³."
+        answer: { value: "s.teilchen", compare: { number: { format: decimal, decimals: 2, tolerance: 0.02 } } }
+        mistakes:
+          - value: "s.n"
+            message:
+              de: Das ist die Stoffmenge in mol. Jedes Mol bringt viele Teilchen mit.
+              en: That is the amount in mol. Each mole brings many particles.
+          - value: "s.durchN"
+            message:
+              de: Du hast geteilt. Mehr Päckchen bedeuten mehr Teilchen.
+              en: You divided. More packets mean more particles.
+          - value: "s.plusNA"
+            message:
+              de: Jedes Päckchen ist gleich groß. Deshalb wird nicht addiert.
+              en: Every packet is the same size. So you do not add.
+        hint:
+          de: Ein Mol sind 6,02 · 10²³ Teilchen. Wie viele Päckchen hast du?
+          en: One mole is 6.02 × 10²³ particles. How many packets do you have?
+        steps:
+          - de: "{{s.n}} mol · 6,02 · 10²³ je mol = {{answer}} · 10²³ Teilchen."
+            en: "{{s.n}} mol × 6.02 × 10²³ per mol = {{answer}} × 10²³ particles."
+      - type: generated
+        id: mol-aus-teilchen
+        given:
+          s: { pick: 1, from: { data: mol-portionen } }
+        task:
+          text:
+            de: "Eine Stoffportion {{s.formel}} hat {{s.teilchen}} · 10²³ Teilchen. Wie groß ist die Stoffmenge in mol? Prüfe: Deine Zahl mal 6,02 muss die Teilchenzahl ergeben."
+            en: "A portion of {{s.formel}} has {{s.teilchen}} × 10²³ particles. What is the amount of substance in mol? Check: your number times 6.02 must give the number of particles."
+        answer:
+          {
+            value: "s.n",
+            compare: { number: { unit: { de: "mol", en: "mol" }, format: decimal, decimals: 2, tolerance: 0.02 } },
+          }
+        mistakes:
+          - value: "s.teilchen"
+            message:
+              de: Das sind die Teilchen. Gefragt ist, wie viele Päckchen zu je 6,02 · 10²³ darin stecken.
+              en: Those are the particles. The question is how many packets of 6.02 × 10²³ are in them.
+          - value: "s.malNA"
+            message:
+              de: Du hast malgenommen. Frage dich, wie oft ein Päckchen in die Portion passt.
+              en: You multiplied. Ask how often one packet fits into the portion.
+        hint:
+          de: Teile die Zahl der Teilchen durch die Teilchenzahl eines Mols.
+          en: Divide the number of particles by the number of particles in one mole.
+        steps:
+          - de: "{{s.teilchen}} · 10²³ : (6,02 · 10²³ je mol) = {{answer}} mol."
+            en: "{{s.teilchen}} × 10²³ ÷ (6.02 × 10²³ per mol) = {{answer}} mol."
+      - type: generated
+        id: atome-im-mol
+        given:
+          a: { pick: 1, from: { data: mol-atome } }
+        task:
+          text:
+            de: "{{a.n}} mol {{a.formel}}: Wie viel mol {{a.element}}-Atome stecken darin? Prüfe die kleine Zahl hinter dem gesuchten Atom."
+            en: "{{a.n}} mol of {{a.formel}}: how many mol of {{a.element}} atoms does it hold? Check the small number after the wanted atom."
+        answer:
+          {
+            value: "a.atome",
+            compare: { number: { unit: { de: "mol", en: "mol" }, format: decimal, decimals: 2, tolerance: 0.001 } },
+          }
+        mistakes:
+          - value: "a.n"
+            message:
+              de: Das sind die mol der Teilchen. In jedem Teilchen stecken mehrere dieser Atome.
+              en: Those are the mol of particles. Each particle holds several of these atoms.
+          - value: "a.index"
+            message:
+              de: Das gilt für 1 mol. Du hast eine andere Stoffmenge.
+              en: That holds for 1 mol. You have a different amount.
+          - value: "a.summe"
+            message:
+              de: Jedes Teilchen bringt gleich viele Atome mit. Deshalb wird nicht addiert.
+              en: Every particle brings the same number of atoms. So you do not add.
+        hint:
+          de: Wie viele dieser Atome hat ein Teilchen? Rechne das mal die Stoffmenge.
+          en: How many of these atoms does one particle have? Multiply that by the amount.
+        steps:
+          - de: "{{a.n}} mol · {{a.index}} = {{answer}} mol {{a.element}}-Atome."
+            en: "{{a.n}} mol × {{a.index}} = {{answer}} mol of {{a.element}} atoms."
+      - type: single-choice
+        id: gleiche-stoffmenge
+        text:
+          de: "In einem Glas liegen 2 mol Eisen, in einem anderen 2 mol Schwefel. Was stimmt?"
+          en: "One glass holds 2 mol of iron, another 2 mol of sulfur. What is right?"
+        options:
+          - text: { de: "Beide Gläser wiegen gleich viel.", en: "Both glasses weigh the same." }
+            correct: false
+            info:
+              de: Gleich viele Teilchen heißt nicht gleiche Masse. Ein Eisen-Atom ist schwerer als ein Schwefel-Atom.
+              en: Equally many particles do not mean equal mass. An iron atom is heavier than a sulfur atom.
+          - text: { de: "Beide enthalten gleich viele Teilchen.", en: "Both contain the same number of particles." }
+            correct: true
+            info:
+              de: Die Stoffmenge zählt Teilchen. 2 mol sind in beiden Fällen 2 Päckchen.
+              en: The amount of substance counts particles. 2 mol are 2 packets in both cases.
+          - text:
+              {
+                de: "Das Eisen-Glas enthält mehr Teilchen, weil Eisen schwerer ist.",
+                en: "The iron glass holds more particles because iron is heavier.",
+              }
+            correct: false
+            info:
+              de: Die Masse ändert nichts an der Zahl der Päckchen. 2 mol sind 2 Päckchen.
+              en: Mass does not change the number of packets. 2 mol are 2 packets.
+        explanation:
+          de: Gleiche Stoffmenge heißt gleich viele Teilchen. Die Massen können trotzdem verschieden sein.
+          en: Equal amount of substance means equally many particles. The masses can still differ.

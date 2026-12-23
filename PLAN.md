@@ -12,8 +12,7 @@ Regeln für den Inhalt in `.agents/skills/app-content/SKILL.md`.
 - (b) Kein Veröffentlichen, kein Push auf `main`, kein Listing (regeln.md §6). Der PR `work` → `main` bleibt.
 - (c) Päckchen-Sicht der Atom-Bilanz: auf `mol/massen-berechnen`.
 - (d) Vor dem PR zwei Schlussprüfungen, je ein neuer Agent: Kind der Zielstufe (de, en); Chemie, Sicherheit, Bildrechte.
-  Stoffwerte, GESTIS, Lehrpläne belegen oder im PR „ungeprüft“ nennen. Offen: Lehrpläne, `daten/stoffe.yaml` (noch
-  nicht genutzt), Beschlagen des Glases (nicht wörtlich belegt), Sicherheit zu Magnesium.
+  Stoffwerte, GESTIS, Lehrpläne belegen oder im PR „ungeprüft“ nennen. Stand der Belege: Abschnitt „Belege“.
 
 ## Fertig
 - Gerüst, LICENSE, Deutsch und Englisch; `strand` und `competencies` gesetzt.
@@ -24,15 +23,36 @@ Regeln für den Inhalt in `.agents/skills/app-content/SKILL.md`.
   **Commit 399dcd6**: andere Repos holen die drei Dateien von dort neu.
 - C-02 `VersuchAnzeige` kopiert (vorgaben 1932845): Knallgasprobe auf `reaktionsgleichungen`.
 
+- Kapitel `mol` (`das-brauchst-du`, `stoffmenge`, `molare-masse`, `massen-berechnen`): Daten `src/data/mol-*.yaml` (Test
+  rechnet sie gegen `src/data/elemente.yaml` nach), naive Löser und 67-Seeds-Test. Atommassen werden zuerst auf eine
+  Nachkommastelle gerundet. Bei 360 px angesehen (hell, dunkel). Noch von keinem Lerner geprüft.
+- C-04 hat eine optionale Päckchen-Ansicht (Props `molar`, Texte `ansicht` … `komma`), auf `massen-berechnen`. Andere
+  Repos holen die drei Dateien neu (Commit dieses Kapitels).
+- C-02 (Waage) auf `stoffmenge` und `massen-berechnen`, C-03 (vorgaben 7766c0c) auf `molare-masse`.
+- Abweichung vom Plan: Die Waage auf `massen-berechnen` zeigt das Erhitzen von Natron (harmlos, ohne Zusatzteile
+  darstellbar); Eisen und Schwefel steht als Text ohne Mengen und als Rechenbeispiel.
+
+## Belege (2026-12-23)
+- Selbst geöffnet: LehrplanPLUS Bayern, Gymnasium, Chemie 8 (NTG): einfache Reaktionsgleichung, Stoffmenge, molare Masse,
+  Stoffumsätze (deckt beide Kapitel, nur ein Land); CIAAW (abgekürzte Atommassen); NIST (Avogadro-Konstante);
+  Wikipedia Natriumhydrogencarbonat (Zerfall ab etwa 100 °C) und Eisen(II)-sulfid (Herstellung aus den Elementen);
+  SDB Wasserstoff (Carbo V4.2: H220, H280, explosionsfähig mit Luft); RiSU 2023 (Blendgefahr Magnesium, Knallgas nur in
+  kleinen Mengen).
+- Die GESTIS-Quelle zu Wasserstoff aus Kapitel 1 ist entfernt (Nachtrag 2), ersetzt durch SDB und RiSU.
+- Ungeprüft: Lehrpläne anderer Länder; Sicherheit zu Eisen+Schwefel (Abzug) und Natron (Schutzbrille): nur als
+  Vorsichtsangabe, nicht belegt; Farben und Aussehen aus `daten/stoffe.yaml` (Wikipedia, nicht erneut geprüft);
+  Wikipedia „Mol“ und „Molare Masse“ (HTTP 429); Beschlagen des Glases (Kapitel 1).
+
 ## Offen (laut Issue)
-- Kapitel 2 „Mit dem Mol rechnen“: `stoffmenge-und-molare-masse`, `stoechiometrische-berechnung`. Dazu eine Päckchen-Sicht
-  der Atom-Bilanz (noch nicht gebaut, auf `massen-berechnen`), C-03 auf `molare-masse`, die Waage aus C-02.
 - Lerner-Check aller Seiten, Fachprüfung, PR `work` → `main`. Kein Katalogeintrag (regeln.md §6).
-- Hinweise des Checks (kein Fehler): je nur 3 Aufgaben auf `ausgleichen` und `aufstellen`, Musterseite textreich.
+- `selfAssessment` je Kapitel fehlt (Commit-Phase des Prozessplans).
+- Hinweise des Checks (kein Fehler): je nur 3 Aufgaben auf `ausgleichen` und `aufstellen`, Musterseite textreich,
+  Übungsarten wiederholen sich.
 
 ## Fehlt in den Komponenten
 - C-02 hat keine Schale und keine Tropfen: Magnesium auf `aufstellen` steht als Text (nicht nachgebaut); auf der
-  Musterseite nennt nur der Satz die Tropfen.
+  Musterseite nennt nur der Satz die Tropfen. Kein gelber Feststoff (Schwefel), deshalb auf `molare-masse` nur Text.
+- C-03: Bis 44rem steht unter der Tafel die ganze Werteliste (lang); Test-Import auf `vite-plus/test` geändert.
 
 ## Funde an der Vorlage (für den PR)
 - `generated`-Aufgaben haben bei unbekannter falscher Antwort nur „Lies dazu noch einmal …“ (kein `hint`-Rückfall).
@@ -43,8 +63,7 @@ Regeln für den Inhalt in `.agents/skills/app-content/SKILL.md`.
 - Kapitel `mol`: `das-brauchst-du`, `stoffmenge`, `molare-masse`, `massen-berechnen`.
 
 ## Offene Stellen für fremde Komponenten
-C-02: `stoffmenge`, Waage in `massen-berechnen`; C-03: `molare-masse` (mit Herkunft und Commit kopieren; vorher neu holen,
-#420 bessert die schmale Anzeige nach). C-01: keine Stelle geplant.
+Keine. C-01: keine Stelle geplant.
 
 ## C-04 verwenden (auch in anderen Repos)
 Die drei Dateien nach `src/components/` kopieren, Herkunft und Commit im Dateikopf nennen. Importiert nur `vue`.
