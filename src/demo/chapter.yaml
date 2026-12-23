@@ -1,6 +1,0 @@
-# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: { de: Probe, en: Trial }
-summary:
-  de: Eine Probeseite für die Atom-Bilanz, bis die Kapitel da sind.
-  en: A trial page for the atom count until the chapters are there.
-pages: [atom-bilanz]

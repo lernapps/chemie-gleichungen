@@ -1,0 +1,9 @@
+# Counting tasks: how many atoms of one kind stand in n particles. index is the small number of that kind.
+- { formel: "H₂O", element: "H", index: 2 }
+- { formel: "CO₂", element: "O", index: 2 }
+- { formel: "NH₃", element: "H", index: 3 }
+- { formel: "CH₄", element: "H", index: 4 }
+- { formel: "Al₂O₃", element: "O", index: 3 }
+- { formel: "Fe₂O₃", element: "Fe", index: 2 }
+- { formel: "P₂O₅", element: "O", index: 5 }
+- { formel: "C₃H₈", element: "H", index: 8 }

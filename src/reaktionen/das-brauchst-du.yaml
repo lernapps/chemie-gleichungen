@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Das brauchst du hier, en: What you need here }
+recap: [chemie/wortgleichung, chemie/formeln-von-verbindungen]
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon?
+
+        - Ich kann eine Reaktion als Wortgleichung aufschreiben.
+        - Ich kann die Formel einer Verbindung lesen und schreiben und sagen, welche Atome in welcher Anzahl enthalten sind.
+
+        Zur Erinnerung: In einer Wortgleichung stehen links die Stoffe, die reagieren, und rechts die neuen Stoffe, zum
+        Beispiel Kohlenstoff + Sauerstoff → Kohlenstoffdioxid. In einer Formel steht eine kleine Zahl hinter dem Atom,
+        zu dem sie gehört: CO₂ heißt 1 C-Atom und 2 O-Atome. Steht keine Zahl da, ist es 1 Atom.
+      en: |
+        Can you do this already?
+
+        - I can write a reaction as a word equation.
+        - I can read and write the formula of a compound and say which atoms it contains, and how many.
+
+        As a reminder: in a word equation the substances that react stand on the left and the new substances on the
+        right, for example carbon + oxygen → carbon dioxide. In a formula a small number stands after the atom it
+        belongs to: CO₂ means 1 C atom and 2 O atoms. No number means 1 atom.
+  - type: self-test
+    question:
+      de: Magnesium reagiert mit Sauerstoff zu Magnesiumoxid. Welche Wortgleichung passt?
+      en: Magnesium reacts with oxygen to form magnesium oxide. Which word equation fits?
+    options:
+      - text: { de: Magnesiumoxid → Magnesium + Sauerstoff, en: magnesium oxide → magnesium + oxygen }
+        correct: false
+        info:
+          de: Links stehen die Stoffe vor der Reaktion. Magnesiumoxid entsteht erst.
+          en: The left side shows the substances before the reaction. Magnesium oxide is only formed.
+      - text: { de: Magnesium + Sauerstoff → Magnesiumoxid, en: magnesium + oxygen → magnesium oxide }
+        correct: true
+        info:
+          de: Links stehen die Stoffe, die reagieren, rechts der neue Stoff.
+          en: The reacting substances are on the left, the new substance on the right.
+  - type: self-test
+    question:
+      de: Welche Atome enthält ein Teilchen mit der Formel H₂SO₄?
+      en: Which atoms does a particle with the formula H₂SO₄ contain?
+    options:
+      - text: { de: "2 H, 4 S und 1 O", en: "2 H, 4 S and 1 O" }
+        correct: false
+        info:
+          de: Die kleine Zahl gehört zu dem Atom davor, nicht zu dem danach.
+          en: The small number belongs to the atom before it, not to the one after it.
+      - text: { de: "2 H, 1 S und 4 O", en: "2 H, 1 S and 4 O" }
+        correct: true
+        info:
+          de: S hat keine kleine Zahl, also ist es 1 Atom.
+          en: S has no small number, so it is 1 atom.

@@ -1,12 +1,22 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# becomes chemie/chemische-reaktion with the first real page (PLAN.md)
-strand: none
+strand: chemie/chemische-reaktion
 title:
   de: Reaktionsgleichungen und Stoffmengen
   en: Chemical equations and amounts of substance
 intro:
-  de: Gleiche Reaktionsgleichungen aus, indem du Atome zählst. Die Seiten dazu sind noch im Bau.
-  en: Balance chemical equations by counting atoms. The pages are still being built.
+  de: Wie schreibst du eine Reaktion mit Formeln auf? Du zählst Atome und gleichst Reaktionsgleichungen aus. Weitere Seiten folgen.
+  en: How do you write a reaction with formulas? You count atoms and balance chemical equations. More pages will follow.
 languages: [de, en]
-chapters: [demo]
+chapters: [reaktionen]
+sources:
+  - title:
+      de: Bildungsstandards im Fach Chemie für den Mittleren Schulabschluss (KMK, 2004)
+      en: Educational standards in chemistry for the intermediate school leaving certificate (KMK, 2004, German)
+    url: https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2004/2004_12_16-Bildungsstandards-Chemie.pdf
+  - title: { de: Reaktionsgleichung (Wikipedia), en: "Chemical equation (Wikipedia, German)" }
+    url: https://de.wikipedia.org/wiki/Reaktionsgleichung
+  - title: { de: Wasserstoff (Wikipedia), en: "Hydrogen (Wikipedia, German)" }
+    url: https://de.wikipedia.org/wiki/Wasserstoff
+  - title: { de: Wasserstoff (GESTIS-Stoffdatenbank), en: "Hydrogen (GESTIS substance database, German)" }
+    url: https://gestis.dguv.de/data?name=007010

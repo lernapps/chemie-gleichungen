@@ -21,6 +21,7 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
   Masse ineinander umzurechnen.“ Seiten `mol/{stoffmenge,molare-masse}`.
 - `stoechiometrische-berechnung`: „Ich kann mit einer Reaktionsgleichung berechnen, wie viel Masse eines Stoffes mit einer
   bestimmten Masse eines anderen reagiert.“ Seite `mol/massen-berechnen`.
+- Päckchen-Sicht der Atom-Bilanz (noch nicht gebaut): auf `mol/massen-berechnen`.
 - Nur wiederholt (`recap`, Seite `das-brauchst-du` je Kapitel): `wortgleichung`, `formeln-von-verbindungen`, `massenerhaltung`.
 
 ## Content structure
@@ -54,13 +55,14 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
 - Richtige Option an wechselnden Stellen; `ordering` ohne Zahlen. Rückmeldung nennt Fehler und Weg, nie das Ergebnis.
 - Zahlenfelder lesen Komma, „+6“, „−2“ (U+2212) und Einheit dahinter. Rechnen mit `masse` aus `elemente.yaml`, Rundung
   nennen.
-- Ausgleichen: `GleichungAusgleichen` (geplant), an anderen Gleichungen als in der Anzeige. Alte IDs behalten, wo die
-  Aufgabe bleibt (`koeffizient-ammoniak`); triviale alte Aufgaben entfallen.
+- Keine eigene Übungskomponente: Komponenten zeigen, geübt wird mit Blöcken. Ausgleichen und Rechnen: `generated` mit
+  einer gesuchten Zahl, Daten in `src/data/` (`gleichungen.yaml`, `formeln.yaml`), an anderen Gleichungen als in Anzeige
+  und Beispiel. Ihr `naiv(task)` in `test/naiv.ts`, Test `test/naiv.test.ts`; neue Generatoren dort eintragen.
+- Alte IDs behalten, wo die Aufgabe bleibt (`koeffizient-ammoniak`); triviale alte Aufgaben entfallen.
 
 ## Figures
 
-- `AtomBilanzAnzeige` (C-04, `src/components/`): Teilchen und Zählleiste; Aufruf und Texte: bis zur Musterseite
-  `src/demo/atom-bilanz.yaml`. Farben aus `elementfarben.yaml`; nie nur Farbe.
+- `AtomBilanzAnzeige` (C-04, `src/components/`): Teilchen und Zählleiste; Aufruf und Texte: `src/reaktionen/reaktionsgleichungen.yaml`. Farben aus `elementfarben.yaml`; nie nur Farbe.
 - Sonst selbst gezeichnete SVG oder frei lizenziert mit Nachweis; lesbar bei 360 px und im Dunkeln; `alt` und `caption`.
 
 ## Sources
@@ -68,6 +70,12 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
 Stand und Ungeprüftes im Prozessplan unter „Recherche“. Fakten aus geöffneten Quellen, eigene Sätze. Stoffwerte aus
 `daten/stoffe.yaml` vor Nutzung an der Quelle prüfen, Gefahren aus GESTIS. Versuche für zu Hause nur harmlos;
 gefährliche (Knallgas, Magnesium) ohne Mengen und ohne Anleitung.
+
+## Before the PR
+
+Zwei Schlussprüfungen, je ein neuer Agent: einer als Kind der Zielstufe (de und en), einer für Chemie, Sicherheit und
+Bildrechte. Stoffwerte, GESTIS und Lehrpläne belegen oder im PR „ungeprüft“ nennen. Kein Veröffentlichen, kein Push auf
+`main`, kein Listing (regeln.md §6).
 
 ## Adding a chapter or round
 

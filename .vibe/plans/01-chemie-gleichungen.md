@@ -27,9 +27,15 @@ Lernende stellen Reaktionsgleichungen auf, gleichen sie aus und berechnen damit 
 - Archetyp `explainer`: Erklärseiten mit Übungen und eine eigene Anzeige (Issue lernapps/apps#421).
 - Deutsch und Englisch (du/you), keine Klassenstufe in Texten (konzepte/epic/regeln.md §2).
 - Zuerst die gemeinsame Komponente C-04 `AtomBilanzAnzeige` (regeln.md §1); Seiten folgen später.
-- Die Haltepunkte Recherche und Plan samt Inhaltsmethode genehmigt der Orchestrator (regeln.md, Nachtrag 1, 2026-12-23).
-  Beide warten auf seine Antwort (offene Haltepunkte unten: wartet auf Orchestrator). Die Zeilen „Creator:“ dort
-  waren keine Bestätigung; der Hook verbietet, den Wortlaut der Aufgaben zu ändern.
+- Die Haltepunkte Recherche und Plan samt Inhaltsmethode hat die Orchestrator-Session im Auftrag des Menschen
+  genehmigt (regeln.md, Nachtrag 1; Stand a929c2d). Die Zeilen „Creator:“ dort sind nicht vom Menschen. Die Kästchen
+  sind von Hand gehakt, weil `plan done` keine Aufgaben früherer Phasen erreicht.
+- Auflage (a): keine eigene Übungskomponente. Komponenten zeigen, geübt wird mit Blöcken: `generated` mit einer
+  gesuchten Zahl. Das reicht für die Musterseite.
+- Auflage (b): Veröffentlichen, Push auf `main` und Listing entfallen (regeln.md §6); der PR `work` → `main` bleibt.
+- Auflage (c): Die Päckchen-Sicht der Atom-Bilanz gehört auf `mol/massen-berechnen`.
+- Auflage (d): vor dem PR zwei Schlussprüfungen, je ein neuer Agent: einer als Kind der Zielstufe (de und en), einer
+  für Chemie, Sicherheit und Bildrechte. Stoffwerte, GESTIS und Lehrpläne vorher belegen oder im PR „ungeprüft“ nennen.
 - Kein `scope`: keine `open-task`, kein Material eines Auftraggebers.
 
 ## Notes
@@ -57,6 +63,10 @@ Selbst geöffnet:
 - Alte Seite `reaktionen/reaktionsgleichungen` (lernapps/chemie-reaktionen, nur gelesen): Rohstoff.
 - `.vibe/research-chemie.md` (lernapps/apps): lesbar; begründet nur die `requires`, keine Inhalte zu diesen Seiten.
 - Serlo Chemie (https://de.serlo.org/chemie): Übersicht erreichbar, keine Artikel gelesen.
+
+Nachtrag Musterseite (2026-12-23): Wikipedia „Wasserstoff“ (Verbrennung liefert Wasser) und „Knallgasprobe“ (Anfang);
+GESTIS 007010 Wasserstoff (H220, H280, Explosionsgrenzen). Das Beschlagen des Glases steht in keiner dieser Stellen
+wörtlich: ungeprüft. Sicherheit zu Magnesium: ungeprüft (die Seite gibt keine Versuchsanleitung).
 
 Nicht geprüft: Wikipedia „Molare Masse“ und „Magnesiumoxid“ (HTTP 429), Lehrpläne der Länder (nur die Vermerke der
 Karte), GESTIS (vor jedem Sicherheitshinweis zu öffnen), Stoffwerte aus `daten/stoffe.yaml` (vor Nutzung zu prüfen).
@@ -108,10 +118,13 @@ Karte), GESTIS (vor jedem Sicherheitshinweis zu öffnen), Stoffwerte aus `daten/
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
       Creator: Issue lernapps/apps#421: „Er ist fertig entworfen und kann ohne Rückfrage umgesetzt werden.“
+      (Vermerk: Die Zeile „Creator:“ ist Wortlaut des Issues, stammt nicht vom Menschen und ist keine Bestätigung.)
+      Genehmiger: Orchestrator-Session im Auftrag des Menschen (regeln.md, Nachtrag 1), Stand a929c2d, mit den
+      Auflagen (a)–(d) unter „Key decisions“.
 
 ### Answers
 
@@ -160,9 +173,12 @@ Karte), GESTIS (vor jedem Sicherheitshinweis zu öffnen), Stoffwerte aus `daten/
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] (skipped: Kein Gespräch: Der Stand geht mit dem Abschlussbericht an den Auftraggeber) Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
       Creator: Issue lernapps/apps#421: „Er ist fertig entworfen und kann ohne Rückfrage umgesetzt werden.“
+      (Vermerk: Die Zeile „Creator:“ ist Wortlaut des Issues, stammt nicht vom Menschen und ist keine Bestätigung.)
+      Genehmiger: Orchestrator-Session im Auftrag des Menschen (regeln.md, Nachtrag 1), Stand a929c2d, mit den
+      Auflagen (a)–(d) unter „Key decisions“.
 
 ### Content method
 
@@ -177,10 +193,8 @@ Je Baustein (wie Lernende dorthin kommen; Fehler, den die Rückmeldung fängt):
   vor den Formeln gerechnet; diese Zahlen vergessen; Stoff verschwinde beim Verbrennen.
 
 Muster (nach regeln.md §4):
-- Zahlen ausgleichen: Übungskomponente `GleichungAusgleichen` (Zahlenfelder, ohne Zählleiste; Gleichungen nicht aus der
-  Anzeige). Grund für eine Komponente: mehrere gesuchte Zahlen, jede gekürzte Lösung prüfen, `naiv(task)` testen.
-- Rechnen: Übungskomponente oder `generated` mit Datei in `src/data/`, je mit `naiv(task)`-Test über 67 Seeds (mind.
-  70 % falsch, keine feste Antwort über 30 %).
+- Zahlen ausgleichen und rechnen: `generated` mit einer gesuchten Zahl und Daten in `src/data/`; keine eigene
+  Übungskomponente. `naiv(task)` steht in `test/naiv.ts`, der Test über 67 Seeds in `test/naiv.test.ts`.
 - Konzeptfragen: `single-choice` und `matching` mit den Fehlvorstellungen als Ablenkern; kein `ordering` mit Zahlen.
 - Anzeige `AtomBilanzAnzeige` (C-04): nur ausprobieren, prüft nichts.
 
@@ -215,11 +229,11 @@ Neues Kapitel: Ordner in `src/`, `chapter.yaml`, Eintrag in `chapters` von `src/
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [x] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite: Kapitel 1, Gleichung ausgleichen, mit C-04 und generated-Übung
+- [x] Musterseite: Kapitel 1, Gleichung ausgleichen, mit C-04 und generated-Übung
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
@@ -236,6 +250,11 @@ Neues Kapitel: Ordner in `src/`, `chapter.yaml`, Eintrag in `chapters` von `src/
 - [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
+
+Übersprungen nach Auflage (b) und regeln.md §6 (Merge und Katalogeintrag machen Mensch und Orchestrator): die Aufgaben
+„Checkpoint: publish“, „Load skill `lernapps-commit`. Publish …“, „Load skill `lernapps-listing`“, „Commit this plan on
+`main` and push it“, „Checkpoint: list“, „If the plan changed since its last push …“ und „Entry draft“. Es gibt keinen
+Push auf `main`. Der PR `work` → `main` bleibt.
 
 <!--
 - Put the app on GitHub, publish it with the creator's yes, then list it. A push to `main` publishes.
