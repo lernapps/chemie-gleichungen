@@ -51,7 +51,7 @@ bedienst du:** „Zurück“ und „Nächster Schritt“.
 
 Interaktiv: Bild: Ein Glas auf der Waage. Nacheinander liegen darin 12,0 g Kohlenstoff, 55,8 g Eisen und 24,3 g Magnesium.
 
-Drei ganz verschiedene Massen. Trotzdem stecken in jedem Glas gleich viele Atome. Wie kann man das wissen, wenn
+Drei ganz verschiedene Massen. Trotzdem stecken in jedem Glas ungefähr gleich viele Atome. Wie kann man das wissen, wenn
 man Atome nicht zählen kann?
 
 ### In Päckchen zählen
@@ -87,6 +87,8 @@ Rechne mit 6,02 · 10²³ Teilchen je Mol. Runde nur, wenn mehr als zwei Nachkom
 - Aufgabe `atome-im-mol` (unten)
 
 - Aufgabe `gleiche-stoffmenge` (unten)
+
+- Aufgabe `atomzahl` (unten)
 
 ### Aufgabe teilchen-aus-mol
 
@@ -265,9 +267,62 @@ Nr. | a.n | a.formel | a.element | a.index | Lösung | F1 | F2 | F3
 - Aufgabe: In einem Glas liegen 2 mol Eisen, in einem anderen 2 mol Schwefel. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Beide Gläser wiegen gleich viel. – Gleich viele Teilchen heißt nicht gleiche Masse. Ein Eisen-Atom ist schwerer als ein Schwefel-Atom.
+  - ✗ Beide Gläser wiegen gleich viel. – Vergleiche: Wiegt ein Eisen-Atom so viel wie ein Schwefel-Atom?
   - ✓ Beide enthalten gleich viele Teilchen. – Die Stoffmenge zählt Teilchen. 2 mol sind in beiden Fällen 2 Päckchen.
-  - ✗ Das Eisen-Glas enthält mehr Teilchen, weil Eisen schwerer ist. – Die Masse ändert nichts an der Zahl der Päckchen. 2 mol sind 2 Päckchen.
+  - ✗ Das Eisen-Glas enthält mehr Teilchen, weil Eisen schwerer ist. – Was zählt die Einheit Mol?
 - Lösung: Beide enthalten gleich viele Teilchen.
 - Erklärung: Gleiche Stoffmenge heißt gleich viele Teilchen. Die Massen können trotzdem verschieden sein.
 - Link: [../?via=tutor#gleiche-stoffmenge](../?via=tutor#gleiche-stoffmenge)
+
+### Aufgabe atomzahl
+
+- Aufgabe: „Zum Schluss zwei Schritte: {a.n} mol {a.formel}. Wie viele {a.element}-Atome sind das? Gib die Zahl vor · 10²³ an und rechne mit 6,02 · 10²³ je mol. Prüfe: Gezählt sind Atome, nicht Teilchen {a.formel}.“
+- Antwortformat: eine Zahl eintippen
+- Tipp der App: „Überlege zuerst, wie viel mol der gesuchten Atome darin stecken. Danach zählst du sie.“
+- Lösungsweg:
+  - {a.n} mol · {a.index} = {a.atome} mol {a.element}-Atome.
+  - {a.atome} · 6,02 · 10²³ = {answer} · 10²³ Atome.
+- Typische Fehler und was die App sagt:
+  - F1: „Du hast die Teilchen der Verbindung gezählt. Gefragt sind die Atome darin.“
+  - F2: „Das ist die Stoffmenge der Atome in mol. Gefragt ist, wie viele Atome das sind.“
+- Link zu Nummer n: `../?atomzahl=n&via=tutor#atomzahl`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
+
+```
+Nr. | a.n | a.formel | a.element | a.index | a.atome | Lösung | F1 | F2
+1 | 0,5 | CH₄ | H | 4 | 2 | 12,04 | 3,01 | 2
+2 | 3 | C₃H₈ | H | 8 | 24 | 144,48 | 18,06 | 24
+3 | 3 | Cl₂ | Cl | 2 | 6 | 36,12 | 18,06 | 6
+4 | 4 | H₂SO₄ | H | 2 | 8 | 48,16 | 24,08 | 8
+5 | 4 | H₂O | H | 2 | 8 | 48,16 | 24,08 | 8
+6 | 0,5 | O₂ | O | 2 | 1 | 6,02 | 3,01 | 1
+7 | 5 | CO₂ | O | 2 | 10 | 60,2 | 30,1 | 10
+8 | 0,5 | Fe₂O₃ | Fe | 2 | 1 | 6,02 | 3,01 | 1
+9 | 1,5 | H₂S | H | 2 | 3 | 18,06 | 9,03 | 3
+10 | 3 | CH₄ | H | 4 | 12 | 72,24 | 18,06 | 12
+11 | 1,5 | CO₂ | O | 2 | 3 | 18,06 | 9,03 | 3
+12 | 0,5 | H₂O | H | 2 | 1 | 6,02 | 3,01 | 1
+13 | 4 | Na₂O | Na | 2 | 8 | 48,16 | 24,08 | 8
+14 | 3 | NH₃ | H | 3 | 9 | 54,18 | 18,06 | 9
+15 | 5 | CaCO₃ | O | 3 | 15 | 90,3 | 30,1 | 15
+16 | 5 | Fe₂O₃ | O | 3 | 15 | 90,3 | 30,1 | 15
+17 | 0,5 | Na₂O | Na | 2 | 1 | 6,02 | 3,01 | 1
+18 | 5 | N₂ | N | 2 | 10 | 60,2 | 30,1 | 10
+19 | 3 | CaCl₂ | Cl | 2 | 6 | 36,12 | 18,06 | 6
+20 | 0,5 | C₃H₈ | H | 8 | 4 | 24,08 | 3,01 | 4
+21 | 2 | Fe₂O₃ | O | 3 | 6 | 36,12 | 12,04 | 6
+22 | 5 | H₂S | H | 2 | 10 | 60,2 | 30,1 | 10
+23 | 3 | Al₂O₃ | O | 3 | 9 | 54,18 | 18,06 | 9
+24 | 3 | C₃H₈ | C | 3 | 9 | 54,18 | 18,06 | 9
+25 | 1,5 | Al₂O₃ | Al | 2 | 3 | 18,06 | 9,03 | 3
+26 | 4 | Fe₂O₃ | Fe | 2 | 8 | 48,16 | 24,08 | 8
+27 | 5 | Al₂O₃ | Al | 2 | 10 | 60,2 | 30,1 | 10
+28 | 0,5 | H₂SO₄ | H | 2 | 1 | 6,02 | 3,01 | 1
+29 | 4 | SO₂ | O | 2 | 8 | 48,16 | 24,08 | 8
+30 | 4 | O₂ | O | 2 | 8 | 48,16 | 24,08 | 8
+31 | 1,5 | H₂SO₄ | O | 4 | 6 | 36,12 | 9,03 | 6
+32 | 1,5 | N₂ | N | 2 | 3 | 18,06 | 9,03 | 3
+33 | 4 | H₂SO₄ | O | 4 | 16 | 96,32 | 24,08 | 16
+34 | 2 | CaCO₃ | O | 3 | 6 | 36,12 | 12,04 | 6
+35 | 0,5 | SO₂ | O | 2 | 1 | 6,02 | 3,01 | 1
+```

@@ -194,7 +194,7 @@ No. | g.gleichung | g.n1 | g.geg | g.ges | g.b | g.a | Solution | F1 | F2 | F3
 
 ### Exercise masse-berechnen
 
-- Task: „All three steps. {g.gleichung}: {g.m1} g of {g.geg} react. M({g.geg}) = {g.mGeg} g/mol, M({g.ges}) = {g.mGes} g/mol. Which mass of {g.ges} in g goes with it? Write down all three steps and check the units.“
+- Task: „All three steps. {g.gleichung}: {g.m1} g of {g.geg} react. M({g.geg}) = {g.mGeg} g/mol, M({g.ges}) = {g.mGes} g/mol. Which mass of {g.ges} in g goes with it? Write down all three steps. Round the final mass to one decimal place and check the units.“
 - Answer format: type a number (g)
 - The app's hint: „Steps: n1 = m ÷ M, then use the numbers before the formulas for n2, then m2 = n2 × M.“
 - Steps of the solution:
@@ -203,36 +203,41 @@ No. | g.gleichung | g.n1 | g.geg | g.ges | g.b | g.a | Solution | F1 | F2 | F3
   - m({g.ges}) = {g.n2} mol × {g.mGes} g/mol ≈ {answer} g.
 - Typical mistakes and what the app says:
   - F1: „Check two things. The numbers before the formulas apply to moles, not to grams. And step 3 needs the molar mass of the wanted substance.“
-  - F2: „You forgot the numbers before the formulas. How many mol of the wanted substance go with it?“
+  - F2: „Your way is right. Round the result to one decimal place at the end, rounding 5 up.“
+  - F3: „Your way is right. Round the result to one decimal place at the end, rounding 5 up.“
+  - F4: „You took over the grams. Equal mass does not mean they belong together: convert to moles first.“
+  - F5: „You swapped the ratio. The number before the wanted substance goes on top of the fraction.“
+  - F6: „That is the amount in mol. The mass in g is wanted.“
+  - F7: „You forgot the numbers before the formulas. How many mol of the wanted substance go with it?“
 - Link to number n: `../?masse-berechnen=n&via=tutor#masse-berechnen`
 - Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there. `{answer}` is the solution.
 
 ```
-No. | g.gleichung | g.m1 | g.geg | g.mGeg | g.ges | g.mGes | g.n1 | g.b | g.a | g.n2 | Solution | F1 | F2
-1 | 2 Na + Cl₂ → 2 NaCl | 11.5 | Na | 23.0 | Cl₂ | 71.0 | 0.5 | 1 | 2 | 0.25 | 17.8 g | 5.8 | 35.5
-2 | 2 H₂ + O₂ → 2 H₂O | 16 | O₂ | 32.0 | H₂O | 18.0 | 0.5 | 2 | 1 | 1 | 18 g | 32 | 9
-3 | 4 Al + 3 O₂ → 2 Al₂O₃ | 54 | Al | 27.0 | O₂ | 32.0 | 2 | 3 | 4 | 1.5 | 48 g | 40.5 | 64
-4 | 2 H₂ + O₂ → 2 H₂O | 4 | H₂ | 2.0 | O₂ | 32.0 | 2 | 1 | 2 | 1 | 32 g | 2 | 64
-5 | 2 Mg + O₂ → 2 MgO | 97.2 | Mg | 24.3 | O₂ | 32.0 | 4 | 1 | 2 | 2 | 64 g | 48.6 | 128
-6 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 24 | CH₄ | 16.0 | H₂O | 18.0 | 1.5 | 2 | 1 | 3 | 54 g | 48 | 27
-7 | 4 Al + 3 O₂ → 2 Al₂O₃ | 108 | Al | 27.0 | O₂ | 32.0 | 4 | 3 | 4 | 3 | 96 g | 81 | 128
-8 | N₂ + 3 H₂ → 2 NH₃ | 14 | N₂ | 28.0 | H₂ | 2.0 | 0.5 | 3 | 1 | 1.5 | 3 g | 42 | 1
-9 | 2 H₂ + O₂ → 2 H₂O | 6 | H₂ | 2.0 | O₂ | 32.0 | 3 | 1 | 2 | 1.5 | 48 g | 3 | 96
-10 | N₂ + 3 H₂ → 2 NH₃ | 12 | H₂ | 2.0 | NH₃ | 17.0 | 6 | 2 | 3 | 4 | 68 g | 8 | 102
-11 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 48 | CH₄ | 16.0 | H₂O | 18.0 | 3 | 2 | 1 | 6 | 108 g | 96 | 54
-12 | 2 Na + Cl₂ → 2 NaCl | 106.5 | Cl₂ | 71.0 | NaCl | 58.5 | 1.5 | 2 | 1 | 3 | 175.5 g | 213 | 87.8
-13 | N₂ + 3 H₂ → 2 NH₃ | 3 | H₂ | 2.0 | NH₃ | 17.0 | 1.5 | 2 | 3 | 1 | 17 g | 2 | 25.5
-14 | 4 Al + 3 O₂ → 2 Al₂O₃ | 48 | O₂ | 32.0 | Al₂O₃ | 102.0 | 1.5 | 2 | 3 | 1 | 102 g | 32 | 153
-15 | N₂ + 3 H₂ → 2 NH₃ | 56 | N₂ | 28.0 | H₂ | 2.0 | 2 | 3 | 1 | 6 | 12 g | 168 | 4
-16 | N₂ + 3 H₂ → 2 NH₃ | 42 | N₂ | 28.0 | NH₃ | 17.0 | 1.5 | 2 | 1 | 3 | 51 g | 84 | 25.5
-17 | 4 Al + 3 O₂ → 2 Al₂O₃ | 192 | O₂ | 32.0 | Al₂O₃ | 102.0 | 6 | 2 | 3 | 4 | 408 g | 128 | 612
-18 | 2 Mg + O₂ → 2 MgO | 80 | O₂ | 32.0 | MgO | 40.3 | 2.5 | 2 | 1 | 5 | 201.5 g | 160 | 100.8
-19 | 2 H₂ + O₂ → 2 H₂O | 10 | H₂ | 2.0 | O₂ | 32.0 | 5 | 1 | 2 | 2.5 | 80 g | 5 | 160
-20 | 2 H₂ + O₂ → 2 H₂O | 96 | O₂ | 32.0 | H₂O | 18.0 | 3 | 2 | 1 | 6 | 108 g | 192 | 54
-21 | 2 Mg + O₂ → 2 MgO | 72.9 | Mg | 24.3 | O₂ | 32.0 | 3 | 1 | 2 | 1.5 | 48 g | 36.5 | 96
-22 | 4 Al + 3 O₂ → 2 Al₂O₃ | 81 | Al | 27.0 | Al₂O₃ | 102.0 | 3 | 2 | 4 | 1.5 | 153 g | 40.5 | 306
-23 | N₂ + 3 H₂ → 2 NH₃ | 84 | N₂ | 28.0 | NH₃ | 17.0 | 3 | 2 | 1 | 6 | 102 g | 168 | 51
-24 | 2 H₂ + O₂ → 2 H₂O | 48 | O₂ | 32.0 | H₂O | 18.0 | 1.5 | 2 | 1 | 3 | 54 g | 96 | 27
+No. | g.gleichung | g.m1 | g.geg | g.mGeg | g.ges | g.mGes | g.n1 | g.b | g.a | g.n2 | Solution | F1 | F2 | F3 | F4 | F5 | F6 | F7
+1 | 2 Na + Cl₂ → 2 NaCl | 11.5 | Na | 23.0 | Cl₂ | 71.0 | 0.5 | 1 | 2 | 0.25 | 17.8 g | 5.8 | 17.75 | 17.7 | 11.5 | 71 | 0.25 | 35.5
+2 | 2 H₂ + O₂ → 2 H₂O | 16 | O₂ | 32.0 | H₂O | 18.0 | 0.5 | 2 | 1 | 1 | 18 g | 32 | -1 | -1 | 16 | 4.5 | 1 | 9
+3 | 4 Al + 3 O₂ → 2 Al₂O₃ | 54 | Al | 27.0 | O₂ | 32.0 | 2 | 3 | 4 | 1.5 | 48 g | 40.5 | -1 | -1 | 54 | 85.3 | 1.5 | 64
+4 | 2 H₂ + O₂ → 2 H₂O | 4 | H₂ | 2.0 | O₂ | 32.0 | 2 | 1 | 2 | 1 | 32 g | 2 | -1 | -1 | 4 | 128 | 1 | 64
+5 | 2 Mg + O₂ → 2 MgO | 97.2 | Mg | 24.3 | O₂ | 32.0 | 4 | 1 | 2 | 2 | 64 g | 48.6 | -1 | -1 | 97.2 | 256 | 2 | 128
+6 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 24 | CH₄ | 16.0 | H₂O | 18.0 | 1.5 | 2 | 1 | 3 | 54 g | 48 | -1 | -1 | 24 | 13.5 | 3 | 27
+7 | 4 Al + 3 O₂ → 2 Al₂O₃ | 108 | Al | 27.0 | O₂ | 32.0 | 4 | 3 | 4 | 3 | 96 g | 81 | -1 | -1 | 108 | 170.7 | 3 | 128
+8 | N₂ + 3 H₂ → 2 NH₃ | 14 | N₂ | 28.0 | H₂ | 2.0 | 0.5 | 3 | 1 | 1.5 | 3 g | 42 | -1 | -1 | 14 | 0.3 | 1.5 | 1
+9 | 2 H₂ + O₂ → 2 H₂O | 6 | H₂ | 2.0 | O₂ | 32.0 | 3 | 1 | 2 | 1.5 | 48 g | 3 | -1 | -1 | 6 | 192 | 1.5 | 96
+10 | N₂ + 3 H₂ → 2 NH₃ | 12 | H₂ | 2.0 | NH₃ | 17.0 | 6 | 2 | 3 | 4 | 68 g | 8 | -1 | -1 | 12 | 153 | 4 | 102
+11 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 48 | CH₄ | 16.0 | H₂O | 18.0 | 3 | 2 | 1 | 6 | 108 g | 96 | -1 | -1 | 48 | 27 | 6 | 54
+12 | 2 Na + Cl₂ → 2 NaCl | 106.5 | Cl₂ | 71.0 | NaCl | 58.5 | 1.5 | 2 | 1 | 3 | 175.5 g | 213 | -1 | -1 | 106.5 | 43.9 | 3 | 87.8
+13 | N₂ + 3 H₂ → 2 NH₃ | 3 | H₂ | 2.0 | NH₃ | 17.0 | 1.5 | 2 | 3 | 1 | 17 g | 2 | -1 | -1 | 3 | 38.3 | 1 | 25.5
+14 | 4 Al + 3 O₂ → 2 Al₂O₃ | 48 | O₂ | 32.0 | Al₂O₃ | 102.0 | 1.5 | 2 | 3 | 1 | 102 g | 32 | -1 | -1 | 48 | 229.5 | 1 | 153
+15 | N₂ + 3 H₂ → 2 NH₃ | 56 | N₂ | 28.0 | H₂ | 2.0 | 2 | 3 | 1 | 6 | 12 g | 168 | -1 | -1 | 56 | 1.3 | 6 | 4
+16 | N₂ + 3 H₂ → 2 NH₃ | 42 | N₂ | 28.0 | NH₃ | 17.0 | 1.5 | 2 | 1 | 3 | 51 g | 84 | -1 | -1 | 42 | 12.8 | 3 | 25.5
+17 | 4 Al + 3 O₂ → 2 Al₂O₃ | 192 | O₂ | 32.0 | Al₂O₃ | 102.0 | 6 | 2 | 3 | 4 | 408 g | 128 | -1 | -1 | 192 | 918 | 4 | 612
+18 | 2 Mg + O₂ → 2 MgO | 80 | O₂ | 32.0 | MgO | 40.3 | 2.5 | 2 | 1 | 5 | 201.5 g | 160 | -1 | -1 | 80 | 50.4 | 5 | 100.8
+19 | 2 H₂ + O₂ → 2 H₂O | 10 | H₂ | 2.0 | O₂ | 32.0 | 5 | 1 | 2 | 2.5 | 80 g | 5 | -1 | -1 | 10 | 320 | 2.5 | 160
+20 | 2 H₂ + O₂ → 2 H₂O | 96 | O₂ | 32.0 | H₂O | 18.0 | 3 | 2 | 1 | 6 | 108 g | 192 | -1 | -1 | 96 | 27 | 6 | 54
+21 | 2 Mg + O₂ → 2 MgO | 72.9 | Mg | 24.3 | O₂ | 32.0 | 3 | 1 | 2 | 1.5 | 48 g | 36.5 | -1 | -1 | 72.9 | 192 | 1.5 | 96
+22 | 4 Al + 3 O₂ → 2 Al₂O₃ | 81 | Al | 27.0 | Al₂O₃ | 102.0 | 3 | 2 | 4 | 1.5 | 153 g | 40.5 | -1 | -1 | 81 | 612 | 1.5 | 306
+23 | N₂ + 3 H₂ → 2 NH₃ | 84 | N₂ | 28.0 | NH₃ | 17.0 | 3 | 2 | 1 | 6 | 102 g | 168 | -1 | -1 | 84 | 25.5 | 6 | 51
+24 | 2 H₂ + O₂ → 2 H₂O | 48 | O₂ | 32.0 | H₂O | 18.0 | 1.5 | 2 | 1 | 3 | 54 g | 96 | -1 | -1 | 48 | 13.5 | 3 | 27
 ```
 
 ### Exercise natron-soda
@@ -241,9 +246,11 @@ No. | g.gleichung | g.m1 | g.geg | g.mGeg | g.ges | g.mGes | g.n1 | g.b | g.a | 
 - Answer format: type a number (g)
 - Solution: 13.3 g
 - Explanation: n = 0.25 mol of baking soda, 0.125 mol of soda, m = 0.125 mol × 106.0 g/mol = 13.25 g ≈ 13.3 g. The same way gives the 5.3 g that the balance showed for 8.4 g of baking soda.
-- The app's hint: n(baking soda) = 21.0 g ÷ 84.0 g/mol. Halve it because of 2 : 1, then times 106.0.
+- The app's hint: Go through the three steps. Watch the 2 before NaHCO₃.
 - Typical mistakes and what the app says:
-  - 26.5: You forgot the 2 before NaHCO₃. 2 mol of baking soda give only 1 mol of soda.
-  - 10.5: You halved the grams. The ratio 2 to 1 is for moles, not grams.
+  - 13.25: Your way is right. Round the result to one decimal place at the end, rounding 5 up.
+  - 13.2: Your way is right. Round the result to one decimal place at the end, rounding 5 up.
+  - 26.5: You left out the numbers before the formulas. How many mol of soda go with the baking soda?
+  - 10.5: The numbers before the formulas are for moles, not for grams.
   - 21: On heating water and gas escape. The product alone weighs less.
 - Link: [../?via=tutor#natron-soda](../?via=tutor#natron-soda)

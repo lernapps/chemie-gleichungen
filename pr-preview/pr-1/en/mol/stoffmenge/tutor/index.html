@@ -53,7 +53,7 @@ portion is a certain quantity of a substance.</p>
 <p><strong>What you see:</strong> the balance set to zero with an empty jar, then one portion after another. <strong>What you
 do:</strong> “Back” and “Next step”.</p>
 <p>Interactive: Picture: a jar on a balance. It holds 12.0 g of carbon, 55.8 g of iron and 24.3 g of magnesium, one after another.</p>
-<p>Three very different masses. Still, each jar holds the same number of atoms. How can anyone know that if
+<p>Three very different masses. Still, each jar holds about the same number of atoms. How can anyone know that if
 atoms cannot be counted?</p>
 <h3>Counting in packets</h3>
 <p>Eggs are counted in dozens. Atoms, molecules and other particles are far too small and far too many. So
@@ -81,6 +81,8 @@ with 23 zeros.</p>
 <li><p>Exercise <code>atome-im-mol</code> (below)</p>
 </li>
 <li><p>Exercise <code>gleiche-stoffmenge</code> (below)</p>
+</li>
+<li><p>Exercise <code>atomzahl</code> (below)</p>
 </li>
 </ul>
 <h3>Exercise teilchen-aus-mol</h3>
@@ -266,15 +268,70 @@ with 23 zeros.</p>
 <li>Task: One jar holds 2 mol of iron, another 2 mol of sulfur. What is right?</li>
 <li>Answer format: choose one answer</li>
 <li>Choices (✓ right, ✗ wrong, with the app&#39;s message):<ul>
-<li>✗ Both jars weigh the same. – Equally many particles do not mean equal mass. An iron atom is heavier than a sulfur atom.</li>
+<li>✗ Both jars weigh the same. – Compare: does an iron atom weigh as much as a sulfur atom?</li>
 <li>✓ Both contain the same number of particles. – The amount of substance counts particles. 2 mol are 2 packets in both cases.</li>
-<li>✗ The iron jar holds more particles because iron is heavier. – Mass does not change the number of packets. 2 mol are 2 packets.</li>
+<li>✗ The iron jar holds more particles because iron is heavier. – What does the unit mole count?</li>
 </ul>
 </li>
 <li>Solution: Both contain the same number of particles.</li>
 <li>Explanation: Equal amount of substance means equally many particles. The masses can still differ.</li>
 <li>Link: <a href="../?via=tutor#gleiche-stoffmenge">../?via=tutor#gleiche-stoffmenge</a></li>
 </ul>
+<h3>Exercise atomzahl</h3>
+<ul>
+<li>Task: „Two steps to finish: {a.n} mol of {a.formel}. How many {a.element} atoms is that? Give the number in front of × 10²³ and use 6.02 × 10²³ per mol. Check: you count atoms, not particles of {a.formel}.“</li>
+<li>Answer format: type a number</li>
+<li>The app&#39;s hint: „First think about how many mol of the wanted atoms there are. Then count them.“</li>
+<li>Steps of the solution:<ul>
+<li>{a.n} mol × {a.index} = {a.atome} mol of {a.element} atoms.</li>
+<li>{a.atome} × 6.02 × 10²³ = {answer} × 10²³ atoms.</li>
+</ul>
+</li>
+<li>Typical mistakes and what the app says:<ul>
+<li>F1: „You counted the particles of the compound. The question is about the atoms inside them.“</li>
+<li>F2: „That is the amount of the atoms in mol. The question is how many atoms that is.“</li>
+</ul>
+</li>
+<li>Link to number n: <code>../?atomzahl=n&amp;via=tutor#atomzahl</code></li>
+<li>Tasks by number: the values for <code>{…}</code>, the solution and what the mistakes give. A mistake without a column has no fixed value; the app&#39;s message says whether it is there. <code>{answer}</code> is the solution.</li>
+</ul>
+<pre><code>No. | a.n | a.formel | a.element | a.index | a.atome | Solution | F1 | F2
+1 | 0.5 | CH₄ | H | 4 | 2 | 12.04 | 3.01 | 2
+2 | 3 | C₃H₈ | H | 8 | 24 | 144.48 | 18.06 | 24
+3 | 3 | Cl₂ | Cl | 2 | 6 | 36.12 | 18.06 | 6
+4 | 4 | H₂SO₄ | H | 2 | 8 | 48.16 | 24.08 | 8
+5 | 4 | H₂O | H | 2 | 8 | 48.16 | 24.08 | 8
+6 | 0.5 | O₂ | O | 2 | 1 | 6.02 | 3.01 | 1
+7 | 5 | CO₂ | O | 2 | 10 | 60.2 | 30.1 | 10
+8 | 0.5 | Fe₂O₃ | Fe | 2 | 1 | 6.02 | 3.01 | 1
+9 | 1.5 | H₂S | H | 2 | 3 | 18.06 | 9.03 | 3
+10 | 3 | CH₄ | H | 4 | 12 | 72.24 | 18.06 | 12
+11 | 1.5 | CO₂ | O | 2 | 3 | 18.06 | 9.03 | 3
+12 | 0.5 | H₂O | H | 2 | 1 | 6.02 | 3.01 | 1
+13 | 4 | Na₂O | Na | 2 | 8 | 48.16 | 24.08 | 8
+14 | 3 | NH₃ | H | 3 | 9 | 54.18 | 18.06 | 9
+15 | 5 | CaCO₃ | O | 3 | 15 | 90.3 | 30.1 | 15
+16 | 5 | Fe₂O₃ | O | 3 | 15 | 90.3 | 30.1 | 15
+17 | 0.5 | Na₂O | Na | 2 | 1 | 6.02 | 3.01 | 1
+18 | 5 | N₂ | N | 2 | 10 | 60.2 | 30.1 | 10
+19 | 3 | CaCl₂ | Cl | 2 | 6 | 36.12 | 18.06 | 6
+20 | 0.5 | C₃H₈ | H | 8 | 4 | 24.08 | 3.01 | 4
+21 | 2 | Fe₂O₃ | O | 3 | 6 | 36.12 | 12.04 | 6
+22 | 5 | H₂S | H | 2 | 10 | 60.2 | 30.1 | 10
+23 | 3 | Al₂O₃ | O | 3 | 9 | 54.18 | 18.06 | 9
+24 | 3 | C₃H₈ | C | 3 | 9 | 54.18 | 18.06 | 9
+25 | 1.5 | Al₂O₃ | Al | 2 | 3 | 18.06 | 9.03 | 3
+26 | 4 | Fe₂O₃ | Fe | 2 | 8 | 48.16 | 24.08 | 8
+27 | 5 | Al₂O₃ | Al | 2 | 10 | 60.2 | 30.1 | 10
+28 | 0.5 | H₂SO₄ | H | 2 | 1 | 6.02 | 3.01 | 1
+29 | 4 | SO₂ | O | 2 | 8 | 48.16 | 24.08 | 8
+30 | 4 | O₂ | O | 2 | 8 | 48.16 | 24.08 | 8
+31 | 1.5 | H₂SO₄ | O | 4 | 6 | 36.12 | 9.03 | 6
+32 | 1.5 | N₂ | N | 2 | 3 | 18.06 | 9.03 | 3
+33 | 4 | H₂SO₄ | O | 4 | 16 | 96.32 | 24.08 | 16
+34 | 2 | CaCO₃ | O | 3 | 6 | 36.12 | 12.04 | 6
+35 | 0.5 | SO₂ | O | 2 | 1 | 6.02 | 3.01 | 1
+</code></pre>
 </main>
 </body>
 </html>

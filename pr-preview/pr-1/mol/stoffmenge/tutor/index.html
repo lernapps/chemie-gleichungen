@@ -53,7 +53,7 @@ Stoffportion ist eine bestimmte Menge eines Stoffes.</p>
 <p><strong>Das siehst du:</strong> die Waage mit leerem Glas auf null gestellt, dann eine Portion nach der anderen. <strong>Das
 bedienst du:</strong> „Zurück“ und „Nächster Schritt“.</p>
 <p>Interaktiv: Bild: Ein Glas auf der Waage. Nacheinander liegen darin 12,0 g Kohlenstoff, 55,8 g Eisen und 24,3 g Magnesium.</p>
-<p>Drei ganz verschiedene Massen. Trotzdem stecken in jedem Glas gleich viele Atome. Wie kann man das wissen, wenn
+<p>Drei ganz verschiedene Massen. Trotzdem stecken in jedem Glas ungefähr gleich viele Atome. Wie kann man das wissen, wenn
 man Atome nicht zählen kann?</p>
 <h3>In Päckchen zählen</h3>
 <p>Eier zählt man im Dutzend. Atome, Moleküle und andere Teilchen sind viel zu klein und viel zu viele. Deshalb
@@ -81,6 +81,8 @@ eine 1 mit 23 Nullen.</p>
 <li><p>Aufgabe <code>atome-im-mol</code> (unten)</p>
 </li>
 <li><p>Aufgabe <code>gleiche-stoffmenge</code> (unten)</p>
+</li>
+<li><p>Aufgabe <code>atomzahl</code> (unten)</p>
 </li>
 </ul>
 <h3>Aufgabe teilchen-aus-mol</h3>
@@ -266,15 +268,70 @@ eine 1 mit 23 Nullen.</p>
 <li>Aufgabe: In einem Glas liegen 2 mol Eisen, in einem anderen 2 mol Schwefel. Was stimmt?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✗ Beide Gläser wiegen gleich viel. – Gleich viele Teilchen heißt nicht gleiche Masse. Ein Eisen-Atom ist schwerer als ein Schwefel-Atom.</li>
+<li>✗ Beide Gläser wiegen gleich viel. – Vergleiche: Wiegt ein Eisen-Atom so viel wie ein Schwefel-Atom?</li>
 <li>✓ Beide enthalten gleich viele Teilchen. – Die Stoffmenge zählt Teilchen. 2 mol sind in beiden Fällen 2 Päckchen.</li>
-<li>✗ Das Eisen-Glas enthält mehr Teilchen, weil Eisen schwerer ist. – Die Masse ändert nichts an der Zahl der Päckchen. 2 mol sind 2 Päckchen.</li>
+<li>✗ Das Eisen-Glas enthält mehr Teilchen, weil Eisen schwerer ist. – Was zählt die Einheit Mol?</li>
 </ul>
 </li>
 <li>Lösung: Beide enthalten gleich viele Teilchen.</li>
 <li>Erklärung: Gleiche Stoffmenge heißt gleich viele Teilchen. Die Massen können trotzdem verschieden sein.</li>
 <li>Link: <a href="../?via=tutor#gleiche-stoffmenge">../?via=tutor#gleiche-stoffmenge</a></li>
 </ul>
+<h3>Aufgabe atomzahl</h3>
+<ul>
+<li>Aufgabe: „Zum Schluss zwei Schritte: {a.n} mol {a.formel}. Wie viele {a.element}-Atome sind das? Gib die Zahl vor · 10²³ an und rechne mit 6,02 · 10²³ je mol. Prüfe: Gezählt sind Atome, nicht Teilchen {a.formel}.“</li>
+<li>Antwortformat: eine Zahl eintippen</li>
+<li>Tipp der App: „Überlege zuerst, wie viel mol der gesuchten Atome darin stecken. Danach zählst du sie.“</li>
+<li>Lösungsweg:<ul>
+<li>{a.n} mol · {a.index} = {a.atome} mol {a.element}-Atome.</li>
+<li>{a.atome} · 6,02 · 10²³ = {answer} · 10²³ Atome.</li>
+</ul>
+</li>
+<li>Typische Fehler und was die App sagt:<ul>
+<li>F1: „Du hast die Teilchen der Verbindung gezählt. Gefragt sind die Atome darin.“</li>
+<li>F2: „Das ist die Stoffmenge der Atome in mol. Gefragt ist, wie viele Atome das sind.“</li>
+</ul>
+</li>
+<li>Link zu Nummer n: <code>../?atomzahl=n&amp;via=tutor#atomzahl</code></li>
+<li>Aufgaben nach Nummer: die Werte für <code>{…}</code>, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. <code>{answer}</code> ist die Lösung.</li>
+</ul>
+<pre><code>Nr. | a.n | a.formel | a.element | a.index | a.atome | Lösung | F1 | F2
+1 | 0,5 | CH₄ | H | 4 | 2 | 12,04 | 3,01 | 2
+2 | 3 | C₃H₈ | H | 8 | 24 | 144,48 | 18,06 | 24
+3 | 3 | Cl₂ | Cl | 2 | 6 | 36,12 | 18,06 | 6
+4 | 4 | H₂SO₄ | H | 2 | 8 | 48,16 | 24,08 | 8
+5 | 4 | H₂O | H | 2 | 8 | 48,16 | 24,08 | 8
+6 | 0,5 | O₂ | O | 2 | 1 | 6,02 | 3,01 | 1
+7 | 5 | CO₂ | O | 2 | 10 | 60,2 | 30,1 | 10
+8 | 0,5 | Fe₂O₃ | Fe | 2 | 1 | 6,02 | 3,01 | 1
+9 | 1,5 | H₂S | H | 2 | 3 | 18,06 | 9,03 | 3
+10 | 3 | CH₄ | H | 4 | 12 | 72,24 | 18,06 | 12
+11 | 1,5 | CO₂ | O | 2 | 3 | 18,06 | 9,03 | 3
+12 | 0,5 | H₂O | H | 2 | 1 | 6,02 | 3,01 | 1
+13 | 4 | Na₂O | Na | 2 | 8 | 48,16 | 24,08 | 8
+14 | 3 | NH₃ | H | 3 | 9 | 54,18 | 18,06 | 9
+15 | 5 | CaCO₃ | O | 3 | 15 | 90,3 | 30,1 | 15
+16 | 5 | Fe₂O₃ | O | 3 | 15 | 90,3 | 30,1 | 15
+17 | 0,5 | Na₂O | Na | 2 | 1 | 6,02 | 3,01 | 1
+18 | 5 | N₂ | N | 2 | 10 | 60,2 | 30,1 | 10
+19 | 3 | CaCl₂ | Cl | 2 | 6 | 36,12 | 18,06 | 6
+20 | 0,5 | C₃H₈ | H | 8 | 4 | 24,08 | 3,01 | 4
+21 | 2 | Fe₂O₃ | O | 3 | 6 | 36,12 | 12,04 | 6
+22 | 5 | H₂S | H | 2 | 10 | 60,2 | 30,1 | 10
+23 | 3 | Al₂O₃ | O | 3 | 9 | 54,18 | 18,06 | 9
+24 | 3 | C₃H₈ | C | 3 | 9 | 54,18 | 18,06 | 9
+25 | 1,5 | Al₂O₃ | Al | 2 | 3 | 18,06 | 9,03 | 3
+26 | 4 | Fe₂O₃ | Fe | 2 | 8 | 48,16 | 24,08 | 8
+27 | 5 | Al₂O₃ | Al | 2 | 10 | 60,2 | 30,1 | 10
+28 | 0,5 | H₂SO₄ | H | 2 | 1 | 6,02 | 3,01 | 1
+29 | 4 | SO₂ | O | 2 | 8 | 48,16 | 24,08 | 8
+30 | 4 | O₂ | O | 2 | 8 | 48,16 | 24,08 | 8
+31 | 1,5 | H₂SO₄ | O | 4 | 6 | 36,12 | 9,03 | 6
+32 | 1,5 | N₂ | N | 2 | 3 | 18,06 | 9,03 | 3
+33 | 4 | H₂SO₄ | O | 4 | 16 | 96,32 | 24,08 | 16
+34 | 2 | CaCO₃ | O | 3 | 6 | 36,12 | 12,04 | 6
+35 | 0,5 | SO₂ | O | 2 | 1 | 6,02 | 3,01 | 1
+</code></pre>
 </main>
 </body>
 </html>

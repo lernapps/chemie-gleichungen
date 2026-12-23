@@ -195,7 +195,7 @@ Nr. | g.gleichung | g.geg | g.n1 | g.ges | g.b | g.a | Lösung | F1 | F2 | F3
 
 ### Aufgabe masse-berechnen
 
-- Aufgabe: „Alle drei Schritte. {g.gleichung}: {g.m1} g {g.geg} reagieren. M({g.geg}) = {g.mGeg} g/mol, M({g.ges}) = {g.mGes} g/mol. Welche Masse {g.ges} in g gehört dazu? Schreibe alle drei Schritte auf und prüfe die Einheiten.“
+- Aufgabe: „Alle drei Schritte. {g.gleichung}: {g.m1} g {g.geg} reagieren. M({g.geg}) = {g.mGeg} g/mol, M({g.ges}) = {g.mGes} g/mol. Welche Masse {g.ges} in g gehört dazu? Schreibe alle drei Schritte auf. Runde die Masse am Ende auf eine Nachkommastelle und prüfe die Einheiten.“
 - Antwortformat: eine Zahl eintippen (g)
 - Tipp der App: „Schritte: n1 = m : M, dann mit den Zahlen vor den Formeln zu n2, dann m2 = n2 · M.“
 - Lösungsweg:
@@ -204,36 +204,41 @@ Nr. | g.gleichung | g.geg | g.n1 | g.ges | g.b | g.a | Lösung | F1 | F2 | F3
   - m({g.ges}) = {g.n2} mol · {g.mGes} g/mol ≈ {answer} g.
 - Typische Fehler und was die App sagt:
   - F1: „Prüfe zwei Dinge. Die Zahlen vor den Formeln gelten für Mol, nicht für Gramm. Und in Schritt 3 zählt die molare Masse des gesuchten Stoffs.“
-  - F2: „Du hast die Zahlen vor den Formeln vergessen. Wie viel mol des Gesuchten gehören dazu?“
+  - F2: „Dein Weg stimmt. Runde zum Schluss auf eine Nachkommastelle, bei 5 nach oben.“
+  - F3: „Dein Weg stimmt. Runde zum Schluss auf eine Nachkommastelle, bei 5 nach oben.“
+  - F4: „Du hast die Gramm übernommen. Gleiche Masse heißt nicht, dass es zusammengehört: Rechne zuerst in Mol um.“
+  - F5: „Du hast das Verhältnis vertauscht. Die Zahl vor dem Gesuchten steht oben im Bruch.“
+  - F6: „Das ist die Stoffmenge in mol. Gefragt ist die Masse in g.“
+  - F7: „Du hast die Zahlen vor den Formeln vergessen. Wie viel mol des Gesuchten gehören dazu?“
 - Link zu Nummer n: `../?masse-berechnen=n&via=tutor#masse-berechnen`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
 
 ```
-Nr. | g.gleichung | g.m1 | g.geg | g.mGeg | g.ges | g.mGes | g.n1 | g.b | g.a | g.n2 | Lösung | F1 | F2
-1 | 2 Na + Cl₂ → 2 NaCl | 11,5 | Na | 23,0 | Cl₂ | 71,0 | 0,5 | 1 | 2 | 0,25 | 17,8 g | 5,8 | 35,5
-2 | 2 H₂ + O₂ → 2 H₂O | 16 | O₂ | 32,0 | H₂O | 18,0 | 0,5 | 2 | 1 | 1 | 18 g | 32 | 9
-3 | 4 Al + 3 O₂ → 2 Al₂O₃ | 54 | Al | 27,0 | O₂ | 32,0 | 2 | 3 | 4 | 1,5 | 48 g | 40,5 | 64
-4 | 2 H₂ + O₂ → 2 H₂O | 4 | H₂ | 2,0 | O₂ | 32,0 | 2 | 1 | 2 | 1 | 32 g | 2 | 64
-5 | 2 Mg + O₂ → 2 MgO | 97,2 | Mg | 24,3 | O₂ | 32,0 | 4 | 1 | 2 | 2 | 64 g | 48,6 | 128
-6 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 24 | CH₄ | 16,0 | H₂O | 18,0 | 1,5 | 2 | 1 | 3 | 54 g | 48 | 27
-7 | 4 Al + 3 O₂ → 2 Al₂O₃ | 108 | Al | 27,0 | O₂ | 32,0 | 4 | 3 | 4 | 3 | 96 g | 81 | 128
-8 | N₂ + 3 H₂ → 2 NH₃ | 14 | N₂ | 28,0 | H₂ | 2,0 | 0,5 | 3 | 1 | 1,5 | 3 g | 42 | 1
-9 | 2 H₂ + O₂ → 2 H₂O | 6 | H₂ | 2,0 | O₂ | 32,0 | 3 | 1 | 2 | 1,5 | 48 g | 3 | 96
-10 | N₂ + 3 H₂ → 2 NH₃ | 12 | H₂ | 2,0 | NH₃ | 17,0 | 6 | 2 | 3 | 4 | 68 g | 8 | 102
-11 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 48 | CH₄ | 16,0 | H₂O | 18,0 | 3 | 2 | 1 | 6 | 108 g | 96 | 54
-12 | 2 Na + Cl₂ → 2 NaCl | 106,5 | Cl₂ | 71,0 | NaCl | 58,5 | 1,5 | 2 | 1 | 3 | 175,5 g | 213 | 87,8
-13 | N₂ + 3 H₂ → 2 NH₃ | 3 | H₂ | 2,0 | NH₃ | 17,0 | 1,5 | 2 | 3 | 1 | 17 g | 2 | 25,5
-14 | 4 Al + 3 O₂ → 2 Al₂O₃ | 48 | O₂ | 32,0 | Al₂O₃ | 102,0 | 1,5 | 2 | 3 | 1 | 102 g | 32 | 153
-15 | N₂ + 3 H₂ → 2 NH₃ | 56 | N₂ | 28,0 | H₂ | 2,0 | 2 | 3 | 1 | 6 | 12 g | 168 | 4
-16 | N₂ + 3 H₂ → 2 NH₃ | 42 | N₂ | 28,0 | NH₃ | 17,0 | 1,5 | 2 | 1 | 3 | 51 g | 84 | 25,5
-17 | 4 Al + 3 O₂ → 2 Al₂O₃ | 192 | O₂ | 32,0 | Al₂O₃ | 102,0 | 6 | 2 | 3 | 4 | 408 g | 128 | 612
-18 | 2 Mg + O₂ → 2 MgO | 80 | O₂ | 32,0 | MgO | 40,3 | 2,5 | 2 | 1 | 5 | 201,5 g | 160 | 100,8
-19 | 2 H₂ + O₂ → 2 H₂O | 10 | H₂ | 2,0 | O₂ | 32,0 | 5 | 1 | 2 | 2,5 | 80 g | 5 | 160
-20 | 2 H₂ + O₂ → 2 H₂O | 96 | O₂ | 32,0 | H₂O | 18,0 | 3 | 2 | 1 | 6 | 108 g | 192 | 54
-21 | 2 Mg + O₂ → 2 MgO | 72,9 | Mg | 24,3 | O₂ | 32,0 | 3 | 1 | 2 | 1,5 | 48 g | 36,5 | 96
-22 | 4 Al + 3 O₂ → 2 Al₂O₃ | 81 | Al | 27,0 | Al₂O₃ | 102,0 | 3 | 2 | 4 | 1,5 | 153 g | 40,5 | 306
-23 | N₂ + 3 H₂ → 2 NH₃ | 84 | N₂ | 28,0 | NH₃ | 17,0 | 3 | 2 | 1 | 6 | 102 g | 168 | 51
-24 | 2 H₂ + O₂ → 2 H₂O | 48 | O₂ | 32,0 | H₂O | 18,0 | 1,5 | 2 | 1 | 3 | 54 g | 96 | 27
+Nr. | g.gleichung | g.m1 | g.geg | g.mGeg | g.ges | g.mGes | g.n1 | g.b | g.a | g.n2 | Lösung | F1 | F2 | F3 | F4 | F5 | F6 | F7
+1 | 2 Na + Cl₂ → 2 NaCl | 11,5 | Na | 23,0 | Cl₂ | 71,0 | 0,5 | 1 | 2 | 0,25 | 17,8 g | 5,8 | 17,75 | 17,7 | 11,5 | 71 | 0,25 | 35,5
+2 | 2 H₂ + O₂ → 2 H₂O | 16 | O₂ | 32,0 | H₂O | 18,0 | 0,5 | 2 | 1 | 1 | 18 g | 32 | −1 | −1 | 16 | 4,5 | 1 | 9
+3 | 4 Al + 3 O₂ → 2 Al₂O₃ | 54 | Al | 27,0 | O₂ | 32,0 | 2 | 3 | 4 | 1,5 | 48 g | 40,5 | −1 | −1 | 54 | 85,3 | 1,5 | 64
+4 | 2 H₂ + O₂ → 2 H₂O | 4 | H₂ | 2,0 | O₂ | 32,0 | 2 | 1 | 2 | 1 | 32 g | 2 | −1 | −1 | 4 | 128 | 1 | 64
+5 | 2 Mg + O₂ → 2 MgO | 97,2 | Mg | 24,3 | O₂ | 32,0 | 4 | 1 | 2 | 2 | 64 g | 48,6 | −1 | −1 | 97,2 | 256 | 2 | 128
+6 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 24 | CH₄ | 16,0 | H₂O | 18,0 | 1,5 | 2 | 1 | 3 | 54 g | 48 | −1 | −1 | 24 | 13,5 | 3 | 27
+7 | 4 Al + 3 O₂ → 2 Al₂O₃ | 108 | Al | 27,0 | O₂ | 32,0 | 4 | 3 | 4 | 3 | 96 g | 81 | −1 | −1 | 108 | 170,7 | 3 | 128
+8 | N₂ + 3 H₂ → 2 NH₃ | 14 | N₂ | 28,0 | H₂ | 2,0 | 0,5 | 3 | 1 | 1,5 | 3 g | 42 | −1 | −1 | 14 | 0,3 | 1,5 | 1
+9 | 2 H₂ + O₂ → 2 H₂O | 6 | H₂ | 2,0 | O₂ | 32,0 | 3 | 1 | 2 | 1,5 | 48 g | 3 | −1 | −1 | 6 | 192 | 1,5 | 96
+10 | N₂ + 3 H₂ → 2 NH₃ | 12 | H₂ | 2,0 | NH₃ | 17,0 | 6 | 2 | 3 | 4 | 68 g | 8 | −1 | −1 | 12 | 153 | 4 | 102
+11 | CH₄ + 2 O₂ → CO₂ + 2 H₂O | 48 | CH₄ | 16,0 | H₂O | 18,0 | 3 | 2 | 1 | 6 | 108 g | 96 | −1 | −1 | 48 | 27 | 6 | 54
+12 | 2 Na + Cl₂ → 2 NaCl | 106,5 | Cl₂ | 71,0 | NaCl | 58,5 | 1,5 | 2 | 1 | 3 | 175,5 g | 213 | −1 | −1 | 106,5 | 43,9 | 3 | 87,8
+13 | N₂ + 3 H₂ → 2 NH₃ | 3 | H₂ | 2,0 | NH₃ | 17,0 | 1,5 | 2 | 3 | 1 | 17 g | 2 | −1 | −1 | 3 | 38,3 | 1 | 25,5
+14 | 4 Al + 3 O₂ → 2 Al₂O₃ | 48 | O₂ | 32,0 | Al₂O₃ | 102,0 | 1,5 | 2 | 3 | 1 | 102 g | 32 | −1 | −1 | 48 | 229,5 | 1 | 153
+15 | N₂ + 3 H₂ → 2 NH₃ | 56 | N₂ | 28,0 | H₂ | 2,0 | 2 | 3 | 1 | 6 | 12 g | 168 | −1 | −1 | 56 | 1,3 | 6 | 4
+16 | N₂ + 3 H₂ → 2 NH₃ | 42 | N₂ | 28,0 | NH₃ | 17,0 | 1,5 | 2 | 1 | 3 | 51 g | 84 | −1 | −1 | 42 | 12,8 | 3 | 25,5
+17 | 4 Al + 3 O₂ → 2 Al₂O₃ | 192 | O₂ | 32,0 | Al₂O₃ | 102,0 | 6 | 2 | 3 | 4 | 408 g | 128 | −1 | −1 | 192 | 918 | 4 | 612
+18 | 2 Mg + O₂ → 2 MgO | 80 | O₂ | 32,0 | MgO | 40,3 | 2,5 | 2 | 1 | 5 | 201,5 g | 160 | −1 | −1 | 80 | 50,4 | 5 | 100,8
+19 | 2 H₂ + O₂ → 2 H₂O | 10 | H₂ | 2,0 | O₂ | 32,0 | 5 | 1 | 2 | 2,5 | 80 g | 5 | −1 | −1 | 10 | 320 | 2,5 | 160
+20 | 2 H₂ + O₂ → 2 H₂O | 96 | O₂ | 32,0 | H₂O | 18,0 | 3 | 2 | 1 | 6 | 108 g | 192 | −1 | −1 | 96 | 27 | 6 | 54
+21 | 2 Mg + O₂ → 2 MgO | 72,9 | Mg | 24,3 | O₂ | 32,0 | 3 | 1 | 2 | 1,5 | 48 g | 36,5 | −1 | −1 | 72,9 | 192 | 1,5 | 96
+22 | 4 Al + 3 O₂ → 2 Al₂O₃ | 81 | Al | 27,0 | Al₂O₃ | 102,0 | 3 | 2 | 4 | 1,5 | 153 g | 40,5 | −1 | −1 | 81 | 612 | 1,5 | 306
+23 | N₂ + 3 H₂ → 2 NH₃ | 84 | N₂ | 28,0 | NH₃ | 17,0 | 3 | 2 | 1 | 6 | 102 g | 168 | −1 | −1 | 84 | 25,5 | 6 | 51
+24 | 2 H₂ + O₂ → 2 H₂O | 48 | O₂ | 32,0 | H₂O | 18,0 | 1,5 | 2 | 1 | 3 | 54 g | 96 | −1 | −1 | 48 | 13,5 | 3 | 27
 ```
 
 ### Aufgabe natron-soda
@@ -242,9 +247,11 @@ Nr. | g.gleichung | g.m1 | g.geg | g.mGeg | g.ges | g.mGes | g.n1 | g.b | g.a | 
 - Antwortformat: eine Zahl eintippen (g)
 - Lösung: 13,3 g
 - Erklärung: n = 0,25 mol Natron, 0,125 mol Soda, m = 0,125 mol · 106,0 g/mol = 13,25 g ≈ 13,3 g. Derselbe Weg liefert für 8,4 g Natron die 5,3 g, die die Waage im Versuch zeigte.
-- Tipp der App: n(Natron) = 21,0 g : 84,0 g/mol. Dann halbieren wegen 2 : 1, dann mal 106,0.
+- Tipp der App: Geh die drei Schritte. Achte auf die 2 vor NaHCO₃.
 - Typische Fehler und was die App sagt:
-  - 26.5: Du hast die 2 vor NaHCO₃ vergessen. Aus 2 mol Natron entsteht nur 1 mol Soda.
-  - 10.5: Du hast die Gramm halbiert. Das Verhältnis 2 zu 1 gilt für Mol, nicht für Gramm.
+  - 13.25: Dein Weg stimmt. Runde zum Schluss auf eine Nachkommastelle, bei 5 nach oben.
+  - 13.2: Dein Weg stimmt. Runde zum Schluss auf eine Nachkommastelle, bei 5 nach oben.
+  - 26.5: Du hast die Zahlen vor den Formeln nicht beachtet. Wie viel mol Soda gehören laut Gleichung zum Natron?
+  - 10.5: Die Zahlen vor den Formeln gelten für Mol, nicht für Gramm.
   - 21: Beim Erhitzen entweichen Wasser und Gas. Das Produkt allein wiegt weniger.
 - Link: [../?via=tutor#natron-soda](../?via=tutor#natron-soda)

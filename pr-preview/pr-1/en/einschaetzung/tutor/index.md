@@ -59,7 +59,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - A1: exercise atome-zaehlen of the page “Chemical equations”
 - A2: exercise koeffizient-finden of the page “Chemical equations”
 - A3: exercise koeffizient-methan of the page “Balancing with a plan”
-- A4: exercise koeffizient-methan of the page “Balancing with a plan”
+- A4: exercise koeffizient-gemischt of the page “Balancing with a plan”
 - A5: exercise formel-zum-stoff of the page “Writing equations” (always the same task, on its page too: right may be remembered)
 - A6: exercise gleichung-aufstellen of the page “Writing equations”
 - A7: exercise mol-aus-teilchen of the page “Amount of substance and the mole”

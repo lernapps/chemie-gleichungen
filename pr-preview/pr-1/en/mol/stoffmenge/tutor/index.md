@@ -51,7 +51,7 @@ do:** “Back” and “Next step”.
 
 Interactive: Picture: a jar on a balance. It holds 12.0 g of carbon, 55.8 g of iron and 24.3 g of magnesium, one after another.
 
-Three very different masses. Still, each jar holds the same number of atoms. How can anyone know that if
+Three very different masses. Still, each jar holds about the same number of atoms. How can anyone know that if
 atoms cannot be counted?
 
 ### Counting in packets
@@ -87,6 +87,8 @@ Use 6.02 × 10²³ particles per mole. Round only if more than two decimal place
 - Exercise `atome-im-mol` (below)
 
 - Exercise `gleiche-stoffmenge` (below)
+
+- Exercise `atomzahl` (below)
 
 ### Exercise teilchen-aus-mol
 
@@ -265,9 +267,62 @@ No. | a.n | a.formel | a.element | a.index | Solution | F1 | F2 | F3
 - Task: One jar holds 2 mol of iron, another 2 mol of sulfur. What is right?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Both jars weigh the same. – Equally many particles do not mean equal mass. An iron atom is heavier than a sulfur atom.
+  - ✗ Both jars weigh the same. – Compare: does an iron atom weigh as much as a sulfur atom?
   - ✓ Both contain the same number of particles. – The amount of substance counts particles. 2 mol are 2 packets in both cases.
-  - ✗ The iron jar holds more particles because iron is heavier. – Mass does not change the number of packets. 2 mol are 2 packets.
+  - ✗ The iron jar holds more particles because iron is heavier. – What does the unit mole count?
 - Solution: Both contain the same number of particles.
 - Explanation: Equal amount of substance means equally many particles. The masses can still differ.
 - Link: [../?via=tutor#gleiche-stoffmenge](../?via=tutor#gleiche-stoffmenge)
+
+### Exercise atomzahl
+
+- Task: „Two steps to finish: {a.n} mol of {a.formel}. How many {a.element} atoms is that? Give the number in front of × 10²³ and use 6.02 × 10²³ per mol. Check: you count atoms, not particles of {a.formel}.“
+- Answer format: type a number
+- The app's hint: „First think about how many mol of the wanted atoms there are. Then count them.“
+- Steps of the solution:
+  - {a.n} mol × {a.index} = {a.atome} mol of {a.element} atoms.
+  - {a.atome} × 6.02 × 10²³ = {answer} × 10²³ atoms.
+- Typical mistakes and what the app says:
+  - F1: „You counted the particles of the compound. The question is about the atoms inside them.“
+  - F2: „That is the amount of the atoms in mol. The question is how many atoms that is.“
+- Link to number n: `../?atomzahl=n&via=tutor#atomzahl`
+- Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there. `{answer}` is the solution.
+
+```
+No. | a.n | a.formel | a.element | a.index | a.atome | Solution | F1 | F2
+1 | 0.5 | CH₄ | H | 4 | 2 | 12.04 | 3.01 | 2
+2 | 3 | C₃H₈ | H | 8 | 24 | 144.48 | 18.06 | 24
+3 | 3 | Cl₂ | Cl | 2 | 6 | 36.12 | 18.06 | 6
+4 | 4 | H₂SO₄ | H | 2 | 8 | 48.16 | 24.08 | 8
+5 | 4 | H₂O | H | 2 | 8 | 48.16 | 24.08 | 8
+6 | 0.5 | O₂ | O | 2 | 1 | 6.02 | 3.01 | 1
+7 | 5 | CO₂ | O | 2 | 10 | 60.2 | 30.1 | 10
+8 | 0.5 | Fe₂O₃ | Fe | 2 | 1 | 6.02 | 3.01 | 1
+9 | 1.5 | H₂S | H | 2 | 3 | 18.06 | 9.03 | 3
+10 | 3 | CH₄ | H | 4 | 12 | 72.24 | 18.06 | 12
+11 | 1.5 | CO₂ | O | 2 | 3 | 18.06 | 9.03 | 3
+12 | 0.5 | H₂O | H | 2 | 1 | 6.02 | 3.01 | 1
+13 | 4 | Na₂O | Na | 2 | 8 | 48.16 | 24.08 | 8
+14 | 3 | NH₃ | H | 3 | 9 | 54.18 | 18.06 | 9
+15 | 5 | CaCO₃ | O | 3 | 15 | 90.3 | 30.1 | 15
+16 | 5 | Fe₂O₃ | O | 3 | 15 | 90.3 | 30.1 | 15
+17 | 0.5 | Na₂O | Na | 2 | 1 | 6.02 | 3.01 | 1
+18 | 5 | N₂ | N | 2 | 10 | 60.2 | 30.1 | 10
+19 | 3 | CaCl₂ | Cl | 2 | 6 | 36.12 | 18.06 | 6
+20 | 0.5 | C₃H₈ | H | 8 | 4 | 24.08 | 3.01 | 4
+21 | 2 | Fe₂O₃ | O | 3 | 6 | 36.12 | 12.04 | 6
+22 | 5 | H₂S | H | 2 | 10 | 60.2 | 30.1 | 10
+23 | 3 | Al₂O₃ | O | 3 | 9 | 54.18 | 18.06 | 9
+24 | 3 | C₃H₈ | C | 3 | 9 | 54.18 | 18.06 | 9
+25 | 1.5 | Al₂O₃ | Al | 2 | 3 | 18.06 | 9.03 | 3
+26 | 4 | Fe₂O₃ | Fe | 2 | 8 | 48.16 | 24.08 | 8
+27 | 5 | Al₂O₃ | Al | 2 | 10 | 60.2 | 30.1 | 10
+28 | 0.5 | H₂SO₄ | H | 2 | 1 | 6.02 | 3.01 | 1
+29 | 4 | SO₂ | O | 2 | 8 | 48.16 | 24.08 | 8
+30 | 4 | O₂ | O | 2 | 8 | 48.16 | 24.08 | 8
+31 | 1.5 | H₂SO₄ | O | 4 | 6 | 36.12 | 9.03 | 6
+32 | 1.5 | N₂ | N | 2 | 3 | 18.06 | 9.03 | 3
+33 | 4 | H₂SO₄ | O | 4 | 16 | 96.32 | 24.08 | 16
+34 | 2 | CaCO₃ | O | 3 | 6 | 36.12 | 12.04 | 6
+35 | 0.5 | SO₂ | O | 2 | 1 | 6.02 | 3.01 | 1
+```

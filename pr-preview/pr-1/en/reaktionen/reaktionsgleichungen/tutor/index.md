@@ -173,7 +173,7 @@ No. | n | g.formel | g.element | g.index | Solution | F1 | F2 | F3
 
 - Task: „Balance this, on paper if you like: {g.gleichung}. Use the smallest whole numbers. Which number is then before {g.vor}? Check before you type: does each kind of atom appear as often on the left as on the right?“
 - Answer format: type a number
-- The app's hint: „Start with the kind of atom that has the most atoms in the product. Put a number before it, then match the other side. Count again after every change.“
+- The app's hint: „Start with the formula with the most atoms. Whatever stands alone (O₂, H₂, metals) comes last. Count again after every change.“
 - Steps of the solution:
   - Balanced: {g.loesung}
   - Atoms left = right: {g.zaehlung}

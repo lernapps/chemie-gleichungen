@@ -101,7 +101,7 @@ Damit kannst du den Weg gehen: beobachten, in Worten aufschreiben, Formeln setze
 
 - Aufgabe: „{g.wort}. Die Formel des Produkts ist {g.produkt}. Stelle die Reaktionsgleichung mit den kleinsten ganzen Zahlen auf, am besten auf Papier. Welche Zahl steht vor der Formel von {g.vor}?“
 - Antwortformat: eine Zahl eintippen
-- Tipp der App: „Schreibe zuerst alle Formeln auf. Gleiche dann die Atomart aus, die im Produkt die größte kleine Zahl hat.“
+- Tipp der App: „Schreibe zuerst alle Formeln auf. Fang dann mit der Formel mit den meisten Atomen an. Was allein steht (O₂, H₂, Metalle), kommt zuletzt.“
 - Lösungsweg:
   - Ausgeglichen: {g.loesung}
   - Atome links = rechts: {g.zaehlung}

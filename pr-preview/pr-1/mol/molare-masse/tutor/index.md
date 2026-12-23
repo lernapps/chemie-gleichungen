@@ -93,11 +93,11 @@ Nachkommastellen herauskommen. Fang oben an: erst M, dann m, dann n, zuletzt die
 
 ### Aufgabe molare-masse-bestimmen
 
-- Aufgabe: „Wie groß ist die molare Masse M von {s.formel} in g/mol? Prüfe: Hast du jedes Atom gezählt?“
+- Aufgabe: „Wie groß ist die molare Masse M von {s.formel} in g/mol? Atommassen in u: {s.massen}. Runde auf eine Nachkommastelle. Prüfe: Hast du jedes Atom gezählt?“
 - Antwortformat: eine Zahl eintippen (g/mol)
 - Tipp der App: „Schreibe jede Atomart auf, ihre Masse daneben und wie oft sie vorkommt. Addiere dann.“
 - Lösungsweg:
-  - M({s.formel}) = {answer} g/mol.
+  - M({s.formel}) = {s.rechnung} = {answer} (in g/mol).
 - Typische Fehler und was die App sagt:
   - F1: „Du hast jede Atomart nur einmal gezählt. Die kleine Zahl sagt, wie oft sie vorkommt.“
   - F2: „Das ist die Zahl der Atome. Gefragt sind ihre Massen aus dem Periodensystem.“
@@ -105,32 +105,31 @@ Nachkommastellen herauskommen. Fang oben an: erst M, dann m, dann n, zuletzt die
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
 
 ```
-Nr. | s.formel | Lösung | F1 | F2
-1 | Fe₂O₃ | 159,6 g/mol | 71,8 | 5
-2 | CH₄ | 16 g/mol | 13 | 5
-3 | CaCO₃ | 100,1 g/mol | 68,1 | 5
-4 | N₂ | 28 g/mol | 14 | 2
-5 | C₃H₈ | 44 g/mol | 13 | 11
-6 | NH₃ | 17 g/mol | 15 | 4
-7 | H₂O | 18 g/mol | 17 | 3
-8 | Cl₂ | 71 g/mol | 35,5 | 2
-9 | Na₂O | 62 g/mol | 39 | 3
-10 | H₂S | 34,1 g/mol | 33,1 | 3
-11 | CaCl₂ | 111,1 g/mol | 75,6 | 3
-12 | H₂SO₄ | 98,1 g/mol | 49,1 | 7
-13 | SO₂ | 64,1 g/mol | 48,1 | 3
-14 | O₂ | 32 g/mol | 16 | 2
-15 | CO₂ | 44 g/mol | 28 | 3
-16 | Al₂O₃ | 102 g/mol | 43 | 5
+Nr. | s.formel | s.massen | s.rechnung | Lösung | F1 | F2
+1 | Fe₂O₃ | Fe 55,8; O 16,0 | 2 · 55,8 + 3 · 16,0 | 159,6 g/mol | 71,8 | 5
+2 | O₂ | O 16,0 | 2 · 16,0 | 32 g/mol | 16 | 2
+3 | CaCO₃ | Ca 40,1; C 12,0; O 16,0 | 40,1 + 12,0 + 3 · 16,0 | 100,1 g/mol | 68,1 | 5
+4 | Cl₂ | Cl 35,5 | 2 · 35,5 | 71 g/mol | 35,5 | 2
+5 | C₃H₈ | C 12,0; H 1,0 | 3 · 12,0 + 8 · 1,0 | 44 g/mol | 13 | 11
+6 | CH₄ | C 12,0; H 1,0 | 12,0 + 4 · 1,0 | 16 g/mol | 13 | 5
+7 | CO₂ | C 12,0; O 16,0 | 12,0 + 2 · 16,0 | 44 g/mol | 28 | 3
+8 | NH₃ | N 14,0; H 1,0 | 14,0 + 3 · 1,0 | 17 g/mol | 15 | 4
+9 | H₂S | H 1,0; S 32,1 | 2 · 1,0 + 32,1 | 34,1 g/mol | 33,1 | 3
+10 | Na₂O | Na 23,0; O 16,0 | 2 · 23,0 + 16,0 | 62 g/mol | 39 | 3
+11 | CaCl₂ | Ca 40,1; Cl 35,5 | 40,1 + 2 · 35,5 | 111,1 g/mol | 75,6 | 3
+12 | H₂SO₄ | H 1,0; S 32,1; O 16,0 | 2 · 1,0 + 32,1 + 4 · 16,0 | 98,1 g/mol | 49,1 | 7
+13 | Al₂O₃ | Al 27,0; O 16,0 | 2 · 27,0 + 3 · 16,0 | 102 g/mol | 43 | 5
+14 | N₂ | N 14,0 | 2 · 14,0 | 28 g/mol | 14 | 2
+15 | SO₂ | S 32,1; O 16,0 | 32,1 + 2 · 16,0 | 64,1 g/mol | 48,1 | 3
 ```
 
 ### Aufgabe masse-aus-mol
 
-- Aufgabe: „Wie viel Gramm wiegen {p.n} mol {p.formel}? M = {p.molar} g/mol. Prüfe: Mehr Mol wiegen mehr.“
+- Aufgabe: „Wie viel Gramm wiegen {p.n} mol {p.formel}? M = {p.mText} g/mol. Prüfe: Mehr Mol wiegen mehr.“
 - Antwortformat: eine Zahl eintippen (g)
 - Tipp der App: „Nutze m = n · M.“
 - Lösungsweg:
-  - m = {p.n} mol · {p.molar} g/mol = {answer} g.
+  - m = {p.n} mol · {p.mText} g/mol = {answer} g.
 - Typische Fehler und was die App sagt:
   - F1: „Du hast geteilt. Mehr Mol wiegen mehr, nicht weniger.“
   - F2: „Jedes Mol wiegt M Gramm. Deshalb wird nicht addiert.“
@@ -139,58 +138,58 @@ Nr. | s.formel | Lösung | F1 | F2
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
 
 ```
-Nr. | p.n | p.formel | p.molar | Lösung | F1 | F2 | F3
+Nr. | p.n | p.formel | p.mText | Lösung | F1 | F2 | F3
 1 | 6 | SO₂ | 64,1 | 384,6 g | 10,68 | 70,1 | 64,1
-2 | 3 | C | 12 | 36 g | 4 | 15 | 12
+2 | 3 | C | 12,0 | 36 g | 4 | 15 | 12
 3 | 8 | Mg | 24,3 | 194,4 g | 3,04 | 32,3 | 24,3
 4 | 2 | Fe | 55,8 | 111,6 g | 27,9 | 57,8 | 55,8
-5 | 3 | CH₄ | 16 | 48 g | 5,33 | 19 | 16
+5 | 3 | CH₄ | 16,0 | 48 g | 5,33 | 19 | 16
 6 | 4 | S | 32,1 | 128,4 g | 8,03 | 36,1 | 32,1
-7 | 10 | Cl₂ | 71 | 710 g | 7,1 | 81 | 71
+7 | 10 | Cl₂ | 71,0 | 710 g | 7,1 | 81 | 71
 8 | 10 | CaCO₃ | 100,1 | 1001 g | 10,01 | 110,1 | 100,1
-9 | 5 | H₂O | 18 | 90 g | 3,6 | 23 | 18
-10 | 2,5 | CO₂ | 44 | 110 g | 17,6 | 46,5 | 44
-11 | 5 | N₂ | 28 | 140 g | 5,6 | 33 | 28
-12 | 2 | Cl₂ | 71 | 142 g | 35,5 | 73 | 71
-13 | 10 | Al₂O₃ | 102 | 1020 g | 10,2 | 112 | 102
+9 | 5 | H₂O | 18,0 | 90 g | 3,6 | 23 | 18
+10 | 2,5 | CO₂ | 44,0 | 110 g | 17,6 | 46,5 | 44
+11 | 5 | N₂ | 28,0 | 140 g | 5,6 | 33 | 28
+12 | 2 | Cl₂ | 71,0 | 142 g | 35,5 | 73 | 71
+13 | 10 | Al₂O₃ | 102,0 | 1020 g | 10,2 | 112 | 102
 14 | 2 | S | 32,1 | 64,2 g | 16,05 | 34,1 | 32,1
-15 | 8 | O₂ | 32 | 256 g | 4 | 40 | 32
+15 | 8 | O₂ | 32,0 | 256 g | 4 | 40 | 32
 16 | 5 | Fe | 55,8 | 279 g | 11,16 | 60,8 | 55,8
-17 | 2 | O₂ | 32 | 64 g | 16 | 34 | 32
-18 | 1,5 | NH₃ | 17 | 25,5 g | 11,33 | 18,5 | 17
+17 | 2 | O₂ | 32,0 | 64 g | 16 | 34 | 32
+18 | 1,5 | NH₃ | 17,0 | 25,5 g | 11,33 | 18,5 | 17
 19 | 1,5 | Mg | 24,3 | 36,45 g | 16,2 | 25,8 | 24,3
-20 | 0,5 | C | 12 | 6 g | 24 | 12,5 | 12
+20 | 0,5 | C | 12,0 | 6 g | 24 | 12,5 | 12
 21 | 2,5 | SO₂ | 64,1 | 160,25 g | 25,64 | 66,6 | 64,1
-22 | 4 | Cl₂ | 71 | 284 g | 17,75 | 75 | 71
-23 | 0,5 | H₂O | 18 | 9 g | 36 | 18,5 | 18
-24 | 10 | CO₂ | 44 | 440 g | 4,4 | 54 | 44
+22 | 4 | Cl₂ | 71,0 | 284 g | 17,75 | 75 | 71
+23 | 0,5 | H₂O | 18,0 | 9 g | 36 | 18,5 | 18
+24 | 10 | CO₂ | 44,0 | 440 g | 4,4 | 54 | 44
 25 | 10 | Fe | 55,8 | 558 g | 5,58 | 65,8 | 55,8
-26 | 8 | NH₃ | 17 | 136 g | 2,12 | 25 | 17
-27 | 4 | NH₃ | 17 | 68 g | 4,25 | 21 | 17
-28 | 0,5 | N₂ | 28 | 14 g | 56 | 28,5 | 28
-29 | 6 | C | 12 | 72 g | 2 | 18 | 12
-30 | 2,5 | H₂O | 18 | 45 g | 7,2 | 20,5 | 18
+26 | 8 | NH₃ | 17,0 | 136 g | 2,12 | 25 | 17
+27 | 4 | NH₃ | 17,0 | 68 g | 4,25 | 21 | 17
+28 | 0,5 | N₂ | 28,0 | 14 g | 56 | 28,5 | 28
+29 | 6 | C | 12,0 | 72 g | 2 | 18 | 12
+30 | 2,5 | H₂O | 18,0 | 45 g | 7,2 | 20,5 | 18
 31 | 3 | Mg | 24,3 | 72,9 g | 8,1 | 27,3 | 24,3
 32 | 10 | S | 32,1 | 321 g | 3,21 | 42,1 | 32,1
-33 | 2 | Al₂O₃ | 102 | 204 g | 51 | 104 | 102
-34 | 1,5 | CH₄ | 16 | 24 g | 10,67 | 17,5 | 16
-35 | 5 | Al₂O₃ | 102 | 510 g | 20,4 | 107 | 102
-36 | 5 | CO₂ | 44 | 220 g | 8,8 | 49 | 44
-37 | 2,5 | N₂ | 28 | 70 g | 11,2 | 30,5 | 28
+33 | 2 | Al₂O₃ | 102,0 | 204 g | 51 | 104 | 102
+34 | 1,5 | CH₄ | 16,0 | 24 g | 10,67 | 17,5 | 16
+35 | 5 | Al₂O₃ | 102,0 | 510 g | 20,4 | 107 | 102
+36 | 5 | CO₂ | 44,0 | 220 g | 8,8 | 49 | 44
+37 | 2,5 | N₂ | 28,0 | 70 g | 11,2 | 30,5 | 28
 38 | 0,5 | SO₂ | 64,1 | 32,05 g | 128,2 | 64,6 | 64,1
 39 | 2,5 | CaCO₃ | 100,1 | 250,25 g | 40,04 | 102,6 | 100,1
-40 | 4 | O₂ | 32 | 128 g | 8 | 36 | 32
+40 | 4 | O₂ | 32,0 | 128 g | 8 | 36 | 32
 41 | 5 | CaCO₃ | 100,1 | 500,5 g | 20,02 | 105,1 | 100,1
-42 | 6 | CH₄ | 16 | 96 g | 2,67 | 22 | 16
+42 | 6 | CH₄ | 16,0 | 96 g | 2,67 | 22 | 16
 ```
 
 ### Aufgabe mol-aus-masse
 
-- Aufgabe: „{p.m} g {p.formel} mit M = {p.molar} g/mol: Wie groß ist die Stoffmenge in mol? Prüfe: Deine Zahl mal M muss die Masse ergeben.“
+- Aufgabe: „{p.m} g {p.formel} mit M = {p.mText} g/mol: Wie groß ist die Stoffmenge in mol? Prüfe: Deine Zahl mal M muss die Masse ergeben.“
 - Antwortformat: eine Zahl eintippen (mol)
 - Tipp der App: „n = m : M. Die Einheit g kürzt sich weg.“
 - Lösungsweg:
-  - n = {p.m} g : {p.molar} g/mol = {answer} mol.
+  - n = {p.m} g : {p.mText} g/mol = {answer} mol.
 - Typische Fehler und was die App sagt:
   - F1: „Du hast malgenommen. Frage dich, wie oft ein Mol in die Masse passt.“
   - F2: „Das ist die Masse in g. Gefragt ist die Stoffmenge in mol.“
@@ -199,58 +198,58 @@ Nr. | p.n | p.formel | p.molar | Lösung | F1 | F2 | F3
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
 
 ```
-Nr. | p.m | p.formel | p.molar | Lösung | F1 | F2 | F3
-1 | 9 | H₂O | 18 | 0,5 mol | 162 | 9 | 2
+Nr. | p.m | p.formel | p.mText | Lösung | F1 | F2 | F3
+1 | 9 | H₂O | 18,0 | 0,5 mol | 162 | 9 | 2
 2 | 32,05 | SO₂ | 64,1 | 0,5 mol | 2054,4 | 32,05 | 2
-3 | 72 | C | 12 | 6 mol | 864 | 72 | 0,167
+3 | 72 | C | 12,0 | 6 mol | 864 | 72 | 0,167
 4 | 321 | S | 32,1 | 10 mol | 10 304,1 | 321 | 0,1
-5 | 256 | O₂ | 32 | 8 mol | 8192 | 256 | 0,125
-6 | 284 | Cl₂ | 71 | 4 mol | 20 164 | 284 | 0,25
-7 | 90 | H₂O | 18 | 5 mol | 1620 | 90 | 0,2
+5 | 256 | O₂ | 32,0 | 8 mol | 8192 | 256 | 0,125
+6 | 284 | Cl₂ | 71,0 | 4 mol | 20 164 | 284 | 0,25
+7 | 90 | H₂O | 18,0 | 5 mol | 1620 | 90 | 0,2
 8 | 384,6 | SO₂ | 64,1 | 6 mol | 24 652,9 | 384,6 | 0,167
 9 | 279 | Fe | 55,8 | 5 mol | 15 568,2 | 279 | 0,2
 10 | 1001 | CaCO₃ | 100,1 | 10 mol | 100 200,1 | 1001 | 0,1
 11 | 558 | Fe | 55,8 | 10 mol | 31 136,4 | 558 | 0,1
-12 | 140 | N₂ | 28 | 5 mol | 3920 | 140 | 0,2
-13 | 128 | O₂ | 32 | 4 mol | 4096 | 128 | 0,25
+12 | 140 | N₂ | 28,0 | 5 mol | 3920 | 140 | 0,2
+13 | 128 | O₂ | 32,0 | 4 mol | 4096 | 128 | 0,25
 14 | 194,4 | Mg | 24,3 | 8 mol | 4723,9 | 194,4 | 0,125
 15 | 500,5 | CaCO₃ | 100,1 | 5 mol | 50 100 | 500,5 | 0,2
 16 | 160,25 | SO₂ | 64,1 | 2,5 mol | 10 272 | 160,25 | 0,4
-17 | 14 | N₂ | 28 | 0,5 mol | 392 | 14 | 2
+17 | 14 | N₂ | 28,0 | 0,5 mol | 392 | 14 | 2
 18 | 128,4 | S | 32,1 | 4 mol | 4121,6 | 128,4 | 0,25
 19 | 64,2 | S | 32,1 | 2 mol | 2060,8 | 64,2 | 0,5
-20 | 142 | Cl₂ | 71 | 2 mol | 10 082 | 142 | 0,5
-21 | 68 | NH₃ | 17 | 4 mol | 1156 | 68 | 0,25
-22 | 6 | C | 12 | 0,5 mol | 72 | 6 | 2
-23 | 136 | NH₃ | 17 | 8 mol | 2312 | 136 | 0,125
+20 | 142 | Cl₂ | 71,0 | 2 mol | 10 082 | 142 | 0,5
+21 | 68 | NH₃ | 17,0 | 4 mol | 1156 | 68 | 0,25
+22 | 6 | C | 12,0 | 0,5 mol | 72 | 6 | 2
+23 | 136 | NH₃ | 17,0 | 8 mol | 2312 | 136 | 0,125
 24 | 72,9 | Mg | 24,3 | 3 mol | 1771,5 | 72,9 | 0,333
-25 | 510 | Al₂O₃ | 102 | 5 mol | 52 020 | 510 | 0,2
-26 | 220 | CO₂ | 44 | 5 mol | 9680 | 220 | 0,2
-27 | 440 | CO₂ | 44 | 10 mol | 19 360 | 440 | 0,1
+25 | 510 | Al₂O₃ | 102,0 | 5 mol | 52 020 | 510 | 0,2
+26 | 220 | CO₂ | 44,0 | 5 mol | 9680 | 220 | 0,2
+27 | 440 | CO₂ | 44,0 | 10 mol | 19 360 | 440 | 0,1
 28 | 111,6 | Fe | 55,8 | 2 mol | 6227,3 | 111,6 | 0,5
-29 | 24 | CH₄ | 16 | 1,5 mol | 384 | 24 | 0,667
+29 | 24 | CH₄ | 16,0 | 1,5 mol | 384 | 24 | 0,667
 30 | 250,25 | CaCO₃ | 100,1 | 2,5 mol | 25 050 | 250,25 | 0,4
-31 | 36 | C | 12 | 3 mol | 432 | 36 | 0,333
-32 | 1020 | Al₂O₃ | 102 | 10 mol | 104 040 | 1020 | 0,1
-33 | 96 | CH₄ | 16 | 6 mol | 1536 | 96 | 0,167
-34 | 110 | CO₂ | 44 | 2,5 mol | 4840 | 110 | 0,4
-35 | 204 | Al₂O₃ | 102 | 2 mol | 20 808 | 204 | 0,5
-36 | 70 | N₂ | 28 | 2,5 mol | 1960 | 70 | 0,4
-37 | 64 | O₂ | 32 | 2 mol | 2048 | 64 | 0,5
-38 | 45 | H₂O | 18 | 2,5 mol | 810 | 45 | 0,4
+31 | 36 | C | 12,0 | 3 mol | 432 | 36 | 0,333
+32 | 1020 | Al₂O₃ | 102,0 | 10 mol | 104 040 | 1020 | 0,1
+33 | 96 | CH₄ | 16,0 | 6 mol | 1536 | 96 | 0,167
+34 | 110 | CO₂ | 44,0 | 2,5 mol | 4840 | 110 | 0,4
+35 | 204 | Al₂O₃ | 102,0 | 2 mol | 20 808 | 204 | 0,5
+36 | 70 | N₂ | 28,0 | 2,5 mol | 1960 | 70 | 0,4
+37 | 64 | O₂ | 32,0 | 2 mol | 2048 | 64 | 0,5
+38 | 45 | H₂O | 18,0 | 2,5 mol | 810 | 45 | 0,4
 39 | 36,45 | Mg | 24,3 | 1,5 mol | 885,7 | 36,45 | 0,667
-40 | 710 | Cl₂ | 71 | 10 mol | 50 410 | 710 | 0,1
-41 | 48 | CH₄ | 16 | 3 mol | 768 | 48 | 0,333
-42 | 25,5 | NH₃ | 17 | 1,5 mol | 433,5 | 25,5 | 0,667
+40 | 710 | Cl₂ | 71,0 | 10 mol | 50 410 | 710 | 0,1
+41 | 48 | CH₄ | 16,0 | 3 mol | 768 | 48 | 0,333
+42 | 25,5 | NH₃ | 17,0 | 1,5 mol | 433,5 | 25,5 | 0,667
 ```
 
 ### Aufgabe teilchen-aus-masse
 
-- Aufgabe: „Zwei Schritte: Wie viele Teilchen stecken in {p.m} g {p.formel} (M = {p.molar} g/mol)? Gib die Zahl vor · 10²³ an und rechne mit 6,02 · 10²³ je mol. Rechne in zwei Zeilen: erst Mol, dann Teilchen.“
+- Aufgabe: „Zwei Schritte: Wie viele Teilchen stecken in {p.m} g {p.formel} (M = {p.mText} g/mol)? Gib die Zahl vor · 10²³ an und rechne mit 6,02 · 10²³ je mol. Rechne in zwei Zeilen: erst Mol, dann Teilchen.“
 - Antwortformat: eine Zahl eintippen
 - Tipp der App: „Erst n = m : M, dann Teilchen = n · 6,02 · 10²³.“
 - Lösungsweg:
-  - n = {p.m} g : {p.molar} g/mol = {p.n} mol.
+  - n = {p.m} g : {p.mText} g/mol = {p.n} mol.
   - {p.n} · 6,02 · 10²³ = {answer} · 10²³ Teilchen.
 - Typische Fehler und was die App sagt:
   - F1: „Das ist die Stoffmenge, der erste Schritt. Jetzt fehlt der Weg zu den Teilchen.“
@@ -259,49 +258,49 @@ Nr. | p.m | p.formel | p.molar | Lösung | F1 | F2 | F3
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
 
 ```
-Nr. | p.m | p.formel | p.molar | p.n | Lösung | F1 | F2
+Nr. | p.m | p.formel | p.mText | p.n | Lösung | F1 | F2
 1 | 36,45 | Mg | 24,3 | 1,5 | 9,03 | 1,5 | 219,43
 2 | 128,4 | S | 32,1 | 4 | 24,08 | 4 | 772,97
-3 | 64 | O₂ | 32 | 2 | 12,04 | 2 | 385,28
+3 | 64 | O₂ | 32,0 | 2 | 12,04 | 2 | 385,28
 4 | 1001 | CaCO₃ | 100,1 | 10 | 60,2 | 10 | 6026,02
 5 | 500,5 | CaCO₃ | 100,1 | 5 | 30,1 | 5 | 3013,01
-6 | 142 | Cl₂ | 71 | 2 | 12,04 | 2 | 854,84
+6 | 142 | Cl₂ | 71,0 | 2 | 12,04 | 2 | 854,84
 7 | 279 | Fe | 55,8 | 5 | 30,1 | 5 | 1679,58
 8 | 321 | S | 32,1 | 10 | 60,2 | 10 | 1932,42
-9 | 128 | O₂ | 32 | 4 | 24,08 | 4 | 770,56
-10 | 36 | C | 12 | 3 | 18,06 | 3 | 216,72
-11 | 14 | N₂ | 28 | 0,5 | 3,01 | 0,5 | 84,28
+9 | 128 | O₂ | 32,0 | 4 | 24,08 | 4 | 770,56
+10 | 36 | C | 12,0 | 3 | 18,06 | 3 | 216,72
+11 | 14 | N₂ | 28,0 | 0,5 | 3,01 | 0,5 | 84,28
 12 | 250,25 | CaCO₃ | 100,1 | 2,5 | 15,05 | 2,5 | 1506,5
 13 | 194,4 | Mg | 24,3 | 8 | 48,16 | 8 | 1170,29
-14 | 6 | C | 12 | 0,5 | 3,01 | 0,5 | 36,12
-15 | 140 | N₂ | 28 | 5 | 30,1 | 5 | 842,8
-16 | 72 | C | 12 | 6 | 36,12 | 6 | 433,44
+14 | 6 | C | 12,0 | 0,5 | 3,01 | 0,5 | 36,12
+15 | 140 | N₂ | 28,0 | 5 | 30,1 | 5 | 842,8
+16 | 72 | C | 12,0 | 6 | 36,12 | 6 | 433,44
 17 | 558 | Fe | 55,8 | 10 | 60,2 | 10 | 3359,16
-18 | 284 | Cl₂ | 71 | 4 | 24,08 | 4 | 1709,68
+18 | 284 | Cl₂ | 71,0 | 4 | 24,08 | 4 | 1709,68
 19 | 160,25 | SO₂ | 64,1 | 2,5 | 15,05 | 2,5 | 964,7
-20 | 48 | CH₄ | 16 | 3 | 18,06 | 3 | 288,96
-21 | 256 | O₂ | 32 | 8 | 48,16 | 8 | 1541,12
-22 | 110 | CO₂ | 44 | 2,5 | 15,05 | 2,5 | 662,2
-23 | 24 | CH₄ | 16 | 1,5 | 9,03 | 1,5 | 144,48
+20 | 48 | CH₄ | 16,0 | 3 | 18,06 | 3 | 288,96
+21 | 256 | O₂ | 32,0 | 8 | 48,16 | 8 | 1541,12
+22 | 110 | CO₂ | 44,0 | 2,5 | 15,05 | 2,5 | 662,2
+23 | 24 | CH₄ | 16,0 | 1,5 | 9,03 | 1,5 | 144,48
 24 | 64,2 | S | 32,1 | 2 | 12,04 | 2 | 386,48
-25 | 440 | CO₂ | 44 | 10 | 60,2 | 10 | 2648,8
-26 | 9 | H₂O | 18 | 0,5 | 3,01 | 0,5 | 54,18
-27 | 96 | CH₄ | 16 | 6 | 36,12 | 6 | 577,92
-28 | 220 | CO₂ | 44 | 5 | 30,1 | 5 | 1324,4
+25 | 440 | CO₂ | 44,0 | 10 | 60,2 | 10 | 2648,8
+26 | 9 | H₂O | 18,0 | 0,5 | 3,01 | 0,5 | 54,18
+27 | 96 | CH₄ | 16,0 | 6 | 36,12 | 6 | 577,92
+28 | 220 | CO₂ | 44,0 | 5 | 30,1 | 5 | 1324,4
 29 | 111,6 | Fe | 55,8 | 2 | 12,04 | 2 | 671,83
-30 | 510 | Al₂O₃ | 102 | 5 | 30,1 | 5 | 3070,2
-31 | 70 | N₂ | 28 | 2,5 | 15,05 | 2,5 | 421,4
-32 | 90 | H₂O | 18 | 5 | 30,1 | 5 | 541,8
-33 | 710 | Cl₂ | 71 | 10 | 60,2 | 10 | 4274,2
-34 | 25,5 | NH₃ | 17 | 1,5 | 9,03 | 1,5 | 153,51
+30 | 510 | Al₂O₃ | 102,0 | 5 | 30,1 | 5 | 3070,2
+31 | 70 | N₂ | 28,0 | 2,5 | 15,05 | 2,5 | 421,4
+32 | 90 | H₂O | 18,0 | 5 | 30,1 | 5 | 541,8
+33 | 710 | Cl₂ | 71,0 | 10 | 60,2 | 10 | 4274,2
+34 | 25,5 | NH₃ | 17,0 | 1,5 | 9,03 | 1,5 | 153,51
 35 | 72,9 | Mg | 24,3 | 3 | 18,06 | 3 | 438,86
-36 | 68 | NH₃ | 17 | 4 | 24,08 | 4 | 409,36
-37 | 136 | NH₃ | 17 | 8 | 48,16 | 8 | 818,72
+36 | 68 | NH₃ | 17,0 | 4 | 24,08 | 4 | 409,36
+37 | 136 | NH₃ | 17,0 | 8 | 48,16 | 8 | 818,72
 38 | 32,05 | SO₂ | 64,1 | 0,5 | 3,01 | 0,5 | 192,94
-39 | 45 | H₂O | 18 | 2,5 | 15,05 | 2,5 | 270,9
+39 | 45 | H₂O | 18,0 | 2,5 | 15,05 | 2,5 | 270,9
 40 | 384,6 | SO₂ | 64,1 | 6 | 36,12 | 6 | 2315,29
-41 | 1020 | Al₂O₃ | 102 | 10 | 60,2 | 10 | 6140,4
-42 | 204 | Al₂O₃ | 102 | 2 | 12,04 | 2 | 1228,08
+41 | 1020 | Al₂O₃ | 102,0 | 10 | 60,2 | 10 | 6140,4
+42 | 204 | Al₂O₃ | 102,0 | 2 | 12,04 | 2 | 1228,08
 ```
 
 ### Aufgabe gleiche-masse
@@ -309,8 +308,8 @@ Nr. | p.m | p.formel | p.molar | p.n | Lösung | F1 | F2
 - Aufgabe: 10 g Eisen und 10 g Schwefel: Wo stecken mehr Atome?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Im Eisen, weil Eisen-Atome schwerer sind. – Schwerere Atome bedeuten bei gleicher Masse weniger Atome. Vergleiche die molaren Massen.
-  - ✗ In beiden gleich viele, weil die Masse gleich ist. – Gleiche Masse heißt nicht gleich viele Teilchen. Rechne n = m : M.
+  - ✗ Im Eisen, weil Eisen-Atome schwerer sind. – Wenn jedes einzelne Atom schwerer ist: Passen dann mehr oder weniger davon in 10 g?
+  - ✗ In beiden gleich viele, weil die Masse gleich ist. – Wiegt ein Eisen-Atom so viel wie ein Schwefel-Atom?
   - ✓ Im Schwefel, weil ein Schwefel-Atom leichter ist. – Die kleinere molare Masse ergibt bei gleicher Masse mehr Mol.
 - Lösung: Im Schwefel, weil ein Schwefel-Atom leichter ist.
 - Erklärung: Eisen: 10 g : 55,8 g/mol ≈ 0,18 mol. Schwefel: 10 g : 32,1 g/mol ≈ 0,31 mol. Im Schwefel sind also mehr Atome.

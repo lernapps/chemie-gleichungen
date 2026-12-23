@@ -59,6 +59,6 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A1: Aufgabe atome-zaehlen der Seite „Reaktionsgleichungen“
 - A2: Aufgabe koeffizient-finden der Seite „Reaktionsgleichungen“
 - A3: Aufgabe koeffizient-methan der Seite „Geschickt ausgleichen“
-- A4: Aufgabe koeffizient-methan der Seite „Geschickt ausgleichen“
+- A4: Aufgabe koeffizient-gemischt der Seite „Geschickt ausgleichen“
 - A5: Aufgabe formel-zum-stoff der Seite „Gleichungen aufstellen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A6: Aufgabe gleichung-aufstellen der Seite „Gleichungen aufstellen“

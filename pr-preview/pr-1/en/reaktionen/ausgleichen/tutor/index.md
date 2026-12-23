@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?koeffizient-methan=12`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?koeffizient-oxid=12`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/reaktionen/ausgleichen/?koeffizient-methan=12&via=tutor#koeffizient-methan`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/reaktionen/ausgleichen/?koeffizient-oxid=12&via=tutor#koeffizient-oxid`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -57,7 +57,7 @@ Interactive: Aluminium (Al) reacts with oxygen (O₂) to form Al₂O₃. With on
 
 ### A plan instead of guessing
 
-1. Start with the kind of atom that appears often in the biggest formula.
+1. Start with the formula with the most atoms. Whatever stands alone (O₂, H₂, metals) comes last.
 2. Even and odd: O₂ only brings O atoms in pairs. If the other side needs 3, take the smallest number that
    both 2 and 3 fit into, which is 6.
 3. If you get a half, double all numbers.
@@ -72,25 +72,77 @@ Ethane is a gas with the formula C₂H₆.
 3. Now there are 4 + 3 = 7 O atoms on the right. On the left that would be $\frac{7}{2}$ O₂, a half.
 4. Double everything: 2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O.
 
-### Hard cases
+### From easy to hard
 
-Symbols: Al aluminium, C carbon, Cl chlorine, Fe iron, H hydrogen, N nitrogen, O oxygen, P phosphorus.
-
-- Exercise `koeffizient-methan` (below)
+Symbols: Al aluminium, C carbon, Cl chlorine, Fe iron, H hydrogen, N nitrogen, O oxygen, P phosphorus, Si silicon. First you check a slip, then you balance harder and harder equations.
 
 - Exercise `zettel-kuerzen` (below)
 
-### Exercise koeffizient-methan
+- Exercise `koeffizient-oxid` (below)
+
+- Exercise `koeffizient-methan` (below)
+
+- Exercise `koeffizient-gemischt` (below)
+
+### Exercise zettel-kuerzen
+
+- Task: The slip of Nora from your class says: 4 Na + 2 Cl₂ → 4 NaCl. What do you tell Nora?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The atoms match, but all numbers can still be divided. – All three numbers share a divisor. We write the smallest whole numbers.
+  - ✗ The atoms do not match. – Count again, one kind of atom at a time, on both sides.
+  - ✗ The 2 before Cl₂ belongs into NaCl. – A number before a formula never moves into the formula. The formula belongs to the substance.
+  - ✗ Everything is finished, nothing more to do. – Compare the three numbers. Do they share something?
+- Solution: The atoms match, but all numbers can still be divided.
+- Explanation: Divided by 2 you get 2 Na + Cl₂ → 2 NaCl.
+- Link: [../?via=tutor#zettel-kuerzen](../?via=tutor#zettel-kuerzen)
+
+### Exercise koeffizient-oxid
 
 - Task: „Balance this, on paper if you like: {g.gleichung}. Use the smallest whole numbers. Which number is then before {g.vor}? Check before you type: does each kind of atom appear as often on the left as on the right?“
 - Answer format: type a number
-- The app's hint: „Start with C or Al, then H. Count O last. If you get a half, double all numbers.“
+- The app's hint: „Start with the molecule (O₂ or Cl₂): it brings its atoms only in pairs. Which number fits both 2 and the small number in the product?“
 - Steps of the solution:
   - Balanced: {g.loesung}
   - Atoms left = right: {g.zaehlung}
 - Typical mistakes and what the app says:
   - F1: „We want the number before the formula, not the small number inside it. Count all atoms left and right.“
-  - F2: „Check whether you really used the smallest numbers.“
+  - F2: „Check whether you really used the smallest numbers. If the number stands before a molecule like O₂, remember: each molecule brings two atoms.“
+  - F3: „Put your number in and count each kind of atom left and right. Which one does not match?“
+  - F4: „Put your number in and count each kind of atom left and right. Which one does not match?“
+  - F5: „Put your number in and count each kind of atom left and right. Which one does not match?“
+  - F6: „Put your number in and count each kind of atom left and right. Which one does not match?“
+  - F7: „Put your number in and count each kind of atom left and right. Which one does not match?“
+  - F8: „Put your number in and count each kind of atom left and right. Which one does not match?“
+- Link to number n: `../?koeffizient-oxid=n&via=tutor#koeffizient-oxid`
+- Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there.
+
+```
+No. | g.gleichung | g.vor | g.loesung | g.zaehlung | Solution | F1 | F2 | F3 | F4 | F5 | F6 | F7 | F8
+1 | P + O₂ → P₂O₅ | P | 4 P + 5 O₂ → 2 P₂O₅ | P: 4 = 4, O: 10 = 10 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+2 | P + O₂ → P₂O₅ | O₂ | 4 P + 5 O₂ → 2 P₂O₅ | P: 4 = 4, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
+3 | Al + Cl₂ → AlCl₃ | Al | 2 Al + 3 Cl₂ → 2 AlCl₃ | Al: 2 = 2, Cl: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
+4 | Al + C → Al₄C₃ | C | 4 Al + 3 C → Al₄C₃ | Al: 4 = 4, C: 3 = 3 | 3 | 0 | 6 | 1 | 4 | 2 | 5 | 6 | 7
+5 | Fe + O₂ → Fe₂O₃ | Fe₂O₃ | 4 Fe + 3 O₂ → 2 Fe₂O₃ | Fe: 4 = 4, O: 6 = 6 | 2 | 3 | 4 | 1 | 3 | 1 | 4 | 5 | 6
+6 | N₂ + O₂ → N₂O₅ | O₂ | 2 N₂ + 5 O₂ → 2 N₂O₅ | N: 4 = 4, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
+7 | P + O₂ → P₂O₃ | P | 4 P + 3 O₂ → 2 P₂O₃ | P: 4 = 4, O: 6 = 6 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+8 | Fe + O₂ → Fe₂O₃ | Fe | 4 Fe + 3 O₂ → 2 Fe₂O₃ | Fe: 4 = 4, O: 6 = 6 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+9 | Fe + Cl₂ → FeCl₃ | Fe | 2 Fe + 3 Cl₂ → 2 FeCl₃ | Fe: 2 = 2, Cl: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
+10 | Si + N₂ → Si₃N₄ | Si | 3 Si + 2 N₂ → Si₃N₄ | Si: 3 = 3, N: 4 = 4 | 3 | 0 | 6 | 1 | 4 | 2 | 5 | 6 | 7
+11 | Al + Cl₂ → AlCl₃ | Cl₂ | 2 Al + 3 Cl₂ → 2 AlCl₃ | Al: 2 = 2, Cl: 6 = 6 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6 | 7
+```
+
+### Exercise koeffizient-methan
+
+- Task: „A fuel burns. Balance this, on paper if you like: {g.gleichung}. Use the smallest whole numbers. Which number is then before {g.vor}? Check before you type: does each kind of atom appear as often on the left as on the right?“
+- Answer format: type a number
+- The app's hint: „C first, then H, O last. Also count O atoms inside the fuel. If you get a half, double all numbers.“
+- Steps of the solution:
+  - Balanced: {g.loesung}
+  - Atoms left = right: {g.zaehlung}
+- Typical mistakes and what the app says:
+  - F1: „We want the number before the formula, not the small number inside it. Count all atoms left and right.“
+  - F2: „Check whether you really used the smallest numbers. If the number stands before a molecule like O₂, remember: each molecule brings two atoms.“
   - F3: „Put your number in and count each kind of atom left and right. Which one does not match?“
   - F4: „Put your number in and count each kind of atom left and right. Which one does not match?“
   - F5: „Put your number in and count each kind of atom left and right. Which one does not match?“
@@ -103,36 +155,56 @@ Symbols: Al aluminium, C carbon, Cl chlorine, Fe iron, H hydrogen, N nitrogen, O
 ```
 No. | g.gleichung | g.vor | g.loesung | g.zaehlung | Solution | F1 | F2 | F3 | F4 | F5 | F6 | F7 | F8
 1 | C₃H₈ + O₂ → CO₂ + H₂O | CO₂ | C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O | C: 3 = 3, H: 8 = 8, O: 10 = 10 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6 | 7
-2 | C₃H₈ + O₂ → CO₂ + H₂O | H₂O | C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O | C: 3 = 3, H: 8 = 8, O: 10 = 10 | 4 | 2 | 8 | 1 | 5 | 3 | 6 | 7 | 8
-3 | Al + HCl → AlCl₃ + H₂ | Al | 2 Al + 6 HCl → 2 AlCl₃ + 3 H₂ | Al: 2 = 2, H: 6 = 6, Cl: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
-4 | NH₃ + O₂ → N₂ + H₂O | H₂O | 4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O | N: 4 = 4, H: 12 = 12, O: 6 = 6 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9 | 10
-5 | C₅H₁₂ + O₂ → CO₂ + H₂O | O₂ | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C: 5 = 5, H: 12 = 12, O: 16 = 16 | 8 | 2 | 16 | 1 | 9 | 7 | 10 | 11 | 12
-6 | C₂H₂ + O₂ → CO₂ + H₂O | C₂H₂ | 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O | C: 4 = 4, H: 4 = 4, O: 10 = 10 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
-7 | C₂H₂ + O₂ → CO₂ + H₂O | O₂ | 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O | C: 4 = 4, H: 4 = 4, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
-8 | Fe + O₂ → Fe₂O₃ | Fe₂O₃ | 4 Fe + 3 O₂ → 2 Fe₂O₃ | Fe: 4 = 4, O: 6 = 6 | 2 | 3 | 4 | 1 | 3 | 1 | 4 | 5 | 6
-9 | Al + HCl → AlCl₃ + H₂ | HCl | 2 Al + 6 HCl → 2 AlCl₃ + 3 H₂ | Al: 2 = 2, H: 6 = 6, Cl: 6 = 6 | 6 | 0 | 12 | 1 | 7 | 5 | 8 | 9 | 10
-10 | NH₃ + O₂ → N₂ + H₂O | NH₃ | 4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O | N: 4 = 4, H: 12 = 12, O: 6 = 6 | 4 | 3 | 8 | 1 | 5 | 3 | 6 | 7 | 8
-11 | P + O₂ → P₂O₅ | P | 4 P + 5 O₂ → 2 P₂O₅ | P: 4 = 4, O: 10 = 10 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
-12 | CH₄O + O₂ → CO₂ + H₂O | O₂ | 2 CH₄O + 3 O₂ → 2 CO₂ + 4 H₂O | C: 2 = 2, H: 8 = 8, O: 8 = 8 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6 | 7
-13 | C₄H₈ + O₂ → CO₂ + H₂O | O₂ | C₄H₈ + 6 O₂ → 4 CO₂ + 4 H₂O | C: 4 = 4, H: 8 = 8, O: 12 = 12 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9 | 10
-14 | C₂H₂ + O₂ → CO₂ + H₂O | CO₂ | 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O | C: 4 = 4, H: 4 = 4, O: 10 = 10 | 4 | 2 | 8 | 1 | 5 | 3 | 6 | 7 | 8
-15 | Al + Cl₂ → AlCl₃ | Al | 2 Al + 3 Cl₂ → 2 AlCl₃ | Al: 2 = 2, Cl: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
-16 | C₃H₈ + O₂ → CO₂ + H₂O | O₂ | C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O | C: 3 = 3, H: 8 = 8, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
-17 | C₅H₁₂ + O₂ → CO₂ + H₂O | H₂O | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C: 5 = 5, H: 12 = 12, O: 16 = 16 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9 | 10
-18 | NH₃ + O₂ → N₂ + H₂O | O₂ | 4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O | N: 4 = 4, H: 12 = 12, O: 6 = 6 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6 | 7
-19 | CH₄O + O₂ → CO₂ + H₂O | H₂O | 2 CH₄O + 3 O₂ → 2 CO₂ + 4 H₂O | C: 2 = 2, H: 8 = 8, O: 8 = 8 | 4 | 2 | 8 | 1 | 5 | 3 | 6 | 7 | 8
-20 | Fe₂O₃ + CO → Fe + CO₂ | CO | Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂ | Fe: 2 = 2, C: 3 = 3, O: 6 = 6 | 3 | 0 | 6 | 1 | 4 | 2 | 5 | 6 | 7
+2 | C₃H₆ + O₂ → CO₂ + H₂O | CO₂ | 2 C₃H₆ + 9 O₂ → 6 CO₂ + 6 H₂O | C: 6 = 6, H: 12 = 12, O: 18 = 18 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9 | 10
+3 | C₃H₆ + O₂ → CO₂ + H₂O | O₂ | 2 C₃H₆ + 9 O₂ → 6 CO₂ + 6 H₂O | C: 6 = 6, H: 12 = 12, O: 18 = 18 | 9 | 2 | 18 | 1 | 10 | 8 | 11 | 12 | 13
+4 | C₅H₁₂ + O₂ → CO₂ + H₂O | O₂ | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C: 5 = 5, H: 12 = 12, O: 16 = 16 | 8 | 2 | 16 | 1 | 9 | 7 | 10 | 11 | 12
+5 | C₃H₈ + O₂ → CO₂ + H₂O | H₂O | C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O | C: 3 = 3, H: 8 = 8, O: 10 = 10 | 4 | 2 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+6 | C₄H₁₀ + O₂ → CO₂ + H₂O | O₂ | 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O | C: 8 = 8, H: 20 = 20, O: 26 = 26 | 13 | 2 | 26 | 1 | 14 | 12 | 15 | 16 | 17
+7 | C₅H₁₂ + O₂ → CO₂ + H₂O | H₂O | C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O | C: 5 = 5, H: 12 = 12, O: 16 = 16 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9 | 10
+8 | C₄H₁₀ + O₂ → CO₂ + H₂O | H₂O | 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O | C: 8 = 8, H: 20 = 20, O: 26 = 26 | 10 | 2 | 20 | 1 | 11 | 9 | 12 | 13 | 14
+9 | CH₄O + O₂ → CO₂ + H₂O | O₂ | 2 CH₄O + 3 O₂ → 2 CO₂ + 4 H₂O | C: 2 = 2, H: 8 = 8, O: 8 = 8 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6 | 7
+10 | C₂H₂ + O₂ → CO₂ + H₂O | CO₂ | 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O | C: 4 = 4, H: 4 = 4, O: 10 = 10 | 4 | 2 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+11 | C₂H₂ + O₂ → CO₂ + H₂O | C₂H₂ | 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O | C: 4 = 4, H: 4 = 4, O: 10 = 10 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
+12 | C₄H₁₀ + O₂ → CO₂ + H₂O | CO₂ | 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O | C: 8 = 8, H: 20 = 20, O: 26 = 26 | 8 | 2 | 16 | 1 | 9 | 7 | 10 | 11 | 12
+13 | CH₄O + O₂ → CO₂ + H₂O | H₂O | 2 CH₄O + 3 O₂ → 2 CO₂ + 4 H₂O | C: 2 = 2, H: 8 = 8, O: 8 = 8 | 4 | 2 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+14 | C₃H₈ + O₂ → CO₂ + H₂O | O₂ | C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O | C: 3 = 3, H: 8 = 8, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
+15 | C₂H₂ + O₂ → CO₂ + H₂O | O₂ | 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O | C: 4 = 4, H: 4 = 4, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
+16 | C₄H₁₀ + O₂ → CO₂ + H₂O | C₄H₁₀ | 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O | C: 8 = 8, H: 20 = 20, O: 26 = 26 | 2 | 10 | 4 | 1 | 3 | 1 | 4 | 5 | 6
 ```
 
-### Exercise zettel-kuerzen
+### Exercise koeffizient-gemischt
 
-- Task: The slip of Nora from your class says: 4 Na + 2 Cl₂ → 4 NaCl. What do you tell Nora?
-- Answer format: choose one answer
-- Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The atoms match, but all numbers can still be divided. – All three numbers share a divisor. We write the smallest whole numbers.
-  - ✗ The atoms do not match. – Count again. Both sides have 4 Na atoms and 4 Cl atoms.
-  - ✗ The 2 before Cl₂ belongs into NaCl. – A number before a formula never moves into the formula. The formula belongs to the substance.
-  - ✗ Everything is finished, nothing more to do. – Compare the three numbers. Do they share something?
-- Solution: The atoms match, but all numbers can still be divided.
-- Explanation: Divided by 2 you get 2 Na + Cl₂ → 2 NaCl.
-- Link: [../?via=tutor#zettel-kuerzen](../?via=tutor#zettel-kuerzen)
+- Task: „Balance this, on paper if you like: {g.gleichung}. Use the smallest whole numbers. Which number is then before {g.vor}? Check before you type: does each kind of atom appear as often on the left as on the right?“
+- Answer format: type a number
+- The app's hint: „Start with the formula with the most atoms. Whatever stands alone (O₂, N₂, H₂, Fe) comes last.“
+- Steps of the solution:
+  - Balanced: {g.loesung}
+  - Atoms left = right: {g.zaehlung}
+- Typical mistakes and what the app says:
+  - F1: „We want the number before the formula, not the small number inside it. Count all atoms left and right.“
+  - F2: „Check whether you really used the smallest numbers. If the number stands before a molecule like O₂, remember: each molecule brings two atoms.“
+  - F3: „Put your number in and count each kind of atom left and right. Which one does not match?“
+  - F4: „Put your number in and count each kind of atom left and right. Which one does not match?“
+  - F5: „Put your number in and count each kind of atom left and right. Which one does not match?“
+  - F6: „Put your number in and count each kind of atom left and right. Which one does not match?“
+  - F7: „Put your number in and count each kind of atom left and right. Which one does not match?“
+  - F8: „Put your number in and count each kind of atom left and right. Which one does not match?“
+- Link to number n: `../?koeffizient-gemischt=n&via=tutor#koeffizient-gemischt`
+- Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there.
+
+```
+No. | g.gleichung | g.vor | g.loesung | g.zaehlung | Solution | F1 | F2 | F3 | F4 | F5 | F6 | F7 | F8
+1 | Fe₂O₃ + C → Fe + CO₂ | Fe | 2 Fe₂O₃ + 3 C → 4 Fe + 3 CO₂ | Fe: 4 = 4, O: 6 = 6, C: 3 = 3 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+2 | NH₃ + O₂ → N₂ + H₂O | NH₃ | 4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O | N: 4 = 4, H: 12 = 12, O: 6 = 6 | 4 | 3 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+3 | Fe₂O₃ + H₂ → Fe + H₂O | H₂O | Fe₂O₃ + 3 H₂ → 2 Fe + 3 H₂O | Fe: 2 = 2, O: 3 = 3, H: 6 = 6 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6 | 7
+4 | Fe₂O₃ + C → Fe + CO₂ | CO₂ | 2 Fe₂O₃ + 3 C → 4 Fe + 3 CO₂ | Fe: 4 = 4, O: 6 = 6, C: 3 = 3 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6 | 7
+5 | Fe₂O₃ + CO → Fe + CO₂ | CO₂ | Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂ | Fe: 2 = 2, O: 6 = 6, C: 3 = 3 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6 | 7
+6 | Al + HCl → AlCl₃ + H₂ | Al | 2 Al + 6 HCl → 2 AlCl₃ + 3 H₂ | Al: 2 = 2, H: 6 = 6, Cl: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
+7 | NH₃ + O₂ → NO + H₂O | H₂O | 4 NH₃ + 5 O₂ → 4 NO + 6 H₂O | N: 4 = 4, H: 12 = 12, O: 10 = 10 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9 | 10
+8 | Al + HCl → AlCl₃ + H₂ | AlCl₃ | 2 Al + 6 HCl → 2 AlCl₃ + 3 H₂ | Al: 2 = 2, H: 6 = 6, Cl: 6 = 6 | 2 | 3 | 4 | 1 | 3 | 1 | 4 | 5 | 6
+9 | NH₃ + O₂ → NO + H₂O | NH₃ | 4 NH₃ + 5 O₂ → 4 NO + 6 H₂O | N: 4 = 4, H: 12 = 12, O: 10 = 10 | 4 | 3 | 8 | 1 | 5 | 3 | 6 | 7 | 8
+10 | NH₃ + O₂ → N₂ + H₂O | H₂O | 4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O | N: 4 = 4, H: 12 = 12, O: 6 = 6 | 6 | 2 | 12 | 1 | 7 | 5 | 8 | 9 | 10
+11 | Fe₂O₃ + C → Fe + CO₂ | C | 2 Fe₂O₃ + 3 C → 4 Fe + 3 CO₂ | Fe: 4 = 4, O: 6 = 6, C: 3 = 3 | 3 | 0 | 6 | 1 | 4 | 2 | 5 | 6 | 7
+12 | Fe₂O₃ + H₂ → Fe + H₂O | Fe | Fe₂O₃ + 3 H₂ → 2 Fe + 3 H₂O | Fe: 2 = 2, O: 3 = 3, H: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
+13 | Fe₂O₃ + H₂ → Fe + H₂O | H₂ | Fe₂O₃ + 3 H₂ → 2 Fe + 3 H₂O | Fe: 2 = 2, O: 3 = 3, H: 6 = 6 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6 | 7
+```

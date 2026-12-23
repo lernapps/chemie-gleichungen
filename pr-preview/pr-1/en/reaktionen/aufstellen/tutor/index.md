@@ -101,7 +101,7 @@ Now you can go the whole way: observe, write in words, put in formulas, balance.
 
 - Task: „{g.wort}. The formula of the product is {g.produkt}. Write the equation with the smallest whole numbers, on paper if you like. Which number stands before the formula of {g.vor}?“
 - Answer format: type a number
-- The app's hint: „Write all formulas first. Then balance the kind of atom with the largest small number in the product.“
+- The app's hint: „Write all formulas first. Then start with the formula with the most atoms. Whatever stands alone (O₂, H₂, metals) comes last.“
 - Steps of the solution:
   - Balanced: {g.loesung}
   - Atoms left = right: {g.zaehlung}

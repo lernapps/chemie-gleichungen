@@ -174,7 +174,7 @@ Nr. | n | g.formel | g.element | g.index | Lösung | F1 | F2 | F3
 
 - Aufgabe: „Gleiche aus, am besten auf Papier: {g.gleichung}. Nimm die kleinsten ganzen Zahlen. Welche Zahl steht dann vor {g.vor}? Prüfe, bevor du tippst: Steht jede Atomart links so oft wie rechts?“
 - Antwortformat: eine Zahl eintippen
-- Tipp der App: „Beginne mit der Atomart, die im Produkt steht und die meisten Atome hat. Setze eine Zahl davor, dann gleiche die andere Seite an. Zähle nach jeder Änderung neu.“
+- Tipp der App: „Fang mit der Formel mit den meisten Atomen an. Was allein steht (O₂, H₂, Metalle), kommt zuletzt. Zähle nach jeder Änderung neu.“
 - Lösungsweg:
   - Ausgeglichen: {g.loesung}
   - Atome links = rechts: {g.zaehlung}
