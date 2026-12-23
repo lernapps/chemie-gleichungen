@@ -78,8 +78,9 @@ Hier ist m die Masse in g. Suchst du die Stoffmenge, stellst du um: n = m : M.
 
 ### Selbst umrechnen
 
-Runde jede Atommasse zuerst auf eine Nachkommastelle. Runde das Ergebnis nur, wenn mehr als zwei
-Nachkommastellen herauskommen. Fang oben an: erst M, dann m, dann n, zuletzt die Teilchen.
+Die Atommassen stehen in den Aufgaben schon auf eine Nachkommastelle gerundet. Die molare Masse gibst du mit
+einer Nachkommastelle an. Runde andere Ergebnisse nur, wenn mehr als zwei Nachkommastellen herauskommen.
+Fang oben an: erst M, dann m, dann n, zuletzt die Teilchen.
 
 - Aufgabe `molare-masse-bestimmen` (unten)
 

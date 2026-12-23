@@ -101,7 +101,7 @@ Zeichen: Al Aluminium, C Kohlenstoff, Cl Chlor, Fe Eisen, H Wasserstoff, N Stick
 
 - Aufgabe: „Gleiche aus, am besten auf Papier: {g.gleichung}. Nimm die kleinsten ganzen Zahlen. Welche Zahl steht dann vor {g.vor}? Prüfe, bevor du tippst: Steht jede Atomart links so oft wie rechts?“
 - Antwortformat: eine Zahl eintippen
-- Tipp der App: „Fang beim Molekül an (O₂ oder Cl₂): Es bringt seine Atome nur zu zweit. Welche Zahl passt zur 2 und zur kleinen Zahl im Produkt?“
+- Tipp der App: „Fang mit der Formel mit den meisten Atomen an, hier dem Produkt. Was allein steht (wie O₂, C oder ein Metall), kommt zuletzt. Bleibt dabei eine halbe Zahl, verdopple alle Zahlen.“
 - Lösungsweg:
   - Ausgeglichen: {g.loesung}
   - Atome links = rechts: {g.zaehlung}
@@ -124,7 +124,7 @@ Nr. | g.gleichung | g.vor | g.loesung | g.zaehlung | Lösung | F1 | F2 | F3 | F4
 3 | Al + Cl₂ → AlCl₃ | Al | 2 Al + 3 Cl₂ → 2 AlCl₃ | Al: 2 = 2, Cl: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
 4 | Al + C → Al₄C₃ | C | 4 Al + 3 C → Al₄C₃ | Al: 4 = 4, C: 3 = 3 | 3 | 0 | 6 | 1 | 4 | 2 | 5 | 6 | 7
 5 | Fe + O₂ → Fe₂O₃ | Fe₂O₃ | 4 Fe + 3 O₂ → 2 Fe₂O₃ | Fe: 4 = 4, O: 6 = 6 | 2 | 3 | 4 | 1 | 3 | 1 | 4 | 5 | 6
-6 | N₂ + O₂ → N₂O₅ | O₂ | 2 N₂ + 5 O₂ → 2 N₂O₅ | N: 4 = 4, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
+6 | P + Cl₂ → PCl₅ | Cl₂ | 2 P + 5 Cl₂ → 2 PCl₅ | P: 2 = 2, Cl: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
 7 | P + O₂ → P₂O₃ | P | 4 P + 3 O₂ → 2 P₂O₃ | P: 4 = 4, O: 6 = 6 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
 8 | Fe + O₂ → Fe₂O₃ | Fe | 4 Fe + 3 O₂ → 2 Fe₂O₃ | Fe: 4 = 4, O: 6 = 6 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
 9 | Fe + Cl₂ → FeCl₃ | Fe | 2 Fe + 3 Cl₂ → 2 FeCl₃ | Fe: 2 = 2, Cl: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6

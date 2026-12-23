@@ -77,8 +77,9 @@ Here m is the mass in g. If you want the amount, rearrange: n = m ÷ M.
 
 ### Convert it yourself
 
-First round each atomic mass to one decimal place. Round your result only if more than two decimal places come out. Start at
-the top: first M, then m, then n, last the particles.
+The atomic masses in the tasks are already rounded to one decimal place. Give the molar mass with one decimal
+place. Round other results only if more than two decimal places come out. Start at the top: first M, then m,
+then n, last the particles.
 
 - Exercise `molare-masse-bestimmen` (below)
 

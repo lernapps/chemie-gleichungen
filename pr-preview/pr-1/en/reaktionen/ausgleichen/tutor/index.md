@@ -101,7 +101,7 @@ Symbols: Al aluminium, C carbon, Cl chlorine, Fe iron, H hydrogen, N nitrogen, O
 
 - Task: „Balance this, on paper if you like: {g.gleichung}. Use the smallest whole numbers. Which number is then before {g.vor}? Check before you type: does each kind of atom appear as often on the left as on the right?“
 - Answer format: type a number
-- The app's hint: „Start with the molecule (O₂ or Cl₂): it brings its atoms only in pairs. Which number fits both 2 and the small number in the product?“
+- The app's hint: „Start with the formula with the most atoms, here the product. Whatever stands alone (like O₂, C or a metal) comes last. If that leaves a half, double all numbers.“
 - Steps of the solution:
   - Balanced: {g.loesung}
   - Atoms left = right: {g.zaehlung}
@@ -124,7 +124,7 @@ No. | g.gleichung | g.vor | g.loesung | g.zaehlung | Solution | F1 | F2 | F3 | F
 3 | Al + Cl₂ → AlCl₃ | Al | 2 Al + 3 Cl₂ → 2 AlCl₃ | Al: 2 = 2, Cl: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
 4 | Al + C → Al₄C₃ | C | 4 Al + 3 C → Al₄C₃ | Al: 4 = 4, C: 3 = 3 | 3 | 0 | 6 | 1 | 4 | 2 | 5 | 6 | 7
 5 | Fe + O₂ → Fe₂O₃ | Fe₂O₃ | 4 Fe + 3 O₂ → 2 Fe₂O₃ | Fe: 4 = 4, O: 6 = 6 | 2 | 3 | 4 | 1 | 3 | 1 | 4 | 5 | 6
-6 | N₂ + O₂ → N₂O₅ | O₂ | 2 N₂ + 5 O₂ → 2 N₂O₅ | N: 4 = 4, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
+6 | P + Cl₂ → PCl₅ | Cl₂ | 2 P + 5 Cl₂ → 2 PCl₅ | P: 2 = 2, Cl: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8 | 9
 7 | P + O₂ → P₂O₃ | P | 4 P + 3 O₂ → 2 P₂O₃ | P: 4 = 4, O: 6 = 6 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
 8 | Fe + O₂ → Fe₂O₃ | Fe | 4 Fe + 3 O₂ → 2 Fe₂O₃ | Fe: 4 = 4, O: 6 = 6 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7 | 8
 9 | Fe + Cl₂ → FeCl₃ | Fe | 2 Fe + 3 Cl₂ → 2 FeCl₃ | Fe: 2 = 2, Cl: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5 | 6
