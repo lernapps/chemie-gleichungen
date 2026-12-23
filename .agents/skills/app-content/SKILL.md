@@ -45,6 +45,9 @@ Keine Klassenstufe in Titel, Beschreibung, Texten oder README.
   die ans Bekannte anknüpfen und auch ohne Vorseite Ort und Rolle nennen. Welt der App: Chemielabor oder Chemieraum,
   du schaust der Lehrkraft zu. `recap` ohne Welt und Rolle; Gefahrenhinweise bleiben beim Versuch; kein Ergebnis einer
   Vermutung verraten.
+- Satzbau im Einstieg: ein Gedanke je Satz, höchstens etwa 15 Wörter; höchstens zwei neue Wörter, jedes in einem
+  eigenen Satz erklärt, nicht als Einschub. „Stell dir vor“ nur einmal in der App (erste Lernseite). Gestrichene
+  Erklärungen dorthin setzen, wo sie gebraucht werden.
 
 ## Terminology
 

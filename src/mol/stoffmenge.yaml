@@ -12,20 +12,18 @@ blocks:
       - type: text
         text:
           de: |
-            Alle Stoffe bestehen aus winzigen Teilchen, die viel zu klein zum Zählen sind. Stell dir vor, du schaust im
-            Vorratsraum eines Chemielabors zu, wie die Lehrkraft für den nächsten Versuch drei Gläser mit Stoffen wiegt: Wie
-            viele Teilchen stecken wohl darin?
+            Stoffe bestehen aus Teilchen, die zu klein zum Zählen sind. Im Vorratsraum eines Chemielabors wiegt die
+            Lehrkraft drei Gläser mit Stoffen. Du schaust zu: Wie viele Teilchen stecken wohl darin?
 
-            Jede abgewogene Menge ist eine Stoffportion, also eine bestimmte Menge eines Stoffes.
+            Was in einem Glas liegt, ist eine Stoffportion. Das ist eine bestimmte Menge eines Stoffes.
 
             **Das siehst du:** die Waage mit leerem Glas auf null gestellt, dann eine Portion nach der anderen. **Das
             bedienst du:** „Zurück“ und „Nächster Schritt“.
           en: |
-            All substances are made of tiny particles that are far too small to count. Imagine you are in the storeroom of a
-            chemistry lab, watching the teacher weigh three jars of substances for the next experiment: how many
-            particles might they hold?
+            Substances are made of particles that are too small to count. In the storeroom of a chemistry lab, the teacher
+            weighs three jars of substances. You watch: how many particles might they hold?
 
-            Each weighed amount is a portion, that is, a certain quantity of a substance.
+            What is in one jar is a portion. That is a certain quantity of a substance.
 
             **What you see:** the balance set to zero with an empty jar, then one portion after another. **What you
             do:** “Back” and “Next step”.
