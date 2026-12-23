@@ -66,7 +66,7 @@ nicht. Erst danach setzt du Zahlen davor.
 
 ### Vom Versuch zur Gleichung
 
-Zeichen: Al Aluminium, B Bor, Br Brom, Cl Chlor, Fe Eisen, K Kalium, Li Lithium, Mg Magnesium, N Stickstoff, O Sauerstoff, P Phosphor, C Kohlenstoff, H Wasserstoff, S Schwefel, Zn Zink.
+Zeichen: Al Aluminium, B Bor, Br Brom, Cl Chlor, Fe Eisen, K Kalium, Li Lithium, Mg Magnesium, N Stickstoff, O Sauerstoff, P Phosphor, C Kohlenstoff, Cr Chrom, H Wasserstoff, S Schwefel, V Vanadium, Zn Zink.
 
 - Aufgabe `formel-zum-stoff` (unten)
 
@@ -120,15 +120,15 @@ Damit kannst du den Weg gehen: beobachten, in Worten aufschreiben, Formeln setze
 
 ```
 Nr. | g.wort | g.produkt | g.vor | g.loesung | g.zaehlung | Lösung | F1 | F2 | F3 | F4 | F5 | F6 | F7
-1 | Phosphor + Sauerstoff → Phosphoroxid | P₂O₅ | Sauerstoff | 4 P + 5 O₂ → 2 P₂O₅ | P: 4 = 4, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8
+1 | Vanadium + Sauerstoff → Vanadiumoxid | V₂O₅ | Sauerstoff | 4 V + 5 O₂ → 2 V₂O₅ | V: 4 = 4, O: 10 = 10 | 5 | 2 | 10 | 1 | 6 | 4 | 7 | 8
 2 | Eisen + Brom → Eisenbromid | FeBr₃ | Brom | 2 Fe + 3 Br₂ → 2 FeBr₃ | Fe: 2 = 2, Br: 6 = 6 | 3 | 2 | 6 | 1 | 4 | 2 | 5 | 6
 3 | Magnesium + Stickstoff → Magnesiumnitrid | Mg₃N₂ | Magnesium | 3 Mg + N₂ → Mg₃N₂ | Mg: 3 = 3, N: 2 = 2 | 3 | 0 | 6 | 1 | 4 | 2 | 5 | 6
 4 | Lithium + Stickstoff → Lithiumnitrid | Li₃N | Lithium | 6 Li + N₂ → 2 Li₃N | Li: 6 = 6, N: 2 = 2 | 6 | 0 | 12 | 1 | 7 | 5 | 8 | 9
 5 | Lithium + Stickstoff → Lithiumnitrid | Li₃N | Lithiumnitrid | 6 Li + N₂ → 2 Li₃N | Li: 6 = 6, N: 2 = 2 | 2 | 3 | 4 | 1 | 3 | 1 | 4 | 5
 6 | Eisen + Sauerstoff → Eisenoxid | Fe₃O₄ | Eisen | 3 Fe + 2 O₂ → Fe₃O₄ | Fe: 3 = 3, O: 4 = 4 | 3 | 0 | 6 | 1 | 4 | 2 | 5 | 6
-7 | Phosphor + Sauerstoff → Phosphoroxid | P₂O₅ | Phosphor | 4 P + 5 O₂ → 2 P₂O₅ | P: 4 = 4, O: 10 = 10 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7
+7 | Vanadium + Sauerstoff → Vanadiumoxid | V₂O₅ | Vanadium | 4 V + 5 O₂ → 2 V₂O₅ | V: 4 = 4, O: 10 = 10 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7
 8 | Phosphor + Chlor → Phosphorchlorid | PCl₅ | Phosphor | 2 P + 5 Cl₂ → 2 PCl₅ | P: 2 = 2, Cl: 10 = 10 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5
-9 | Aluminium + Brom → Aluminiumbromid | AlBr₃ | Aluminium | 2 Al + 3 Br₂ → 2 AlBr₃ | Al: 2 = 2, Br: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5
+9 | Chrom + Brom → Chrombromid | CrBr₃ | Chrom | 2 Cr + 3 Br₂ → 2 CrBr₃ | Cr: 2 = 2, Br: 6 = 6 | 2 | 0 | 4 | 1 | 3 | 1 | 4 | 5
 10 | Lithium + Sauerstoff → Lithiumoxid | Li₂O | Lithium | 4 Li + O₂ → 2 Li₂O | Li: 4 = 4, O: 2 = 2 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7
 11 | Bor + Sauerstoff → Boroxid | B₂O₃ | Bor | 4 B + 3 O₂ → 2 B₂O₃ | B: 4 = 4, O: 6 = 6 | 4 | 0 | 8 | 1 | 5 | 3 | 6 | 7
 ```
