@@ -1,28 +1,29 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: Geschickt ausgleichen, en: Balancing with a plan }
 description:
-  de: Wenn Probieren hakt. Du gleichst Gleichungen mit ungeraden Zahlen planvoll aus und nimmst die kleinsten Zahlen.
-  en: When trial and error gets stuck. You balance equations with odd numbers with a plan and use the smallest numbers.
+  de: Wenn Probieren nicht reicht. Du gleichst Gleichungen mit ungeraden Zahlen planvoll aus und nimmst die kleinsten Zahlen.
+  en: When trial and error is not enough. You balance equations with odd numbers with a plan and use the smallest numbers.
 competencies: [reaktionsgleichung-aufstellen]
 blocks:
   - type: section
     id: beobachtung
-    title: { de: Wo Probieren hakt, en: Where trying gets stuck }
+    title: { de: Wenn Probieren nicht reicht, en: When trying is not enough }
     blocks:
       - type: text
         text:
           de: |
-            Im Chemieunterricht schreibst du Reaktionen als Reaktionsgleichung auf. Links und rechts vom Pfeil stehen darin
-            gleich viele Atome. Ali aus deiner Klasse will aufschreiben, wie das Metall Aluminium verbrennt. Du hilfst dabei.
+            Ali aus deiner Klasse will aufschreiben, wie das Metall Aluminium verbrennt. Du hilfst in der Chemiestunde dabei.
+            Ali braucht dafür eine Reaktionsgleichung. Darin stehen links und rechts vom Pfeil gleich viele Atome.
 
-            Der Anfang ist Al + O₂ → Al₂O₃. Ali setzt Zahlen davor, streicht sie durch und setzt neue. Rechts kommen immer
-            3 O-Atome pro Al₂O₃ dazu, links immer 2 pro O₂. Wie passt das zusammen?
+            Dabei entsteht Aluminiumoxid. Ali beginnt so: Al + O₂ → Al₂O₃. Ali setzt Zahlen davor, streicht sie durch und
+            setzt neue. Rechts bringt jedes Al₂O₃ drei O-Atome mit. Links bringt jedes O₂ zwei mit. Wie passt das zusammen?
           en: |
-            In chemistry class you write reactions as chemical equations. They have equally many atoms on both sides of the
-            arrow. Ali from your class wants to write down how the metal aluminium burns. You help.
+            Ali from your class wants to write down how the metal aluminium burns. You help in chemistry class. Ali needs a
+            chemical equation for this. It has the same number of atoms on both sides of the arrow.
 
-            The start is Al + O₂ → Al₂O₃. Ali puts numbers in front, crosses them out and tries new ones. On the right,
-            O atoms always come in threes, one Al₂O₃ each. On the left, they come in twos, one O₂ each. How can this fit?
+            This makes aluminium oxide. Ali starts like this: Al + O₂ → Al₂O₃. Ali puts numbers in front, crosses them out
+            and tries new ones. On the right, each Al₂O₃ brings three O atoms. On the left, each O₂ brings two. How can
+            this fit?
   - type: section
     id: modell
     title: { de: Am Modell probieren, en: Try it on the model }

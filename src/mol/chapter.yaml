@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: Mit dem Mol rechnen, en: Calculating with the mole }
 summary:
-  de: Du zählst Teilchen in Päckchen, liest molare Massen ab und berechnest, welche Massen reagieren.
-  en: You count particles in packets, find molar masses and work out which masses react.
+  de: Du zählst Teilchen in Päckchen. Dann berechnest du, wie viel Gramm reagieren.
+  en: You count particles in packets. Then you work out how many grams react.
 pages: [das-brauchst-du, stoffmenge, molare-masse, massen-berechnen]
 selfAssessment:
   pages:

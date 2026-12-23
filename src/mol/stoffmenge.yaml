@@ -12,20 +12,20 @@ blocks:
       - type: text
         text:
           de: |
-            Stoffe bestehen aus Teilchen, die zu klein zum Zählen sind. Im Vorratsraum eines Chemielabors wiegt die
-            Lehrkraft drei Gläser mit Stoffen. Du schaust zu: Wie viele Teilchen stecken wohl darin?
+            Drei Gläser stehen neben einer Waage. Du schaust zu, wie die Lehrkraft sie im Vorratsraum des Chemielabors wiegt.
+            In den Gläsern sind Stoffe. Stoffe bestehen aus Teilchen, die zu klein zum Zählen sind. Wie viele stecken wohl darin?
 
             Was in einem Glas liegt, ist eine Stoffportion. Das ist eine bestimmte Menge eines Stoffes.
 
-            **Das siehst du:** die Waage mit leerem Glas auf null gestellt, dann eine Portion nach der anderen. **Das
+            **Das siehst du:** Die Waage zeigt mit leerem Glas null. Dann kommt eine Portion nach der anderen. **Das
             bedienst du:** „Zurück“ und „Nächster Schritt“.
           en: |
-            Substances are made of particles that are too small to count. In the storeroom of a chemistry lab, the teacher
-            weighs three jars of substances. You watch: how many particles might they hold?
+            Three jars stand next to a balance. You watch the teacher weigh them in the storeroom of a chemistry lab. The jars
+            hold substances. Substances are made of particles that are too small to count. How many might be in there?
 
             What is in one jar is a portion. That is a certain quantity of a substance.
 
-            **What you see:** the balance set to zero with an empty jar, then one portion after another. **What you
+            **What you see:** with an empty jar the balance shows zero. Then one portion follows another. **What you
             do:** “Back” and “Next step”.
       - type: vue-component
         id: wiegen

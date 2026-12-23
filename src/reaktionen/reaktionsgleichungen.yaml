@@ -8,27 +8,27 @@ competencies: [reaktionsgleichung-aufstellen]
 blocks:
   - type: section
     id: beobachtung
-    title: { de: Woraus kommen die Tropfen?, en: Where do the drops come from? }
+    title: { de: Ein Versuch mit Wasserstoff, en: A test with hydrogen }
     blocks:
       - type: text
         text:
           de: |
-            Chemie findet oft in einem Labor statt. Stell dir vor, du schaust dort bei einem Versuch zu. Die Lehrkraft hält
-            ein Glasröhrchen mit dem Gas Wasserstoff an eine Flamme. Was passiert dabei, und wie schreibt man das kurz auf?
+            Eine Lehrkraft hält ein Glasröhrchen an eine Flamme. Stell dir vor, du schaust im Labor dabei zu. Im Röhrchen ist
+            das Gas Wasserstoff. Was passiert dabei, und wie schreibt man das kurz auf?
 
-            Das Glasröhrchen heißt Reagenzglas. Der Versuch heißt Knallgasprobe. Wasserstoff und Luft bilden nämlich ein
-            Gemisch, das knallt. Dieses Gemisch heißt Knallgas. Ein „Plopp“ ist ein kleiner Knall.
+            Das Glasröhrchen heißt Reagenzglas. Der Versuch heißt Knallgasprobe. Wasserstoff und Luft mischen sich. Zündet
+            man das Gemisch an, knallt es. Dieses Gemisch heißt Knallgas. Ein „Plopp“ ist ein kleiner Knall.
 
             **Das siehst du:** den Versuch in Schritten. **Das bedienst du:** „Zurück“ und „Nächster Schritt“.
 
             **Nur die Lehrkraft macht diesen Versuch.** Wasserstoff ist extrem entzündbar und kann zusammen mit Luft
             explodieren.
           en: |
-            Chemistry often happens in a lab. Imagine you are watching an experiment there. The teacher holds a narrow glass
-            tube with hydrogen gas to a flame. What happens, and how can you write it down in short?
+            A teacher holds a narrow glass tube to a flame. Imagine you are watching this in a lab. The tube holds a gas called
+            hydrogen. What happens, and how can you write it down in short?
 
-            The glass tube is called a test tube. The experiment is called the squeaky pop test. This is because hydrogen and
-            air form a mixture that burns with a squeak or a bang, a “pop”. In German it is called the “bang gas test”.
+            The glass tube is called a test tube. The experiment is called the squeaky pop test. Hydrogen and air mix.
+            When someone lights this mixture, it burns with a squeak or a bang, a “pop”. That is why the test has this name.
 
             **What you see:** the experiment in steps. **What you do:** “Back” and “Next step”.
 

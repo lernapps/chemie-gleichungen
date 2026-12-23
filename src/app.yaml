@@ -5,8 +5,8 @@ title:
   de: Reaktionsgleichungen und Stoffmengen
   en: Chemical equations and amounts of substance
 intro:
-  de: Wenn etwas brennt, entstehen neue Stoffe. Wie schreibst du das kurz auf? Du beobachtest und zählst Atome. Dann gleichst du aus, bis nichts fehlt.
-  en: When something burns, new substances form. How do you write that down in short? You observe and count atoms. Then you balance until nothing is missing.
+  de: Wenn etwas brennt, entstehen neue Stoffe. Wie schreibst du das kurz auf? Hier zählst du Atome und berechnest Massen.
+  en: When something burns, new substances form. How do you write that down in a short way? Here you count atoms and calculate masses.
 languages: [de, en]
 chapters: [reaktionen, mol]
 sources:
