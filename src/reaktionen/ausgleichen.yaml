@@ -118,8 +118,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Zeichen: Al Aluminium, C Kohlenstoff, Cl Chlor, Cr Chrom, Fe Eisen, H Wasserstoff, N Stickstoff, O Sauerstoff, P Phosphor, Si Silicium. Zuerst prüfst du einen Zettel, dann gleichst du immer schwerere Gleichungen aus."
-          en: "Symbols: Al aluminium, C carbon, Cl chlorine, Cr chromium, Fe iron, H hydrogen, N nitrogen, O oxygen, P phosphorus, Si silicon. First you check a slip, then you balance harder and harder equations."
+          de: "Zeichen: Al Aluminium, C Kohlenstoff, Cl Chlor, Cr Chrom, Fe Eisen, H Wasserstoff, N Stickstoff, Na Natrium, Nb Niob, O Sauerstoff, P Phosphor, Si Silicium. Zuerst prüfst du einen Zettel, dann gleichst du immer schwerere Gleichungen aus."
+          en: "Symbols: Al aluminium, C carbon, Cl chlorine, Cr chromium, Fe iron, H hydrogen, N nitrogen, Na sodium, Nb niobium, O oxygen, P phosphorus, Si silicon. First you check a slip, then you balance harder and harder equations."
       - type: single-choice
         id: zettel-kuerzen
         text:

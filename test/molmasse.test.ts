@@ -43,6 +43,36 @@ describe("mol data", () => {
     }
   });
 
+  test("portions: diagnosis values are rounded half up to two decimals and never hit an answer", () => {
+    // the factor 1 + 1e-12 lifts exact halves that binary numbers hold just below
+    const runden = (x: number) => (Math.sign(x) * Math.round(Math.abs(x) * 100 * (1 + 1e-12))) / 100;
+    for (const p of parse(portionen) as Record<string, number>[]) {
+      const { n = 0, molar: M = 0, m = 0, teilchen = 0 } = p;
+      const werte = {
+        malNA: teilchen * 6.02,
+        durchN: 6.02 / n,
+        plusNA: n + 6.02,
+        molarDurchN: M / n,
+        nDurchM: n / M,
+        nPlusM: n + M,
+        mMalM: m * M,
+        molarDurchM: M / m,
+        mMinusM: m - M,
+        mMalNA: m * 6.02,
+      };
+      for (const [feld, wert] of Object.entries(werte)) expect(p[feld], `${feld} ${n}`).toBe(runden(wert));
+      // the pairs of answer and diagnosis values, as the exercises of chapter mol use them
+      const paare: [number, string[]][] = [
+        [teilchen, ["n", "durchN", "plusNA"]],
+        [n, ["teilchen", "malNA", "mMalM", "m", "molarDurchM"]],
+        [m, ["molarDurchN", "nPlusM", "molar"]],
+        [teilchen, ["n", "mMalNA"]],
+      ];
+      for (const [antwort, felder] of paare)
+        for (const feld of felder) expect(p[feld], `${feld} ${n}`).not.toBe(runden(antwort));
+    }
+  });
+
   test("reactions: balanced, masses follow the three steps", () => {
     const atome = (seite: string, zaehlung: Map<string, number>, vz: number) => {
       for (const teil of seite.split(" + ")) {
