@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: chemie/chemische-reaktion
+title:
+  de: Reaktionsgleichungen und Stoffmengen
+  en: Chemical equations and amounts of substance
+intro:
+  de: Wenn etwas brennt, entstehen neue Stoffe. Wie schreibst du das kurz auf? Hier zählst du Atome und berechnest Massen.
+  en: When something burns, new substances form. How do you write that down in a short way? Here you count atoms and calculate masses.
+languages: [de, en]
+chapters: [reaktionen, mol]
+sources:
+  - title:
+      de: Bildungsstandards Chemie für den Mittleren Schulabschluss (KMK, Fassung 2024)
+      en: Educational standards in chemistry for the intermediate school leaving certificate (KMK, 2024 version, German)
+    url: https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2024/2024_06_13-WeBiS_Chemie_MSA.pdf
+  - title: { de: Reaktionsgleichung (Wikipedia), en: "Chemical equation (Wikipedia, German)" }
+    url: https://de.wikipedia.org/wiki/Reaktionsgleichung
+  - title: { de: Wasserstoff (Wikipedia), en: "Hydrogen (Wikipedia, German)" }
+    url: https://de.wikipedia.org/wiki/Wasserstoff
+  - title:
+      de: Sicherheitsdatenblatt Wasserstoff (Carbo Kohlensäurewerke, Version 4.2, 2019)
+      en: Safety data sheet for hydrogen (Carbo, version 4.2, 2019, German)
+    url: https://www.carbo.de/sites/default/files/downloads/SDB-13-Wasserstoff-verd.REACH_V4.2.pdf
+  - title:
+      de: Richtlinie zur Sicherheit im Unterricht (RiSU, KMK, Stand 2023)
+      en: Guideline on safety in lessons (RiSU, KMK, 2023, German)
+    url: https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/1994/1994_09_09-Sicherheit-im-Unterricht.pdf
+  - title:
+      de: Sicherheitsdatenblatt Natriumcarbonat wasserfrei (ITW Reagents, Version 18.04, 2026)
+      en: Safety data sheet for anhydrous sodium carbonate (ITW Reagents, version 18.04, 2026, German)
+    url: https://www.itwreagents.com/download_file/sds/131648/de/sds_131648_de.pdf
+  - title:
+      de: LehrplanPLUS Bayern, Gymnasium, Chemie 8 (NTG)
+      en: Bavarian curriculum LehrplanPLUS, Gymnasium, chemistry 8 (German)
+    url: https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/chemie
+  - title:
+      de: Abridged Standard Atomic Weights (CIAAW)
+      en: Abridged Standard Atomic Weights (CIAAW)
+    url: https://www.ciaaw.org/abridged-atomic-weights.htm
+  - title: { de: "Avogadro-Konstante (NIST)", en: "Avogadro constant (NIST)" }
+    url: https://physics.nist.gov/cgi-bin/cuu/Value?na
+  - title: { de: Natriumhydrogencarbonat (Wikipedia), en: "Sodium hydrogencarbonate (Wikipedia, German)" }
+    url: https://de.wikipedia.org/wiki/Natriumhydrogencarbonat
+  - title: { de: Eisen(II)-sulfid (Wikipedia), en: "Iron(II) sulfide (Wikipedia, German)" }
+    url: https://de.wikipedia.org/wiki/Eisen(II)-sulfid

@@ -1,0 +1,100 @@
+# Word equations of reaktionen/aufstellen: the learner writes the reactants' formulas and balances; one sought number.
+- {
+    "wort": { "de": "Lithium + Sauerstoff → Lithiumoxid", "en": "lithium + oxygen → lithium oxide" },
+    "produkt": "Li₂O",
+    "vor": { "de": "Lithium", "en": "lithium" },
+    "zahl": 4,
+    "klein": 0,
+    "loesung": "4 Li + O₂ → 2 Li₂O",
+    "zaehlung": "Li: 4 = 4, O: 2 = 2",
+  }
+- {
+    "wort": { "de": "Chrom + Brom → Chrombromid", "en": "chromium + bromine → chromium bromide" },
+    "produkt": "CrBr₃",
+    "vor": { "de": "Chrom", "en": "chromium" },
+    "zahl": 2,
+    "klein": 0,
+    "loesung": "2 Cr + 3 Br₂ → 2 CrBr₃",
+    "zaehlung": "Cr: 2 = 2, Br: 6 = 6",
+  }
+- {
+    "wort": { "de": "Phosphor + Chlor → Phosphorchlorid", "en": "phosphorus + chlorine → phosphorus chloride" },
+    "produkt": "PCl₅",
+    "vor": { "de": "Phosphor", "en": "phosphorus" },
+    "zahl": 2,
+    "klein": 0,
+    "loesung": "2 P + 5 Cl₂ → 2 PCl₅",
+    "zaehlung": "P: 2 = 2, Cl: 10 = 10",
+  }
+- {
+    "wort": { "de": "Eisen + Brom → Eisenbromid", "en": "iron + bromine → iron bromide" },
+    "produkt": "FeBr₃",
+    "vor": { "de": "Brom", "en": "bromine" },
+    "zahl": 3,
+    "klein": 2,
+    "loesung": "2 Fe + 3 Br₂ → 2 FeBr₃",
+    "zaehlung": "Fe: 2 = 2, Br: 6 = 6",
+  }
+- {
+    "wort": { "de": "Lithium + Stickstoff → Lithiumnitrid", "en": "lithium + nitrogen → lithium nitride" },
+    "produkt": "Li₃N",
+    "vor": { "de": "Lithiumnitrid", "en": "lithium nitride" },
+    "zahl": 2,
+    "klein": 3,
+    "loesung": "6 Li + N₂ → 2 Li₃N",
+    "zaehlung": "Li: 6 = 6, N: 2 = 2",
+  }
+- {
+    "wort": { "de": "Vanadium + Sauerstoff → Vanadiumoxid", "en": "vanadium + oxygen → vanadium oxide" },
+    "produkt": "V₂O₅",
+    "vor": { "de": "Sauerstoff", "en": "oxygen" },
+    "zahl": 5,
+    "klein": 2,
+    "loesung": "4 V + 5 O₂ → 2 V₂O₅",
+    "zaehlung": "V: 4 = 4, O: 10 = 10",
+  }
+- {
+    "wort": { "de": "Lithium + Stickstoff → Lithiumnitrid", "en": "lithium + nitrogen → lithium nitride" },
+    "produkt": "Li₃N",
+    "vor": { "de": "Lithium", "en": "lithium" },
+    "zahl": 6,
+    "klein": 0,
+    "loesung": "6 Li + N₂ → 2 Li₃N",
+    "zaehlung": "Li: 6 = 6, N: 2 = 2",
+  }
+- {
+    "wort": { "de": "Eisen + Sauerstoff → Eisenoxid", "en": "iron + oxygen → iron oxide" },
+    "produkt": "Fe₃O₄",
+    "vor": { "de": "Eisen", "en": "iron" },
+    "zahl": 3,
+    "klein": 0,
+    "loesung": "3 Fe + 2 O₂ → Fe₃O₄",
+    "zaehlung": "Fe: 3 = 3, O: 4 = 4",
+  }
+- {
+    "wort": { "de": "Vanadium + Sauerstoff → Vanadiumoxid", "en": "vanadium + oxygen → vanadium oxide" },
+    "produkt": "V₂O₅",
+    "vor": { "de": "Vanadium", "en": "vanadium" },
+    "zahl": 4,
+    "klein": 0,
+    "loesung": "4 V + 5 O₂ → 2 V₂O₅",
+    "zaehlung": "V: 4 = 4, O: 10 = 10",
+  }
+- {
+    "wort": { "de": "Magnesium + Stickstoff → Magnesiumnitrid", "en": "magnesium + nitrogen → magnesium nitride" },
+    "produkt": "Mg₃N₂",
+    "vor": { "de": "Magnesium", "en": "magnesium" },
+    "zahl": 3,
+    "klein": 0,
+    "loesung": "3 Mg + N₂ → Mg₃N₂",
+    "zaehlung": "Mg: 3 = 3, N: 2 = 2",
+  }
+- {
+    "wort": { "de": "Bor + Sauerstoff → Boroxid", "en": "boron + oxygen → boron oxide" },
+    "produkt": "B₂O₃",
+    "vor": { "de": "Bor", "en": "boron" },
+    "zahl": 4,
+    "klein": 0,
+    "loesung": "4 B + 3 O₂ → 2 B₂O₃",
+    "zaehlung": "B: 4 = 4, O: 6 = 6",
+  }

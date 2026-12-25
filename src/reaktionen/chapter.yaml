@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Atome zählen: Reaktionsgleichungen"
+  en: "Counting atoms: chemical equations"
+summary:
+  de: Du schreibst eine Reaktion mit Formeln auf. Dann gleichst du sie aus, sodass kein Atom verloren geht.
+  en: You write a reaction with formulas. Then you balance it so that no atom gets lost.
+pages: [das-brauchst-du, reaktionsgleichungen, ausgleichen, aufstellen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /reaktionen/reaktionsgleichungen/#atome-zaehlen
+        - /reaktionen/reaktionsgleichungen/#koeffizient-finden
+    - exercises:
+        - /reaktionen/ausgleichen/#koeffizient-methan
+        - /reaktionen/ausgleichen/#koeffizient-gemischt
+    - exercises:
+        - /reaktionen/aufstellen/#formel-zum-stoff
+        - /reaktionen/aufstellen/#gleichung-aufstellen

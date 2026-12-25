@@ -1,0 +1,105 @@
+# Balancing tasks of reaktionen/ausgleichen, last step: mixed cases, two or more substances on each side.
+- {
+    "gleichung": "NH₃ + O₂ → N₂ + H₂O",
+    "vor": "NH₃",
+    "zahl": 4,
+    "klein": 3,
+    "loesung": "4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O",
+    "zaehlung": "N: 4 = 4, H: 12 = 12, O: 6 = 6",
+  }
+- {
+    "gleichung": "NH₃ + O₂ → N₂ + H₂O",
+    "vor": "H₂O",
+    "zahl": 6,
+    "klein": 2,
+    "loesung": "4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O",
+    "zaehlung": "N: 4 = 4, H: 12 = 12, O: 6 = 6",
+  }
+- {
+    "gleichung": "Al + HCl → AlCl₃ + H₂",
+    "vor": "Al",
+    "zahl": 2,
+    "klein": 0,
+    "loesung": "2 Al + 6 HCl → 2 AlCl₃ + 3 H₂",
+    "zaehlung": "Al: 2 = 2, H: 6 = 6, Cl: 6 = 6",
+  }
+- {
+    "gleichung": "Al + HCl → AlCl₃ + H₂",
+    "vor": "AlCl₃",
+    "zahl": 2,
+    "klein": 3,
+    "loesung": "2 Al + 6 HCl → 2 AlCl₃ + 3 H₂",
+    "zaehlung": "Al: 2 = 2, H: 6 = 6, Cl: 6 = 6",
+  }
+- {
+    "gleichung": "Fe₂O₃ + CO → Fe + CO₂",
+    "vor": "CO₂",
+    "zahl": 3,
+    "klein": 2,
+    "loesung": "Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂",
+    "zaehlung": "Fe: 2 = 2, O: 6 = 6, C: 3 = 3",
+  }
+- {
+    "gleichung": "NH₃ + O₂ → NO + H₂O",
+    "vor": "NH₃",
+    "zahl": 4,
+    "klein": 3,
+    "loesung": "4 NH₃ + 5 O₂ → 4 NO + 6 H₂O",
+    "zaehlung": "N: 4 = 4, H: 12 = 12, O: 10 = 10",
+  }
+- {
+    "gleichung": "NH₃ + O₂ → NO + H₂O",
+    "vor": "H₂O",
+    "zahl": 6,
+    "klein": 2,
+    "loesung": "4 NH₃ + 5 O₂ → 4 NO + 6 H₂O",
+    "zaehlung": "N: 4 = 4, H: 12 = 12, O: 10 = 10",
+  }
+- {
+    "gleichung": "Fe₂O₃ + C → Fe + CO₂",
+    "vor": "C",
+    "zahl": 3,
+    "klein": 0,
+    "loesung": "2 Fe₂O₃ + 3 C → 4 Fe + 3 CO₂",
+    "zaehlung": "Fe: 4 = 4, O: 6 = 6, C: 3 = 3",
+  }
+- {
+    "gleichung": "Fe₂O₃ + C → Fe + CO₂",
+    "vor": "Fe",
+    "zahl": 4,
+    "klein": 0,
+    "loesung": "2 Fe₂O₃ + 3 C → 4 Fe + 3 CO₂",
+    "zaehlung": "Fe: 4 = 4, O: 6 = 6, C: 3 = 3",
+  }
+- {
+    "gleichung": "Fe₂O₃ + C → Fe + CO₂",
+    "vor": "CO₂",
+    "zahl": 3,
+    "klein": 2,
+    "loesung": "2 Fe₂O₃ + 3 C → 4 Fe + 3 CO₂",
+    "zaehlung": "Fe: 4 = 4, O: 6 = 6, C: 3 = 3",
+  }
+- {
+    "gleichung": "Fe₂O₃ + H₂ → Fe + H₂O",
+    "vor": "H₂",
+    "zahl": 3,
+    "klein": 2,
+    "loesung": "Fe₂O₃ + 3 H₂ → 2 Fe + 3 H₂O",
+    "zaehlung": "Fe: 2 = 2, O: 3 = 3, H: 6 = 6",
+  }
+- {
+    "gleichung": "Fe₂O₃ + H₂ → Fe + H₂O",
+    "vor": "Fe",
+    "zahl": 2,
+    "klein": 0,
+    "loesung": "Fe₂O₃ + 3 H₂ → 2 Fe + 3 H₂O",
+    "zaehlung": "Fe: 2 = 2, O: 3 = 3, H: 6 = 6",
+  }
+- {
+    "gleichung": "Fe₂O₃ + H₂ → Fe + H₂O",
+    "vor": "H₂O",
+    "zahl": 3,
+    "klein": 2,
+    "loesung": "Fe₂O₃ + 3 H₂ → 2 Fe + 3 H₂O",
+    "zaehlung": "Fe: 2 = 2, O: 3 = 3, H: 6 = 6",
+  }

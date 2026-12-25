@@ -1,0 +1,390 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+# Pattern page. The ID is the one of the old page in chemie-reaktionen. C-02 and C-04 are copies/own components.
+title: { de: Reaktionsgleichungen, en: Chemical equations }
+description:
+  de: Vom Versuch zur Reaktionsgleichung. Du änderst die Zahlen vor den Formeln, bis links und rechts gleich viele Atome stehen.
+  en: From an experiment to a chemical equation. You change the numbers before the formulas until both sides have equally many atoms.
+competencies: [reaktionsgleichung-aufstellen]
+blocks:
+  - type: section
+    id: beobachtung
+    title: { de: Ein Versuch mit Wasserstoff, en: A test with hydrogen }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Eine Lehrkraft hält ein Glasröhrchen an eine Flamme. Stell dir vor, du schaust im Labor dabei zu. Im Röhrchen ist
+            das Gas Wasserstoff. Was passiert dabei, und wie schreibt man das kurz auf?
+
+            Das Glasröhrchen heißt Reagenzglas. Der Versuch heißt Knallgasprobe. Wasserstoff und Luft mischen sich. Zündet
+            man das Gemisch an, knallt es. Dieses Gemisch heißt Knallgas. Ein „Plopp“ ist ein kleiner Knall.
+
+            **Das siehst du:** den Versuch in Schritten. **Das bedienst du:** „Zurück“ und „Nächster Schritt“.
+
+            **Nur die Lehrkraft macht diesen Versuch.** Wasserstoff ist extrem entzündbar und kann zusammen mit Luft
+            explodieren.
+          en: |
+            A teacher holds a narrow glass tube to a flame. Imagine you are watching this in a lab. The tube holds a gas called
+            hydrogen. What happens, and how can you write it down in short?
+
+            The glass tube is called a test tube. The experiment is called the squeaky pop test. Hydrogen and air mix.
+            When someone lights this mixture, it burns with a squeak or a bang, a “pop”. That is why the test has this name.
+
+            **What you see:** the experiment in steps. **What you do:** “Back” and “Next step”.
+
+            **Only the teacher does this experiment.** Hydrogen is extremely flammable and can explode when mixed
+            with air.
+      - type: vue-component
+        id: knallgasprobe
+        component: VersuchAnzeige
+        props:
+          gefaess: reagenzglas
+          geraete: [brenner, knallgas]
+          sicherheit: [schutzbrille, ghs02]
+          texte:
+            bild:
+              {
+                de: "Aufbau des Versuchs. Was man sieht, steht im Satz darunter.",
+                en: "Set-up of the experiment. The sentence below says what you see.",
+              }
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit:
+              schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
+              ghs02: { de: entzündbar, en: flammable }
+            brennerAn: { de: Brenner an, en: Burner on }
+            brennerAus: { de: Brenner aus, en: Burner off }
+            knall: { de: Plopp!, en: Pop! }
+          schritte:
+            - satz:
+                de: Im Reagenzglas ist Wasserstoff, ein farbloses Gas. Die Öffnung zeigt nach unten.
+                en: The test tube holds hydrogen, a colourless gas. Its mouth points downwards.
+              inhalt: {}
+              stand: { brenner: false }
+            - satz:
+                de: Die Öffnung ist an der Flamme. Du hörst einen Knall.
+                en: The mouth is at the flame. You hear a bang.
+              inhalt: {}
+              stand: { brenner: true, knall: true }
+            - satz:
+                de: Innen am Glas hängen jetzt kleine Tropfen.
+                en: Small drops now hang on the inside of the glass.
+              inhalt: {}
+              stand: { brenner: false }
+        nojs:
+          de: |
+            Bild: Wasserstoff in einem Reagenzglas, die Öffnung nach unten. An der Flamme knallt es. Danach hängen innen
+            am Glas kleine Tropfen.
+          en: |
+            Picture: hydrogen in a test tube, mouth downwards. At the flame there is a bang. Afterwards small drops hang
+            on the inside of the glass.
+      - type: figure
+        image: images/tropfen.svg
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: MIT
+        alt:
+          de: "Nahaufnahme eines Reagenzglases mit der Öffnung nach unten. Innen an der Glaswand hängen mehrere kleine Tropfen."
+          en: "Close-up of a test tube with its mouth downwards. Several small drops hang on the inside of the glass."
+        caption:
+          de: "**Stoff:** Schritt 3 aus der Nähe. Innen am Glas hängen die Tropfen."
+          en: "**Substance:** step 3 close up. The drops hang on the inside of the glass."
+      - type: text
+        text:
+          de: |
+            Die Tropfen sind Wasser. Der Wasserstoff reagiert mit Sauerstoff aus der Luft zu einem neuen Stoff. Als
+            Wortgleichung: Wasserstoff + Sauerstoff → Wasser.
+          en: |
+            The drops are water. The hydrogen reacts with oxygen from the air to form a new substance. As a word
+            equation: hydrogen + oxygen → water.
+      - type: definition
+        term: { de: Ausgangsstoffe und Produkte, en: Reactants and products }
+        explanation:
+          de: Ausgangsstoffe (auch Edukte) sind die Stoffe vor der Reaktion. Produkte sind die Stoffe, die dabei entstehen.
+          en: Reactants are the substances before the reaction. Products are the substances that are formed.
+  - type: section
+    id: modell
+    title: { de: Atome zählen, en: Counting atoms }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Jetzt schaust du von den Stoffen auf die Teilchen. Wasserstoff und Sauerstoff bestehen aus Molekülen, also
+            Teilchen aus fest verbundenen Atomen: H₂ und O₂. Ein Wasser-Molekül hat die Formel H₂O. Die kleine Zahl
+            heißt Index.
+          en: |
+            Now you look from the substances to the particles. Hydrogen and oxygen are made of molecules, that is,
+            particles of firmly joined atoms: H₂ and O₂. A water molecule has the formula H₂O. The small number is
+            called the subscript.
+      - type: definition
+        term: { de: Index, en: Subscript }
+        explanation:
+          de: Der Index ist die kleine Zahl in einer Formel. Er sagt, wie viele Atome dieser Art in einem Teilchen oder in der Formel stecken.
+          en: The subscript is the small number in a formula. It says how many atoms of this kind are in one particle or formula.
+      - type: generated
+        id: atome-zaehlen
+        given:
+          g: { pick: 1, from: { data: formeln } }
+          n: { int: [2, 6] }
+        where: ["n + g.index != n * g.index", "n != g.index"]
+        task:
+          text:
+            de: "Du hast {{n}} Teilchen {{g.formel}}. Wie viele {{g.element}}-Atome sind das zusammen?"
+            en: "You have {{n}} particles of {{g.formel}}. How many {{g.element}} atoms is that in total?"
+        answer: { value: "n * g.index", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "n"
+            message:
+              de: "Das zählt nur die Teilchen. In jedem Teilchen stecken mehrere dieser Atome: Schau auf die kleine Zahl."
+              en: "That counts only the particles. Each particle holds several of these atoms: look at the small number."
+          - value: "g.index"
+            message:
+              de: Das sind die Atome in einem Teilchen. Du hast mehrere Teilchen.
+              en: Those are the atoms in one particle. You have several particles.
+          - value: "n + g.index"
+            message:
+              de: Jedes Teilchen bringt gleich viele Atome mit. Deshalb wird nicht addiert.
+              en: Every particle brings the same number of atoms. So you do not add.
+        hint:
+          de: Überlege zuerst, wie viele dieser Atome in einem Teilchen stecken.
+          en: First think about how many of these atoms one particle holds.
+        steps:
+          - de: "{{n}} Teilchen mal {{g.index}} Atome je Teilchen ergibt {{answer}} Atome."
+            en: "{{n}} particles times {{g.index}} atoms per particle gives {{answer}} atoms."
+      - type: text
+        text:
+          de: |
+            Jetzt mehrere Teilchen auf beiden Seiten. Zähle jede Atomart einzeln, links und rechts.
+
+            **Das siehst du:** oben die Formeln der Gleichung, darunter die Teilchen als Kugeln, unten eine Tabelle. Die
+            Tabelle hilft dir beim Zählen.
+
+            **Das bedienst du:** Mit „−“ und „+“ änderst du, wie viele Teilchen es von jedem Stoff sind (1 bis 6).
+            Versuche, links und rechts gleich viele Atome jeder Art zu bekommen.
+          en: |
+            Now several particles on both sides. Count each kind of atom separately, on the left and on the right.
+
+            **What you see:** the formulas of the equation at the top, the particles as balls below them, and a table.
+            The table helps you count.
+
+            **What you do:** with “−” and “+” you change how many particles there are of each substance (1 to 6). Try
+            to get equally many atoms of each kind on both sides.
+      - type: vue-component
+        id: wasser
+        component: AtomBilanzAnzeige
+        props:
+          links:
+            - formel: { de: H2, en: H2 }
+              atome: [{ symbol: { de: H, en: H }, anzahl: 2 }]
+            - formel: { de: O2, en: O2 }
+              atome: [{ symbol: { de: O, en: O }, anzahl: 2 }]
+          rechts:
+            - formel: { de: H2O, en: H2O }
+              atome: [{ symbol: { de: H, en: H }, anzahl: 2 }, { symbol: { de: O, en: O }, anzahl: 1 }]
+          start: [1, 1, 1]
+          texte:
+            formel: { de: Formel, en: Formula }
+            teilchen: { de: Teilchen, en: Particles }
+            pfeil: { de: reagiert zu, en: reacts to form }
+            weniger: { de: "weniger {formel}", en: "fewer {formel}" }
+            mehr: { de: "mehr {formel}", en: "more {formel}" }
+            atomart: { de: Atomart, en: Atom }
+            links: { de: links, en: left }
+            rechts: { de: rechts, en: right }
+            vergleich: { de: Vergleich, en: Comparison }
+            gleich: { de: gleich viele, en: equal }
+            linksFehlen: { de: "links zu wenig: {n}", en: "left is short {n}" }
+            rechtsFehlen: { de: "rechts zu wenig: {n}", en: "right is short {n}" }
+            ausgeglichen:
+              de: "Ausgeglichen: Links und rechts stehen gleich viele Atome jeder Art."
+              en: "Balanced: there are equally many atoms of each kind left and right."
+            unausgeglichen:
+              de: Noch nicht ausgeglichen. Kein Atom darf verschwinden oder dazukommen.
+              en: Not balanced yet. No atom may disappear or appear.
+            kuerzbar:
+              de: "Du kannst alle Zahlen noch durch {n} teilen."
+              en: "You can still divide all numbers by {n}."
+        nojs:
+          de: |
+            Wasserstoff verbrennt: H₂ + O₂ → H₂O. Jedes H₂ ist ein Paar aus zwei H-Atomen, jedes O₂ ein Paar aus
+            zwei O-Atomen, jedes H₂O ein O-Atom mit zwei H-Atomen. Mit je einem Teilchen stehen links 2 O-Atome und
+            rechts nur 1. Ausgeglichen ist 2 H₂ + O₂ → 2 H₂O: links und rechts je 4 H-Atome und 2 O-Atome.
+          en: |
+            Hydrogen burns: H₂ + O₂ → H₂O. Each H₂ is a pair of two H atoms, each O₂ a pair of two O atoms, each H₂O
+            one O atom with two H atoms. With one particle each there are 2 O atoms on the left and only 1 on the right.
+            Balanced is 2 H₂ + O₂ → 2 H₂O: 4 H atoms and 2 O atoms on each side.
+      - type: text
+        text:
+          de: |
+            Steht unter dem Modell „Ausgeglichen“? Dann schreib die Gleichung mit deinen Zahlen auf einen Zettel. Eine 1
+            lässt du weg.
+          en: |
+            Does the model say “Balanced”? Then write the equation with your numbers on a slip of paper. Leave out a 1.
+  - type: section
+    id: regel
+    title: { de: Nur die Zahl davor ändern, en: Change only the number in front }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Bei einer Reaktion verschwindet kein Atom, und keines kommt dazu. Die Atome ordnen sich nur neu. Deshalb
+            muss jede Atomart links und rechts gleich oft stehen. Fehlt etwas, änderst du die Zahl **vor** einer
+            Formel. Die kleine Zahl **in** der Formel änderst du nie, weil sie zum Stoff gehört: H₂O ist Wasser, H₂O₂
+            ist ein anderer Stoff.
+          en: |
+            In a reaction no atom disappears and none is added. The atoms only rearrange. So each kind of atom must
+            appear equally often on the left and on the right. If something is missing, you change the number **before**
+            a formula. You never change the small number **inside** the formula, because it belongs to the substance:
+            H₂O is water, H₂O₂ is a different substance.
+      - type: definition
+        term: { de: Koeffizient, en: Coefficient }
+        explanation:
+          de: Der Koeffizient ist die Zahl vor einer Formel. Er sagt, wie viele Teilchen es sind. Die 1 schreibt man nicht.
+          en: The coefficient is the number before a formula. It says how many particles there are. A 1 is not written.
+      - type: definition
+        term: { de: Reaktionsgleichung, en: Chemical equation }
+        explanation:
+          de: Eine Reaktionsgleichung beschreibt eine Reaktion mit Formeln. Links vom Pfeil stehen die Ausgangsstoffe, rechts die Produkte.
+          en: A chemical equation describes a reaction with formulas. The reactants are on the left of the arrow, the products on the right.
+      - type: formula
+        formula: '\ce{2Mg + O2 -> 2MgO}'
+      - type: text
+        text:
+          de: |
+            Magnesiumoxid besteht nicht aus Molekülen. Ein „Teilchen“ MgO steht hier für ein Mg und ein O: So zählst du
+            die Atome.
+          en: |
+            Magnesium oxide is not made of molecules. A “particle” MgO stands for one Mg and one O: that is how you count
+            the atoms.
+      - type: example
+        title: { de: "Beispiel: Magnesium verbrennt", en: "Example: magnesium burns" }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Magnesium ist ein Metall. Sein Zeichen ist Mg, ohne kleine Zahl.
+
+                1. Formeln aufschreiben: $\ce{Mg + O2 -> MgO}$.
+                2. Zählen: links 2 O-Atome, rechts 1.
+                3. Eine 2 vor MgO setzen: $\ce{Mg + O2 -> 2MgO}$. Jetzt stehen rechts 2 Mg-Atome, links 1.
+                4. Eine 2 vor Mg setzen: $\ce{2Mg + O2 -> 2MgO}$. Links und rechts je 2 Mg und 2 O.
+              en: |
+                Magnesium is a metal. Its symbol is Mg, without a small number.
+
+                1. Write the formulas: $\ce{Mg + O2 -> MgO}$.
+                2. Count: 2 O atoms on the left, 1 on the right.
+                3. Put a 2 before MgO: $\ce{Mg + O2 -> 2MgO}$. Now there are 2 Mg atoms on the right, 1 on the left.
+                4. Put a 2 before Mg: $\ce{2Mg + O2 -> 2MgO}$. Left and right have 2 Mg and 2 O each.
+  - type: section
+    id: uebung
+    title: { de: Selbst ausgleichen, en: Balance it yourself }
+    blocks:
+      - type: text
+        text:
+          de: "Zeichen: Al Aluminium, C Kohlenstoff, Cl Chlor, Cu Kupfer, F Fluor, Fe Eisen, H Wasserstoff, I Iod, Li Lithium, Mg Magnesium, N Stickstoff, Na Natrium, O Sauerstoff."
+          en: "Symbols: Al aluminium, C carbon, Cl chlorine, Cu copper, F fluorine, Fe iron, H hydrogen, I iodine, Li lithium, Mg magnesium, N nitrogen, Na sodium, O oxygen."
+      - type: generated
+        id: koeffizient-finden
+        given:
+          g: { pick: 1, from: { data: gleichungen } }
+        task:
+          text:
+            de: "Gleiche aus, am besten auf Papier: {{g.gleichung}}. Nimm die kleinsten ganzen Zahlen. Welche Zahl steht dann vor {{g.vor}}? Prüfe, bevor du tippst: Steht jede Atomart links so oft wie rechts?"
+            en: "Balance this, on paper if you like: {{g.gleichung}}. Use the smallest whole numbers. Which number is then before {{g.vor}}? Check before you type: does each kind of atom appear as often on the left as on the right?"
+        answer: { value: "g.zahl", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "g.klein"
+            message:
+              de: Gesucht ist die Zahl vor der Formel, nicht die kleine Zahl in ihr. Zähle alle Atome links und rechts.
+              en: We want the number before the formula, not the small number inside it. Count all atoms left and right.
+          - value: "2 * g.zahl"
+            message:
+              de: Prüfe, ob du wirklich die kleinsten Zahlen genommen hast.
+              en: Check whether you really used the smallest numbers.
+          - value: "1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl - 1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 2"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 3"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 4"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+        hint:
+          de: "Fang mit der Formel mit den meisten Atomen an. Was allein steht (O₂, H₂, Metalle), kommt zuletzt. Zähle nach jeder Änderung neu."
+          en: "Start with the formula with the most atoms. Whatever stands alone (O₂, H₂, metals) comes last. Count again after every change."
+        steps:
+          - de: "Ausgeglichen: {{g.loesung}}"
+            en: "Balanced: {{g.loesung}}"
+          - de: "Atome links = rechts: {{g.zaehlung}}"
+            en: "Atoms left = right: {{g.zaehlung}}"
+      - type: number
+        id: koeffizient-ammoniak
+        text:
+          de: "Gleiche mit den kleinsten ganzen Zahlen aus: N₂ + H₂ → NH₃. Welche Zahl steht dann vor H₂?"
+          en: "Balance with the smallest whole numbers: N₂ + H₂ → NH₃. Which number is then before H₂?"
+        answer: 3
+        tolerance: 0
+        mistakes:
+          - answer: 2
+            message:
+              de: Die 2 ist die kleine Zahl in H₂. Gesucht ist die Zahl davor. Zähle die H-Atome links und rechts.
+              en: The 2 is the small number in H₂. We want the number before it. Count the H atoms left and right.
+          - answer: 1
+            message:
+              de: Mit einer 1 stehen links nur 2 H-Atome. Gleiche zuerst N aus und zähle dann H.
+              en: With a 1 there are only 2 H atoms on the left. Balance N first, then count H.
+        hint:
+          de: Gleiche zuerst N aus. Zähle dann, wie viele H-Atome rechts stehen.
+          en: Balance N first. Then count how many H atoms are on the right.
+        explanation:
+          de: "Ausgeglichen ist N₂ + 3 H₂ → 2 NH₃, mit 2 N-Atomen und 6 H-Atomen auf jeder Seite."
+          en: "Balanced is N₂ + 3 H₂ → 2 NH₃, with 2 N atoms and 6 H atoms on each side."
+      - type: single-choice
+        id: index-geaendert
+        text:
+          de: "Natrium reagiert mit Chlor zu Kochsalz (Natriumchlorid), NaCl. Kim aus deiner Klasse schreibt Na + Cl₂ → NaCl₂ und sagt: „Jetzt stimmen alle Atome.“ Was stimmt?"
+          en: "Sodium reacts with chlorine to form table salt (sodium chloride), NaCl. Kim from your class writes Na + Cl₂ → NaCl₂ and says: “Now all the atoms match.” What is right?"
+        options:
+          - text:
+              {
+                de: "Die Gleichung ist richtig, weil auf beiden Seiten gleich viele Atome stehen.",
+                en: "The equation is right because both sides have equally many atoms.",
+              }
+            correct: false
+            info:
+              de: Gleich viele Atome reichen nicht. Prüfe auch, ob jede Formel zu ihrem Stoff passt.
+              en: Equally many atoms are not enough. Also check whether each formula fits its substance.
+          - text:
+              {
+                de: "NaCl₂ ist nicht Kochsalz. Kim hat die Formel des Stoffs geändert.",
+                en: "NaCl₂ is not table salt. Kim has changed the formula of the substance.",
+              }
+            correct: true
+            info:
+              de: Die kleine Zahl gehört zum Stoff. Wer sie ändert, beschreibt eine andere Reaktion. Man ändert nur die Zahlen vor den Formeln.
+              en: The small number belongs to the substance. Changing it describes a different reaction. Only the numbers before the formulas change.
+          - text: { de: "Links muss man Cl statt Cl₂ schreiben.", en: "The left side needs Cl instead of Cl₂." }
+            correct: false
+            info:
+              de: Chlor besteht aus Molekülen aus zwei Atomen. Die Formel Cl₂ bleibt.
+              en: Chlorine is made of molecules of two atoms. The formula Cl₂ stays.
+        explanation:
+          de: "Die Formel NaCl bleibt. Ausgeglichen ist 2 Na + Cl₂ → 2 NaCl."
+          en: "The formula NaCl stays. Balanced is 2 Na + Cl₂ → 2 NaCl."

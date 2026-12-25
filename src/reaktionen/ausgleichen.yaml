@@ -1,0 +1,310 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Geschickt ausgleichen, en: Balancing with a plan }
+description:
+  de: Wenn Probieren nicht reicht. Du gleichst Gleichungen mit ungeraden Zahlen planvoll aus und nimmst die kleinsten Zahlen.
+  en: When trial and error is not enough. You balance equations with odd numbers with a plan and use the smallest numbers.
+competencies: [reaktionsgleichung-aufstellen]
+blocks:
+  - type: section
+    id: beobachtung
+    title: { de: Wenn Probieren nicht reicht, en: When trying is not enough }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Ali aus deiner Klasse will aufschreiben, wie das Metall Aluminium verbrennt. Du hilfst in der Chemiestunde dabei.
+            Ali braucht dafür eine Reaktionsgleichung. Darin stehen links und rechts vom Pfeil gleich viele Atome.
+
+            Dabei entsteht Aluminiumoxid. Ali beginnt so: Al + O₂ → Al₂O₃. Ali setzt Zahlen davor, streicht sie durch und
+            setzt neue. Rechts bringt jedes Al₂O₃ drei O-Atome mit. Links bringt jedes O₂ zwei mit. Wie passt das zusammen?
+          en: |
+            Ali from your class wants to write down how the metal aluminium burns. You help in chemistry class. Ali needs a
+            chemical equation for this. It has the same number of atoms on both sides of the arrow.
+
+            This makes aluminium oxide. Ali starts like this: Al + O₂ → Al₂O₃. Ali puts numbers in front, crosses them out
+            and tries new ones. On the right, each Al₂O₃ brings three O atoms. On the left, each O₂ brings two. How can
+            this fit?
+  - type: section
+    id: modell
+    title: { de: Am Modell probieren, en: Try it on the model }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Das siehst du:** die Formeln, die Teilchen und die Zähltabelle. **Das bedienst du:** „−“ und „+“ (1 bis 6).
+            Achte auf die O-Atome: Wann sind es links und rechts gleich viele?
+            Aluminiumoxid besteht nicht aus Molekülen. Ein „Teilchen“ Al₂O₃ steht hier für 2 Al und 3 O.
+          en: |
+            **What you see:** the formulas, the particles and the counting table. **What you do:** “−” and “+” (1 to 6).
+            Watch the O atoms: when are there equally many on the left and on the right?
+            Aluminium oxide is not made of molecules. A “particle” Al₂O₃ stands for 2 Al and 3 O.
+      - type: vue-component
+        id: aluminium
+        component: AtomBilanzAnzeige
+        props:
+          links:
+            - formel: { de: Al, en: Al }
+              atome: [{ symbol: { de: Al, en: Al }, anzahl: 1 }]
+            - formel: { de: O2, en: O2 }
+              atome: [{ symbol: { de: O, en: O }, anzahl: 2 }]
+          rechts:
+            - formel: { de: Al2O3, en: Al2O3 }
+              atome: [{ symbol: { de: Al, en: Al }, anzahl: 2 }, { symbol: { de: O, en: O }, anzahl: 3 }]
+          start: [1, 1, 1]
+          texte:
+            formel: { de: Formel, en: Formula }
+            teilchen: { de: Teilchen, en: Particles }
+            pfeil: { de: reagiert zu, en: reacts to form }
+            weniger: { de: "weniger {formel}", en: "fewer {formel}" }
+            mehr: { de: "mehr {formel}", en: "more {formel}" }
+            atomart: { de: Atomart, en: Atom }
+            links: { de: links, en: left }
+            rechts: { de: rechts, en: right }
+            vergleich: { de: Vergleich, en: Comparison }
+            gleich: { de: gleich viele, en: equal }
+            linksFehlen: { de: "links zu wenig: {n}", en: "left is short {n}" }
+            rechtsFehlen: { de: "rechts zu wenig: {n}", en: "right is short {n}" }
+            ausgeglichen:
+              de: "Ausgeglichen: Links und rechts stehen gleich viele Atome jeder Art."
+              en: "Balanced: there are equally many atoms of each kind left and right."
+            unausgeglichen:
+              de: Noch nicht ausgeglichen. Kein Atom darf verschwinden oder dazukommen.
+              en: Not balanced yet. No atom may disappear or appear.
+            kuerzbar:
+              de: "Du kannst alle Zahlen noch durch {n} teilen."
+              en: "You can still divide all numbers by {n}."
+        nojs:
+          de: |
+            Aluminium (Al) reagiert mit Sauerstoff (O₂) zu Al₂O₃. Mit je einem Teilchen stehen links 1 Al-Atom und
+            2 O-Atome, rechts 2 Al-Atome und 3 O-Atome.
+          en: |
+            Aluminium (Al) reacts with oxygen (O₂) to form Al₂O₃. With one particle each there are 1 Al atom and 2 O
+            atoms on the left, 2 Al atoms and 3 O atoms on the right.
+  - type: section
+    id: regel
+    title: { de: Mit Plan statt Raten, en: A plan instead of guessing }
+    blocks:
+      - type: text
+        text:
+          de: |
+            1. Fang mit der Formel mit den meisten Atomen an. Was allein steht (O₂, H₂, Metalle), kommt zuletzt.
+            2. Gerade und ungerade: O₂ bringt O-Atome nur zu zweit. Braucht die andere Seite 3, nimm die kleinste Zahl,
+               in die 2 und 3 passen, also 6.
+            3. Kommt eine halbe Zahl heraus, verdopple alle Zahlen.
+            4. Zähle zum Schluss alles nach. Lassen sich alle Zahlen durch dieselbe Zahl teilen, teile.
+          en: |
+            1. Start with the formula with the most atoms. Whatever stands alone (O₂, H₂, metals) comes last.
+            2. Even and odd: O₂ only brings O atoms in pairs. If the other side needs 3, take the smallest number that
+               both 2 and 3 fit into, which is 6.
+            3. If you get a half, double all numbers.
+            4. Count everything at the end. If all numbers can be divided by the same number, divide.
+      - type: example
+        title: { de: "Beispiel: Ethan verbrennt", en: "Example: ethane burns" }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Ethan ist ein Gas mit der Formel C₂H₆.
+
+                1. $\ce{C2H6 + O2 -> CO2 + H2O}$
+                2. Erst C: 2 CO₂. Dann H: 3 H₂O.
+                3. Rechts stehen jetzt 4 + 3 = 7 O-Atome. Links wären das $\frac{7}{2}$ O₂, also eine halbe Zahl.
+                4. Alles verdoppeln: 2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O.
+              en: |
+                Ethane is a gas with the formula C₂H₆.
+
+                1. $\ce{C2H6 + O2 -> CO2 + H2O}$
+                2. First C: 2 CO₂. Then H: 3 H₂O.
+                3. Now there are 4 + 3 = 7 O atoms on the right. On the left that would be $\frac{7}{2}$ O₂, a half.
+                4. Double everything: 2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O.
+  - type: section
+    id: uebung
+    title: { de: Von leicht bis schwer, en: From easy to hard }
+    blocks:
+      - type: text
+        text:
+          de: "Zeichen: Al Aluminium, C Kohlenstoff, Cl Chlor, Cr Chrom, Fe Eisen, H Wasserstoff, N Stickstoff, Na Natrium, Nb Niob, O Sauerstoff, P Phosphor, Si Silicium. Zuerst prüfst du einen Zettel, dann gleichst du immer schwerere Gleichungen aus."
+          en: "Symbols: Al aluminium, C carbon, Cl chlorine, Cr chromium, Fe iron, H hydrogen, N nitrogen, Na sodium, Nb niobium, O oxygen, P phosphorus, Si silicon. First you check a slip, then you balance harder and harder equations."
+      - type: single-choice
+        id: zettel-kuerzen
+        text:
+          de: "Auf dem Zettel von Nora aus deiner Klasse steht: 4 Na + 2 Cl₂ → 4 NaCl. Was sagst du Nora?"
+          en: "The slip of Nora from your class says: 4 Na + 2 Cl₂ → 4 NaCl. What do you tell Nora?"
+        options:
+          - text:
+              {
+                de: "Die Atome passen, aber alle Zahlen lassen sich noch teilen.",
+                en: "The atoms match, but all numbers can still be divided.",
+              }
+            correct: true
+            info:
+              de: Alle drei Zahlen haben einen gemeinsamen Teiler. Man schreibt die kleinsten ganzen Zahlen.
+              en: All three numbers share a divisor. We write the smallest whole numbers.
+          - text: { de: "Die Atome passen nicht.", en: "The atoms do not match." }
+            correct: false
+            info:
+              de: Zähle nach, Atomart für Atomart, auf beiden Seiten.
+              en: Count again, one kind of atom at a time, on both sides.
+          - text: { de: "Die 2 vor Cl₂ muss in NaCl stehen.", en: "The 2 before Cl₂ belongs into NaCl." }
+            correct: false
+            info:
+              de: Eine Zahl vor der Formel wandert nie in die Formel. Die Formel gehört zum Stoff.
+              en: A number before a formula never moves into the formula. The formula belongs to the substance.
+          - text: { de: "Alles ist fertig, mehr geht nicht.", en: "Everything is finished, nothing more to do." }
+            correct: false
+            info:
+              de: Vergleiche die drei Zahlen. Haben sie etwas gemeinsam?
+              en: Compare the three numbers. Do they share something?
+        explanation:
+          de: "Geteilt durch 2 ergibt sich 2 Na + Cl₂ → 2 NaCl."
+          en: "Divided by 2 you get 2 Na + Cl₂ → 2 NaCl."
+      - type: generated
+        id: koeffizient-oxid
+        given:
+          g: { pick: 1, from: { data: gleichungen-oxide } }
+        task:
+          text:
+            de: "Gleiche aus, am besten auf Papier: {{g.gleichung}}. Nimm die kleinsten ganzen Zahlen. Welche Zahl steht dann vor {{g.vor}}? Prüfe, bevor du tippst: Steht jede Atomart links so oft wie rechts?"
+            en: "Balance this, on paper if you like: {{g.gleichung}}. Use the smallest whole numbers. Which number is then before {{g.vor}}? Check before you type: does each kind of atom appear as often on the left as on the right?"
+        answer: { value: "g.zahl", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "g.klein"
+            message:
+              de: Gesucht ist die Zahl vor der Formel, nicht die kleine Zahl in ihr. Zähle alle Atome links und rechts.
+              en: We want the number before the formula, not the small number inside it. Count all atoms left and right.
+          - value: "2 * g.zahl"
+            message:
+              de: "Prüfe, ob du wirklich die kleinsten Zahlen genommen hast. Steht die Zahl vor einem Molekül wie O₂, dann denk daran: Jedes Molekül bringt zwei Atome mit."
+              en: "Check whether you really used the smallest numbers. If the number stands before a molecule like O₂, remember: each molecule brings two atoms."
+          - value: "1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl - 1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 2"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 3"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 4"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+        hint:
+          de: "Fang mit der Formel mit den meisten Atomen an, hier dem Produkt. Was allein steht (wie O₂, C oder ein Metall), kommt zuletzt. Bleibt dabei eine halbe Zahl, verdopple alle Zahlen."
+          en: "Start with the formula with the most atoms, here the product. Whatever stands alone (like O₂, C or a metal) comes last. If that leaves a half, double all numbers."
+        steps:
+          - de: "Ausgeglichen: {{g.loesung}}"
+            en: "Balanced: {{g.loesung}}"
+          - de: "Atome links = rechts: {{g.zaehlung}}"
+            en: "Atoms left = right: {{g.zaehlung}}"
+      - type: generated
+        id: koeffizient-methan
+        given:
+          g: { pick: 1, from: { data: gleichungen-verbrennung } }
+        task:
+          text:
+            de: "Ein Brennstoff verbrennt. Gleiche aus, am besten auf Papier: {{g.gleichung}}. Nimm die kleinsten ganzen Zahlen. Welche Zahl steht dann vor {{g.vor}}? Prüfe, bevor du tippst: Steht jede Atomart links so oft wie rechts?"
+            en: "A fuel burns. Balance this, on paper if you like: {{g.gleichung}}. Use the smallest whole numbers. Which number is then before {{g.vor}}? Check before you type: does each kind of atom appear as often on the left as on the right?"
+        answer: { value: "g.zahl", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "g.klein"
+            message:
+              de: Gesucht ist die Zahl vor der Formel, nicht die kleine Zahl in ihr. Zähle alle Atome links und rechts.
+              en: We want the number before the formula, not the small number inside it. Count all atoms left and right.
+          - value: "2 * g.zahl"
+            message:
+              de: "Prüfe, ob du wirklich die kleinsten Zahlen genommen hast. Steht die Zahl vor einem Molekül wie O₂, dann denk daran: Jedes Molekül bringt zwei Atome mit."
+              en: "Check whether you really used the smallest numbers. If the number stands before a molecule like O₂, remember: each molecule brings two atoms."
+          - value: "1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl - 1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 2"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 3"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 4"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+        hint:
+          de: "Erst C, dann H, O zuletzt. Zähle auch O-Atome im Brennstoff mit. Kommt eine halbe Zahl heraus, verdopple alle Zahlen."
+          en: "C first, then H, O last. Also count O atoms inside the fuel. If you get a half, double all numbers."
+        steps:
+          - de: "Ausgeglichen: {{g.loesung}}"
+            en: "Balanced: {{g.loesung}}"
+          - de: "Atome links = rechts: {{g.zaehlung}}"
+            en: "Atoms left = right: {{g.zaehlung}}"
+      - type: generated
+        id: koeffizient-gemischt
+        given:
+          g: { pick: 1, from: { data: gleichungen-schwer } }
+        task:
+          text:
+            de: "Gleiche aus, am besten auf Papier: {{g.gleichung}}. Nimm die kleinsten ganzen Zahlen. Welche Zahl steht dann vor {{g.vor}}? Prüfe, bevor du tippst: Steht jede Atomart links so oft wie rechts?"
+            en: "Balance this, on paper if you like: {{g.gleichung}}. Use the smallest whole numbers. Which number is then before {{g.vor}}? Check before you type: does each kind of atom appear as often on the left as on the right?"
+        answer: { value: "g.zahl", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "g.klein"
+            message:
+              de: Gesucht ist die Zahl vor der Formel, nicht die kleine Zahl in ihr. Zähle alle Atome links und rechts.
+              en: We want the number before the formula, not the small number inside it. Count all atoms left and right.
+          - value: "2 * g.zahl"
+            message:
+              de: "Prüfe, ob du wirklich die kleinsten Zahlen genommen hast. Steht die Zahl vor einem Molekül wie O₂, dann denk daran: Jedes Molekül bringt zwei Atome mit."
+              en: "Check whether you really used the smallest numbers. If the number stands before a molecule like O₂, remember: each molecule brings two atoms."
+          - value: "1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl - 1"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 2"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 3"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+          - value: "g.zahl + 4"
+            message:
+              de: "Setze deine Zahl ein und zähle jede Atomart links und rechts. Welche stimmt nicht?"
+              en: "Put your number in and count each kind of atom left and right. Which one does not match?"
+        hint:
+          de: "Fang mit der Formel mit den meisten Atomen an. Was allein steht (O₂, N₂, H₂, Fe), kommt zuletzt."
+          en: "Start with the formula with the most atoms. Whatever stands alone (O₂, N₂, H₂, Fe) comes last."
+        steps:
+          - de: "Ausgeglichen: {{g.loesung}}"
+            en: "Balanced: {{g.loesung}}"
+          - de: "Atome links = rechts: {{g.zaehlung}}"
+            en: "Atoms left = right: {{g.zaehlung}}"

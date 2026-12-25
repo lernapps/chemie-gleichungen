@@ -1,0 +1,89 @@
+# Balancing tasks of reaktionen/ausgleichen, first step: two reactants, one product (rule step 2).
+- {
+    "gleichung": "Fe + O₂ → Fe₂O₃",
+    "vor": "Fe",
+    "zahl": 4,
+    "klein": 0,
+    "loesung": "4 Fe + 3 O₂ → 2 Fe₂O₃",
+    "zaehlung": "Fe: 4 = 4, O: 6 = 6",
+  }
+- {
+    "gleichung": "Fe + O₂ → Fe₂O₃",
+    "vor": "Fe₂O₃",
+    "zahl": 2,
+    "klein": 3,
+    "loesung": "4 Fe + 3 O₂ → 2 Fe₂O₃",
+    "zaehlung": "Fe: 4 = 4, O: 6 = 6",
+  }
+- {
+    "gleichung": "Nb + O₂ → Nb₂O₅",
+    "vor": "Nb",
+    "zahl": 4,
+    "klein": 0,
+    "loesung": "4 Nb + 5 O₂ → 2 Nb₂O₅",
+    "zaehlung": "Nb: 4 = 4, O: 10 = 10",
+  }
+- {
+    "gleichung": "Nb + O₂ → Nb₂O₅",
+    "vor": "O₂",
+    "zahl": 5,
+    "klein": 2,
+    "loesung": "4 Nb + 5 O₂ → 2 Nb₂O₅",
+    "zaehlung": "Nb: 4 = 4, O: 10 = 10",
+  }
+- {
+    "gleichung": "Cr + O₂ → Cr₂O₃",
+    "vor": "Cr",
+    "zahl": 4,
+    "klein": 0,
+    "loesung": "4 Cr + 3 O₂ → 2 Cr₂O₃",
+    "zaehlung": "Cr: 4 = 4, O: 6 = 6",
+  }
+- {
+    "gleichung": "Al + Cl₂ → AlCl₃",
+    "vor": "Al",
+    "zahl": 2,
+    "klein": 0,
+    "loesung": "2 Al + 3 Cl₂ → 2 AlCl₃",
+    "zaehlung": "Al: 2 = 2, Cl: 6 = 6",
+  }
+- {
+    "gleichung": "Al + Cl₂ → AlCl₃",
+    "vor": "Cl₂",
+    "zahl": 3,
+    "klein": 2,
+    "loesung": "2 Al + 3 Cl₂ → 2 AlCl₃",
+    "zaehlung": "Al: 2 = 2, Cl: 6 = 6",
+  }
+- {
+    "gleichung": "Fe + Cl₂ → FeCl₃",
+    "vor": "Fe",
+    "zahl": 2,
+    "klein": 0,
+    "loesung": "2 Fe + 3 Cl₂ → 2 FeCl₃",
+    "zaehlung": "Fe: 2 = 2, Cl: 6 = 6",
+  }
+- {
+    "gleichung": "Si + N₂ → Si₃N₄",
+    "vor": "Si",
+    "zahl": 3,
+    "klein": 0,
+    "loesung": "3 Si + 2 N₂ → Si₃N₄",
+    "zaehlung": "Si: 3 = 3, N: 4 = 4",
+  }
+- {
+    "gleichung": "Al + C → Al₄C₃",
+    "vor": "C",
+    "zahl": 3,
+    "klein": 0,
+    "loesung": "4 Al + 3 C → Al₄C₃",
+    "zaehlung": "Al: 4 = 4, C: 3 = 3",
+  }
+- {
+    "gleichung": "P + Cl₂ → PCl₅",
+    "vor": "Cl₂",
+    "zahl": 5,
+    "klein": 2,
+    "loesung": "2 P + 5 Cl₂ → 2 PCl₅",
+    "zaehlung": "P: 2 = 2, Cl: 10 = 10",
+  }

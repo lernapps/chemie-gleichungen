@@ -1,0 +1,121 @@
+# Formulas of molare-masse: M from atomic masses rounded to one decimal; ohneIndex: small numbers ignored (mistake).
+- {
+    "formel": "CO₂",
+    "molar": 44,
+    "ohneIndex": 28,
+    "atome": 3,
+    "massen": { "de": "C 12,0; O 16,0", "en": "C 12.0; O 16.0" },
+    "rechnung": { "de": "12,0 + 2 · 16,0", "en": "12.0 + 2 × 16.0" },
+  }
+- {
+    "formel": "NH₃",
+    "molar": 17,
+    "ohneIndex": 15,
+    "atome": 4,
+    "massen": { "de": "N 14,0; H 1,0", "en": "N 14.0; H 1.0" },
+    "rechnung": { "de": "14,0 + 3 · 1,0", "en": "14.0 + 3 × 1.0" },
+  }
+- {
+    "formel": "CH₄",
+    "molar": 16,
+    "ohneIndex": 13,
+    "atome": 5,
+    "massen": { "de": "C 12,0; H 1,0", "en": "C 12.0; H 1.0" },
+    "rechnung": { "de": "12,0 + 4 · 1,0", "en": "12.0 + 4 × 1.0" },
+  }
+- {
+    "formel": "O₂",
+    "molar": 32,
+    "ohneIndex": 16,
+    "atome": 2,
+    "massen": { "de": "O 16,0", "en": "O 16.0" },
+    "rechnung": { "de": "2 · 16,0", "en": "2 × 16.0" },
+  }
+- {
+    "formel": "N₂",
+    "molar": 28,
+    "ohneIndex": 14,
+    "atome": 2,
+    "massen": { "de": "N 14,0", "en": "N 14.0" },
+    "rechnung": { "de": "2 · 14,0", "en": "2 × 14.0" },
+  }
+- {
+    "formel": "Cl₂",
+    "molar": 71,
+    "ohneIndex": 35.5,
+    "atome": 2,
+    "massen": { "de": "Cl 35,5", "en": "Cl 35.5" },
+    "rechnung": { "de": "2 · 35,5", "en": "2 × 35.5" },
+  }
+- {
+    "formel": "SO₂",
+    "molar": 64.1,
+    "ohneIndex": 48.1,
+    "atome": 3,
+    "massen": { "de": "S 32,1; O 16,0", "en": "S 32.1; O 16.0" },
+    "rechnung": { "de": "32,1 + 2 · 16,0", "en": "32.1 + 2 × 16.0" },
+  }
+- {
+    "formel": "Al₂O₃",
+    "molar": 102,
+    "ohneIndex": 43,
+    "atome": 5,
+    "massen": { "de": "Al 27,0; O 16,0", "en": "Al 27.0; O 16.0" },
+    "rechnung": { "de": "2 · 27,0 + 3 · 16,0", "en": "2 × 27.0 + 3 × 16.0" },
+  }
+- {
+    "formel": "Fe₂O₃",
+    "molar": 159.6,
+    "ohneIndex": 71.8,
+    "atome": 5,
+    "massen": { "de": "Fe 55,8; O 16,0", "en": "Fe 55.8; O 16.0" },
+    "rechnung": { "de": "2 · 55,8 + 3 · 16,0", "en": "2 × 55.8 + 3 × 16.0" },
+  }
+- {
+    "formel": "CaCl₂",
+    "molar": 111.1,
+    "ohneIndex": 75.6,
+    "atome": 3,
+    "massen": { "de": "Ca 40,1; Cl 35,5", "en": "Ca 40.1; Cl 35.5" },
+    "rechnung": { "de": "40,1 + 2 · 35,5", "en": "40.1 + 2 × 35.5" },
+  }
+- {
+    "formel": "Na₂O",
+    "molar": 62,
+    "ohneIndex": 39,
+    "atome": 3,
+    "massen": { "de": "Na 23,0; O 16,0", "en": "Na 23.0; O 16.0" },
+    "rechnung": { "de": "2 · 23,0 + 16,0", "en": "2 × 23.0 + 16.0" },
+  }
+- {
+    "formel": "H₂S",
+    "molar": 34.1,
+    "ohneIndex": 33.1,
+    "atome": 3,
+    "massen": { "de": "H 1,0; S 32,1", "en": "H 1.0; S 32.1" },
+    "rechnung": { "de": "2 · 1,0 + 32,1", "en": "2 × 1.0 + 32.1" },
+  }
+- {
+    "formel": "C₃H₈",
+    "molar": 44,
+    "ohneIndex": 13,
+    "atome": 11,
+    "massen": { "de": "C 12,0; H 1,0", "en": "C 12.0; H 1.0" },
+    "rechnung": { "de": "3 · 12,0 + 8 · 1,0", "en": "3 × 12.0 + 8 × 1.0" },
+  }
+- {
+    "formel": "H₂SO₄",
+    "molar": 98.1,
+    "ohneIndex": 49.1,
+    "atome": 7,
+    "massen": { "de": "H 1,0; S 32,1; O 16,0", "en": "H 1.0; S 32.1; O 16.0" },
+    "rechnung": { "de": "2 · 1,0 + 32,1 + 4 · 16,0", "en": "2 × 1.0 + 32.1 + 4 × 16.0" },
+  }
+- {
+    "formel": "CaCO₃",
+    "molar": 100.1,
+    "ohneIndex": 68.1,
+    "atome": 5,
+    "massen": { "de": "Ca 40,1; C 12,0; O 16,0", "en": "Ca 40.1; C 12.0; O 16.0" },
+    "rechnung": { "de": "40,1 + 12,0 + 3 · 16,0", "en": "40.1 + 12.0 + 3 × 16.0" },
+  }

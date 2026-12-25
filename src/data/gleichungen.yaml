@@ -1,0 +1,58 @@
+# Balancing tasks of reaktionen/reaktionsgleichungen: two substances on the left, one on the right, one sought number.
+# klein: the small number of the asked formula (0 if none or equal to zahl), the typical mix-up; 0 also where it equals zahl.
+- {
+    "gleichung": "Li + O₂ → Li₂O",
+    "vor": "Li",
+    "zahl": 4,
+    "klein": 0,
+    "loesung": "4 Li + O₂ → 2 Li₂O",
+    "zaehlung": "Li: 4 = 4, O: 2 = 2",
+  }
+- {
+    "gleichung": "Li + N₂ → Li₃N",
+    "vor": "Li",
+    "zahl": 6,
+    "klein": 0,
+    "loesung": "6 Li + N₂ → 2 Li₃N",
+    "zaehlung": "Li: 6 = 6, N: 2 = 2",
+  }
+- {
+    "gleichung": "Fe + O₂ → Fe₃O₄",
+    "vor": "Fe",
+    "zahl": 3,
+    "klein": 0,
+    "loesung": "3 Fe + 2 O₂ → Fe₃O₄",
+    "zaehlung": "Fe: 3 = 3, O: 4 = 4",
+  }
+- {
+    "gleichung": "Cu + O₂ → Cu₂O",
+    "vor": "Cu",
+    "zahl": 4,
+    "klein": 0,
+    "loesung": "4 Cu + O₂ → 2 Cu₂O",
+    "zaehlung": "Cu: 4 = 4, O: 2 = 2",
+  }
+- {
+    "gleichung": "Li + N₂ → Li₃N",
+    "vor": "Li₃N",
+    "zahl": 2,
+    "klein": 3,
+    "loesung": "6 Li + N₂ → 2 Li₃N",
+    "zaehlung": "Li: 6 = 6, N: 2 = 2",
+  }
+- {
+    "gleichung": "Fe + O₂ → Fe₃O₄",
+    "vor": "O₂",
+    "zahl": 2,
+    "klein": 0,
+    "loesung": "3 Fe + 2 O₂ → Fe₃O₄",
+    "zaehlung": "Fe: 3 = 3, O: 4 = 4",
+  }
+- {
+    "gleichung": "Mg + N₂ → Mg₃N₂",
+    "vor": "Mg",
+    "zahl": 3,
+    "klein": 0,
+    "loesung": "3 Mg + N₂ → Mg₃N₂",
+    "zaehlung": "Mg: 3 = 3, N: 2 = 2",
+  }
