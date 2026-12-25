@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "strand": "chemie/chemische-reaktion",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "reaktionen/das-brauchst-du/",
+      "title": {
+        "de": "Das brauchst du hier",
+        "en": "What you need here"
+      },
+      "recap": [
+        "chemie/wortgleichung",
+        "chemie/formeln-von-verbindungen"
+      ]
+    },
+    {
+      "path": "reaktionen/reaktionsgleichungen/",
+      "title": {
+        "de": "Reaktionsgleichungen",
+        "en": "Chemical equations"
+      },
+      "competencies": [
+        "reaktionsgleichung-aufstellen"
+      ]
+    },
+    {
+      "path": "reaktionen/ausgleichen/",
+      "title": {
+        "de": "Geschickt ausgleichen",
+        "en": "Balancing with a plan"
+      },
+      "competencies": [
+        "reaktionsgleichung-aufstellen"
+      ]
+    },
+    {
+      "path": "reaktionen/aufstellen/",
+      "title": {
+        "de": "Gleichungen aufstellen",
+        "en": "Writing equations"
+      },
+      "competencies": [
+        "reaktionsgleichung-aufstellen"
+      ]
+    },
+    {
+      "path": "mol/das-brauchst-du/",
+      "title": {
+        "de": "Das brauchst du hier",
+        "en": "What you need here"
+      },
+      "recap": [
+        "chemie/massenerhaltung",
+        "chemie/formeln-von-verbindungen"
+      ]
+    },
+    {
+      "path": "mol/stoffmenge/",
+      "title": {
+        "de": "Stoffmenge und Mol",
+        "en": "Amount of substance and the mole"
+      },
+      "competencies": [
+        "stoffmenge-und-molare-masse"
+      ]
+    },
+    {
+      "path": "mol/molare-masse/",
+      "title": {
+        "de": "Molare Masse",
+        "en": "Molar mass"
+      },
+      "competencies": [
+        "stoffmenge-und-molare-masse"
+      ]
+    },
+    {
+      "path": "mol/massen-berechnen/",
+      "title": {
+        "de": "Massen berechnen",
+        "en": "Calculating masses"
+      },
+      "competencies": [
+        "stoechiometrische-berechnung"
+      ]
+    }
+  ]
+}
